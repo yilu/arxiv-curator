@@ -831,15 +831,15 @@
     "vector_matches": [
       {
         "liked_paper_id": "2506.21431v1",
-        "score": 0.45560795068740845
+        "score": 0.45560792088508606
       },
       {
         "liked_paper_id": "2506.11227v1",
-        "score": 0.44832083582878113
+        "score": 0.44832080602645874
       },
       {
         "liked_paper_id": "2506.14703v1",
-        "score": 0.43320170044898987
+        "score": 0.4332015812397003
       }
     ]
   },
@@ -15361,6 +15361,30 @@
       }
     ]
   },
+  "2611.26489v3": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Piotr Kuterba"
+      },
+      {
+        "affiliation": [],
+        "name": "Mateusz Wójcik"
+      },
+      {
+        "affiliation": [],
+        "name": "Józef Spałek"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2611.26489v3",
+    "published_date": "2026-11-19",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "We analyze in detail nonstandard statistics for strongly correlated fermions, which comprise the statistical spin liquid (SSL) and model non-Fermi liquid (NFL) cases. Both of those cases are based on the total exclusion of local double occupancies ($the~superexclusion$) either in real space (SSL case) or in reciprocal ($\\mathbf{k}$) space (NFL). The results obtained on a purely physical ground are supplemented with the exact analysis of those coming from microscopic Hubbard-like model in $\\mathbf{k}$ space. Specifically, we discuss the transmutation of those statistics to that of localized magnetic moments, as well as the transformation of the Fermi liquid into a strongly correlated fermionic liquid or Mott insulating state; the latter taking place for the half-filled-band situation. The role of exclusion of double occupancies in either real or reciprocal space in the appearance of the correlated phase is stressed. Conclusions concerning the universal features of the models, independence of either the real- or $\\mathbf{k}$-space representation, are also discussed. One of those is the boson to fermion statistics transmutation which in the limit of strong repulsive interboson interaction leads to the particle localization instead of the Bose-Einstein condensation. The superexclusion statistics represents the infinite-interaction limit of the $\\mathbf{k}$-Hubbard model.",
+    "title": "Nonstandard quantum statistics for strongly correlated systems: Superexclusion in momentum space and comparison with exact results",
+    "vector_matches": []
+  },
   "2611.26604v1": {
     "authors": [
       {
@@ -18931,6 +18955,40 @@
       }
     ]
   },
+  "2611.32968v2": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Sascha H. Hauck"
+      },
+      {
+        "affiliation": [],
+        "name": "Nis-Luca van Hülst"
+      },
+      {
+        "affiliation": [],
+        "name": "Matthias Kabel"
+      },
+      {
+        "affiliation": [],
+        "name": "Dieter Jaksch"
+      },
+      {
+        "affiliation": [],
+        "name": "Nicolas R. Gauger"
+      }
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "id": "2611.32968v2",
+    "published_date": "2026-11-24",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Tensor train (TT) methods enable high-resolution computational mechanics simulations by exploiting low-rank structure in discretized fields and operators. While the superfast Fourier transform (SFFT) has enabled efficient TT-based spectral solvers for periodic problems, corresponding representations for non-periodic boundary conditions remain underexplored. We introduce the superfast cosine and sine transforms (SFCT and SFST), extending the TT spectral framework to homogeneous Neumann and Dirichlet boundary conditions, respectively. Building on a quantum-circuit construction of the discrete cosine and sine transforms, we derive both transforms from a shared TT operator representation and prove that their TT ranks are bounded by $6r_S$, independently of the discretization order, where $r_S$ is the rank of the SFFT at the prescribed accuracy. The measured ranks plateau near 32 for grid sizes up to $2^{26}$ points. For Rayleigh-Bénard convection, spectral pressure projection achieves up to a 7-fold speedup in the Poisson solve relative to a preconditioned physical-space TT solver while maintaining comparable accuracy. Three-dimensional computational homogenization achieves a 2-6-fold speedup and a 4-7-fold reduction in memory consumption compared with the existing TT-based approach. The results establish an efficient TT framework for spectral PDE solvers with non-periodic boundary conditions.",
+    "title": "Quantum-Inspired Tensor Train Spectral Solver for High-Resolution PDEs with Non-Periodic Boundary Conditions",
+    "vector_matches": []
+  },
   "2611.32974v1": {
     "authors": [
       {
@@ -20220,5 +20278,805 @@
         "score": 0.4488711357116699
       }
     ]
+  },
+  "2611.35116v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Seongwook Shin"
+      },
+      {
+        "affiliation": [],
+        "name": "Ryan Sweke"
+      },
+      {
+        "affiliation": [],
+        "name": "Jens Eisert"
+      }
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "id": "2611.35116v1",
+    "published_date": "2026-11-25",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "We consider the problem of learning efficient classical representations of quantum functions, which provide an abstract representation of a wide variety of classically controlled quantum processes. Relevant examples include Hamiltonian simulators, which can be thought of as functions from Hamiltonian parameters to expectation values of a time-evolved state, or trained variational QML models, which are functions from circuit parameters to expectation values with respect to the output state of the circuit. We show that in many practically relevant cases, such quantum functions admit a tensor network representation, in terms of local function dictionaries that can be inferred from the parameter-dependent quantum gates. We then introduce and analyze an algorithm for learning efficient classical representations of such functions that we call function tensor cross interpolation. This algorithm builds on the recently developed technique of tensor cross interpolation, by lifting it to the setting of function dictionaries. To showcase the effectiveness of this learning algorithm, we provide a wide variety of numerical examples covering synthetic data, Hamiltonian simulators and quantum machine learning models.",
+    "title": "Learning quantum functions using tensor cross interpolation",
+    "vector_matches": []
+  },
+  "2611.35224v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Christian Venturella"
+      },
+      {
+        "affiliation": [],
+        "name": "Daniel S. King"
+      },
+      {
+        "affiliation": [],
+        "name": "Ke Liao"
+      },
+      {
+        "affiliation": [],
+        "name": "Jiachen Li"
+      },
+      {
+        "affiliation": [],
+        "name": "Tianyu Zhu"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2611.35224v1",
+    "published_date": "2026-11-25",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Predicting electronic excitations in molecules and materials requires an accurate description of electron-hole interactions, whose computational cost grows steeply with system size. Here we present neural adaptive response functions (NARF), a machine learning framework that learns compact, atom-centered bases for electron-hole interactions, enabling excited-state calculations at much lower cost. By predicting these bases from local atomic environments, a model trained on only 706 small molecules reproduces the lowest singlet and triplet excitation energies with root-mean-square errors of 16-35 meV, while accelerating range-separated hybrid time-dependent density functional theory calculations by up to 100-fold. The same model transfers to larger systems and different density functionals without retraining, and to transition-metal complexes with fine-tuning. Furthermore, a model trained on mean-field data for small nanoclusters remains accurate in many-body $GW$ and Bethe-Salpeter calculations of unseen nanoclusters and periodic solids. This work opens up opportunities for efficient large-scale excited-state simulations, as illustrated by the absorption spectrum of a 2,520-atom pigment ring of a bacterial light-harvesting complex.",
+    "title": "Learning compact and transferable representations of electron-hole interactions for large-scale excited-state simulations",
+    "vector_matches": []
+  },
+  "2611.35237v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Ariel Kelman"
+      },
+      {
+        "affiliation": [],
+        "name": "Gertian Roose"
+      },
+      {
+        "affiliation": [],
+        "name": "Patrick Emonts"
+      },
+      {
+        "affiliation": [],
+        "name": "Erez Zohar"
+      }
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "id": "2611.35237v1",
+    "published_date": "2026-11-25",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Monte Carlo sampling of the Euclidean path integral is a powerful technique for computing static properties of lattice gauge theories, but it fails in the presence of a chemical potential for fermions and/or topological terms, where the Boltzmann weight becomes complex --- the sign problem. Tensor-network-based variational approaches avoid the sign problem, give access to real-time dynamics, and can enforce gauge invariance exactly. However, contracting tensor network states in two or more spatial dimensions is exponentially costly unless one imposes further restrictions, such as Gaussianity, on the tensors. Gauged Gaussian Projected Entangled Pair States (GGPEPS) offer a hybrid method where the computation of expectation values reduces to sign-free Monte Carlo sampling over gauge-field configurations combined with Gaussian tensor network contractions over the matter fields, both of which scale polynomially with system size and dimension. Here we apply GGPEPS to a $\\mathbb{Z}_2$ lattice gauge theory coupled to dynamical fermions at finite chemical potential in 2+1 dimensions, in a regime where conventional Monte Carlo suffers from a sign problem. Apart from the well-known confinement-deconfinement transition, we identify a phase at large chemical potential where string breaking happens in the presence of many background charges. These results provide the first demonstration that GGPEPS give a scalable route into sign-problem-afflicted regimes of lattice gauge theories.",
+    "title": "Sidestepping the Sign Problem with Tensor Networks for Lattice Gauge Theory",
+    "vector_matches": []
+  },
+  "2611.35323v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Tushar Pandey"
+      }
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "id": "2611.35323v1",
+    "published_date": "2026-11-25",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Optimal post-selection ranks syndromes by the posterior of the most likely class, while matching decoders rank them by the complementary gap. We show that for the rotated surface code under code-capacity depolarizing noise, the gap of independent X and Z matching at distance 11 and half acceptance leaves a failure rate $310$ times the optimum at $p=0.08$, $51$ times at $p=0.11$ and about $1300$ times at $p=0.05$, against $5.4$ under uncorrelated X and Z noise with the marginal rates of $p=0.08$. We compute every class posterior by boundary matrix-product-state contraction of four stabilizer cosets. Ranked by this posterior, the matching decision is within 1.2% of optimal up to half acceptance, so the loss lies in ranking. Reweighting for Y errors removes about half of the logarithmic loss, but its gap leaves a factor $10$ to $23$ averaged over acceptance, against about $3$ under uncorrelated noise. At $p=0.08$ the acceptance-averaged loss of the independent gap grows with distance up to $d=13$.",
+    "title": "Complementary-gap post-selection in the surface code under depolarizing noise",
+    "vector_matches": []
+  },
+  "2611.35336v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Philipp Werner"
+      },
+      {
+        "affiliation": [],
+        "name": "Francesco Petocchi"
+      },
+      {
+        "affiliation": [],
+        "name": "Sayed Ali Akbar Ghorashi"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2611.35336v1",
+    "published_date": "2026-11-25",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Momentum-dependent spin splitting distinguishes altermagnets from conventional collinear antiferromagnets, yet many candidate materials host strong electronic correlations. Clarifying how this splitting evolves as interactions reshape the electronic structure is essential to connect the underlying magnetic order with spectroscopic measurements. Employing Hartree-Fock theory and dynamical mean-field theory (DMFT), we systematically trace the spin-resolved spectral functions of a $g$-wave altermagnetic Hubbard model across the Slater-Mott crossover and under finite electron doping. At half filling, the DMFT spin splitting reaches a maximum at intermediate coupling and shrinks at stronger interactions, even though the staggered magnetic moment approaches saturation. This nonmonotonic behavior reflects the competition between increasing spin-sublattice locking and dynamical band renormalization. At strong coupling, electron doping rapidly screens the low-frequency exchange field, and the splitting decreases approximately in proportion to the ordered moment, in sharp contrast to the Hartree-Fock prediction, where it remains close to saturation. The single-particle spectra display a pronounced redistribution of spectral weight between the two spin branches and into a ladder of spin-polaron sidebands, while at strong coupling the first moments of the removal spectra closely track the Hartree-Fock dispersions. We show that the unequal weights of the two spin branches originate from the frequency dependence of the local self-energy near the gap edge. Our findings demonstrate that the magnitude of the ordered altermagnetic moment alone does not govern the energy splittings and spectral intensities of the quasiparticles.",
+    "title": "Altermagnetic spin splitting across the Slater-Mott crossover",
+    "vector_matches": []
+  },
+  "2611.35581v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Norikazu Tomita"
+      },
+      {
+        "affiliation": [],
+        "name": "Akira Takahashi"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2611.35581v1",
+    "published_date": "2026-11-26",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "We develop a tractable time-dependent theory, time-dependent resonating Hartree-Fock (TD-ResHF), in which both the electrons and the lattice are treated quantum mechanically. The wave function is a superposition of a small number of nonorthogonal configurations, each the product of a Slater determinant and a lattice coherent state, and all its parameters evolve according to the McLachlan variational principle. We apply the method to the extended Hubbard model with Su-Schrieffer-Heeger-type electron-lattice coupling, in which the nearest-neighbor interaction is raised linearly in time. With five configurations, it reproduces the exact solutions for chains of 6 and 10 sites, including the correlation functions, the lattice distortion, and the energy, to within 1-2%. The calculations show that the nonadiabatic and adiabatic regimes of the electrons are distinguished by the excess energy and by the oscillation of the correlation functions after the ramp, whereas the lattice stays close to its initial distortion even for the slowest ramp and leaves the correlation functions displaced from their static values at the final interaction. For 14 sites, a size too large for exact diagonalization, the post-ramp oscillation, which is caused by nonadiabatic excitation of the electrons, is visualized in the wave function itself as a transfer of weight between configurations whose shapes hardly change. To keep the time evolution stable, the configuration set is reconstructed when the configurations become nearly linearly dependent.",
+    "title": "Time-dependent resonating Hartree-Fock theory for correlated electron-lattice dynamics: a nonorthogonal multiconfiguration variational approach",
+    "vector_matches": []
+  },
+  "2611.35611v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Tianxia Guo"
+      },
+      {
+        "affiliation": [],
+        "name": "Yinlu Gao"
+      },
+      {
+        "affiliation": [],
+        "name": "Ying Zhao"
+      },
+      {
+        "affiliation": [],
+        "name": "Zhipeng Hou"
+      },
+      {
+        "affiliation": [],
+        "name": "Jijun Zhao"
+      },
+      {
+        "affiliation": [],
+        "name": "Xue Jiang"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2611.35611v1",
+    "published_date": "2026-11-26",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Ultrafast demagnetization induced by femtosecond optical excitation provides a fundamental route toward high-speed magnetic information processing. However, achieving nonvolatile and programmable control of nonequilibrium spin response remains a major challenge. Here, using first-principles calculations and real-time time-dependent density functional theory (rt-TDDFT), we investigate polarization-dependent ultrafast spin dynamics in two-dimensional ferroelastic altermagnetic V2STeO. We show that ferroelastic switching not only generates distinct spin-current responses but also strongly modifies the ultrafast demagnetization behavior through reversible reconstruction of the low energy electronic structure. In particular, the ferroelastic distortion reshapes the symmetry-protected momentum-dependent spin splitting and orbital anisotropy associated with altermagnetism, thereby altering the polarization-dependent optical excitation channels and the resulting angular momentum transfer pathways. Consequently, ferroelastic states exhibit qualitatively distinct demagnetization dynamics, ranging from rapid nonthermal quenching to nonmonotonic evolution accompanied by transient recovery. These pathways can be selectively activated by the combined action of ferroelastic switching and light polarization. Our results reveal a fundamental interplay among ferroelastic symmetry, altermagnetic spin splitting, nonequilibrium carrier dynamics, and ultrafast angular-momentum transfer, and establish ferroelastic switching as a symmetry-engineering strategy for programmable ultrafast spin manipulation in two-dimensional altermagnetic spintronic devices.",
+    "title": "Ferroelasticity-Controlled Ultrafast Spin Dynamics in 2D Altermagnetic V2STeO",
+    "vector_matches": []
+  },
+  "2611.35971v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Matteo Moioli"
+      },
+      {
+        "affiliation": [],
+        "name": "Marcin Mucha-Kruczyński"
+      },
+      {
+        "affiliation": [],
+        "name": "Michele Pizzochero"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2611.35971v1",
+    "published_date": "2026-11-26",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Rhombohedral graphite hosts topological surface states arising from the realization of the Su-Schrieffer-Heeger model in the out-of-plane direction. Here, we extend this picture from the surface to the bulk by envisioning stacking faults as designer defects for realizing topological interface states. Using density functional theory and non-equilibrium Green's function calculations, we systematically examine all symmetry-inequivalent stacking faults in rhombohedral graphite and their impact on the electronic structure. We demonstrate that these defects induce low-energy topological states localized around the fault in otherwise periodic bulk rhombohedral graphite, which exhibit a weak energy dispersion and strong sublattice polarization. We further show that electron transport is sensitive to the local stacking configuration, thus providing experimentally accessible signatures of individual stacking faults. Overall, our findings establish stacking faults as a novel route to creating topological interface states in the bulk of rhombohedral graphite via defect engineering.",
+    "title": "Defect-induced topological interface states in rhombohedral graphite",
+    "vector_matches": []
+  },
+  "2611.36282v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Adelina A. Orlandini"
+      },
+      {
+        "affiliation": [],
+        "name": "Germán G. Blesio"
+      },
+      {
+        "affiliation": [],
+        "name": "Claudio J. Gazza"
+      },
+      {
+        "affiliation": [],
+        "name": "Luis O. Manuel"
+      }
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "id": "2611.36282v1",
+    "published_date": "2026-11-26",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Although the Kondo effect has been studied for decades, the real-space structure and entanglement of the screening cloud remain largely unexplored for multiorbital impurities with Hund's coupling. Using the density matrix renormalization group (DMRG), we study a two-orbital, two-channel Anderson impurity model in which Hund's coupling stabilizes a spin-1 moment. A single-ion anisotropy $D$ drives a topological quantum phase transition between a usual Fermi liquid and a non-Landau Fermi liquid (NLFL). In the Kondo phase, as for a spin-1/2 impurity, a single length controls how the screening cloud fits into a finite system. A natural-orbital analysis reveals two effective screening orbitals, one per channel, whose spatial extent changes across the phase diagram, so that deep in each phase the ground state is captured by a few degrees of freedom. The von Neumann entropy between the two channels, each with its impurity orbital, takes the values $\\ln 2$ for easy-axis anisotropy, where the usual Fermi liquid is reached through a fourth-order Kondo effect, and $\\ln 4$ in the NLFL phase, and distinguishes the two Fermi liquids even where the spin correlations between the two screening orbitals, one per channel, are nearly indistinguishable. Finally, we show that a magnetic field comparable to the anisotropy reactivates the entanglement between the impurity and the conduction channels, at the expense of the interchannel entanglement, and that the entanglement of the Kondo singlet is robust against charge fluctuations as long as two-electron states dominate the impurity occupancy. These results establish entanglement as a probe of multiorbital Kondo impurities that resolves ground states indistinguishable through their spin correlations.",
+    "title": "Spatial extent and entanglement of the Kondo cloud around multiorbital impurities",
+    "vector_matches": []
+  },
+  "2611.36367v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Dong Hyeon Mok"
+      },
+      {
+        "affiliation": [],
+        "name": "Seungjun Cha"
+      },
+      {
+        "affiliation": [],
+        "name": "Jaekyum Kim"
+      },
+      {
+        "affiliation": [],
+        "name": "Seoin Back"
+      },
+      {
+        "affiliation": [],
+        "name": "Victor Fung"
+      },
+      {
+        "affiliation": [],
+        "name": "Guoxiang Hu"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2611.36367v1",
+    "published_date": "2026-11-26",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Identifying adsorbate configurations on catalyst surfaces from vibrational spectra is essential for understanding catalytic reaction mechanisms, yet remains challenging because multiple species and binding environments can produce overlapping spectral features. Here, we introduce Spectroscopy-Informed Reasoning for Electrocatalytic Networks (SIREN), a large language model-based agent framework that iteratively infers adsorbate configurations through structural proposals, vibrational calculations and feedback-guided refinement. SIREN employs a machine learning force field to calculate vibrational fingerprints of proposed adsorbate configurations and uses spectral discrepancies to guide subsequent modifications to adsorbate identities, binding sites and spatial arrangements. Across computational benchmarks on four catalyst surfaces, SIREN achieved higher spectral recovery rates than Bayesian optimization alone. Applications to experimental high-resolution electron energy loss spectra of Rh (111) and potential-dependent surface-enhanced Raman spectra of oxide-derived Cu further demonstrated its ability to generate chemically interpretable surface state hypotheses. For CO2 electroreduction, the inferred intermediates were compared with reported product Faradaic efficiencies to explore possible reaction pathways. These results establish SIREN as a framework for translating vibrational spectral evidence into explicit atomistic hypotheses and supporting mechanistic interpretation of catalytic reactions.",
+    "title": "Agentic Inference of Adsorbate Configurations on Catalyst Surfaces from Vibrational Spectra",
+    "vector_matches": []
+  },
+  "2611.36391v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Tanishk Shrimal"
+      },
+      {
+        "affiliation": [],
+        "name": "M. Padmanath"
+      }
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "id": "2611.36391v1",
+    "published_date": "2026-11-26",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "We present ConCorD, a Python package that computes Euclidean correlation matrices of hadron operators in the distillation framework from a quark-level description of the operator basis. The ConCorD workflow consists of two stages, compile and run. In the compile stage, the user-provided operator basis is used to build a symbolic representation of the requested correlation matrix, whose Wick contractions are encoded as tensor-contraction graphs. The result is a portable plan, already reduced algebraically and optimized to a limited extent numerically, which by default depends neither on numerical data nor on the hardware. An intermediate optional stage aids in inspecting operational cost and memory requirements on a given hardware, before any numerical data are read. In the run stage, the required numerical inputs are loaded and the requested correlation matrix is evaluated. Correlation matrices evaluated using ConCorD have been validated for basic mesons and baryons, derivative and transported meson operators, two-meson systems, diquark-antidiquark tetraquarks, baryon-meson systems, dibaryons and the triton, using external independent contraction codes and exact flavor identities. Three-point functions with flavor-changing point currents are supported and are validated with externally supplied generalized perambulators. All validation tests agree to a relative precision of about $10^{-14}$ or better, except for local mesons at rest, which agree to the precision with which the stored distillation modes are orthonormal.",
+    "title": "ConCorD: A Compiler for Constructing Lattice QCD Correlators in Distillation",
+    "vector_matches": []
+  },
+  "2611.36462v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Wenqing Xie"
+      },
+      {
+        "affiliation": [],
+        "name": "Seishiro Ono"
+      },
+      {
+        "affiliation": [],
+        "name": "Hoi Chun Po"
+      }
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "id": "2611.36462v1",
+    "published_date": "2026-11-26",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "We introduce fermionic Gaussian unitary networks as variational ansatz for fermionic Gaussian unitaries. Unlike circuit-based constructions, these networks allow directed loops while preserving global unitarity up to an overall normalization factor. We derive contraction rules that operate entirely at the single-particle level, using orthogonal matrices in the Majorana basis or unitary matrices in the particle-number-conserving case. For translation-invariant networks, the contraction decomposes into independent momentum sectors, enabling efficient variational optimization over the Brillouin zone. We demonstrate the expressive power of the ansatz by transforming product states into approximations of free-fermion ground states, including those of the Qi--Wu--Zhang model and a one-dimensional metal. For the latter, we introduce a scale-invariant layered architecture that applies the same unitary network at successive scales to approximate gapless states at increasing system sizes. We further investigate real-time evolution under quadratic Hamiltonians and find that unitary networks are particularly well suited to flat-band dynamics, where entanglement growth is typically suppressed. By converting optimized Gaussian tensors into their many-body representations and combining them with on-site interaction gates, we extend the construction to interacting dynamics. We demonstrate this approach for the one-dimensional Hubbard model and benchmark its accuracy against time-evolving block decimation (TEBD).",
+    "title": "Fermionic Gaussian Uniatry Network",
+    "vector_matches": []
+  },
+  "2611.36794v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Chieh-Chih George Yeh"
+      },
+      {
+        "affiliation": [],
+        "name": "Jin Gyun Lee"
+      },
+      {
+        "affiliation": [],
+        "name": "Paul Bogdan"
+      },
+      {
+        "affiliation": [],
+        "name": "Bhuvnesh Bharti"
+      },
+      {
+        "affiliation": [],
+        "name": "Thomas M. Truskett"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2611.36794v1",
+    "published_date": "2026-11-27",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Nonequilibrium assembly of colloids with short-range attractive and long-range repulsive interactions can produce a wide variety of microstructures, but predicting assembly outcomes remains challenging, limiting opportunities to engineer materials with targeted properties. Here, we use Brownian dynamics simulations and experiments to study the formation of colloidal clusters that emerge in quasi-two-dimensional mixtures of large and small nonmagnetic microsphere monolayers immersed in a magnetized ferrofluid. Application of a magnetic field normal to the monolayer allows for dynamic modulation of the competition between attractions and repulsions, and hence the emergent structure and dynamics, in a manner that depends on the microsphere sizes and mixing ratio. To characterize these complex assemblies, we develop and compare complementary structural and topological cluster descriptors: a geometric classifier that resolves local symmetry via identification of crystalline alloy motifs and a force-weighted graph analysis that quantifies Olivier--Ricci curvature. We find that dynamic persistence of clusters depends nonmonotonically on microsphere size ratio, but correlates with the emergence of close-packed large-particle motifs or binary alloy structures in which large-particle cages tightly enclose small microspheres to maximize attractions. We further show that characteristic persistence times strongly anticorrelate with Ollivier-Ricci curvature of force-weighted cluster graphs across the simulated dataset. Clusters dissociate at high magnetic fields, except for in microsphere mixtures with a 2:1 radius ratio, which projects to the magic radius ratio for the stable S1 square phase in the quasi-two-dimensional monolayer.",
+    "title": "Size asymmetry and dynamic cluster persistence in quasi-two-dimensional colloids with competitive interactions",
+    "vector_matches": []
+  },
+  "2611.36999v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Lingjia Shen"
+      },
+      {
+        "affiliation": [],
+        "name": "Daniel Jost"
+      },
+      {
+        "affiliation": [],
+        "name": "Choongwon Seo"
+      },
+      {
+        "affiliation": [],
+        "name": "Martin Cross"
+      },
+      {
+        "affiliation": [],
+        "name": "Mina R. Bionta"
+      },
+      {
+        "affiliation": [],
+        "name": "Alexander N. Petsch"
+      },
+      {
+        "affiliation": [],
+        "name": "Matthias C. Hoffmann"
+      },
+      {
+        "affiliation": [],
+        "name": "Siqi Cheng"
+      },
+      {
+        "affiliation": [],
+        "name": "Matthew Bain"
+      },
+      {
+        "affiliation": [],
+        "name": "Patrick Oppermann"
+      },
+      {
+        "affiliation": [],
+        "name": "Christina Pino"
+      },
+      {
+        "affiliation": [],
+        "name": "Adam Berges"
+      },
+      {
+        "affiliation": [],
+        "name": "Nicholas Lentz"
+      },
+      {
+        "affiliation": [],
+        "name": "Margaret Ghaly"
+      },
+      {
+        "affiliation": [],
+        "name": "Quentin Yougoubare"
+      },
+      {
+        "affiliation": [],
+        "name": "Frank O'Dowd"
+      },
+      {
+        "affiliation": [],
+        "name": "Jim Defever"
+      },
+      {
+        "affiliation": [],
+        "name": "Amy Liang"
+      },
+      {
+        "affiliation": [],
+        "name": "Eli S. Griff-McMahon"
+      },
+      {
+        "affiliation": [],
+        "name": "Nishant Pandya"
+      },
+      {
+        "affiliation": [],
+        "name": "Sam W. Eisenberg"
+      },
+      {
+        "affiliation": [],
+        "name": "Stephanie Fung"
+      },
+      {
+        "affiliation": [],
+        "name": "Ryan Lodico"
+      },
+      {
+        "affiliation": [],
+        "name": "Joseph Dvorak"
+      },
+      {
+        "affiliation": [],
+        "name": "Daniele Cocco"
+      },
+      {
+        "affiliation": [],
+        "name": "Joshua J. Turner"
+      },
+      {
+        "affiliation": [],
+        "name": "Jake D. Koralek"
+      },
+      {
+        "affiliation": [],
+        "name": "Raybel Almeida"
+      },
+      {
+        "affiliation": [],
+        "name": "K Ninh"
+      },
+      {
+        "affiliation": [],
+        "name": "Douglas Garratt"
+      },
+      {
+        "affiliation": [],
+        "name": "David J. Hoffman"
+      },
+      {
+        "affiliation": [],
+        "name": "Kristjan Kunnus"
+      },
+      {
+        "affiliation": [],
+        "name": "Roopali Kukreja"
+      },
+      {
+        "affiliation": [],
+        "name": "Alessandra Milloch"
+      },
+      {
+        "affiliation": [],
+        "name": "Christopher T. Parzyck"
+      },
+      {
+        "affiliation": [],
+        "name": "Wei-Sheng Lee"
+      },
+      {
+        "affiliation": [],
+        "name": "Antoine Roll"
+      },
+      {
+        "affiliation": [],
+        "name": "Mark P. M. Dean"
+      },
+      {
+        "affiliation": [],
+        "name": "Sophia F. R. TenHuisen"
+      },
+      {
+        "affiliation": [],
+        "name": "Matteo Mitrano"
+      },
+      {
+        "affiliation": [],
+        "name": "Thorsten Schmitt"
+      },
+      {
+        "affiliation": [],
+        "name": "Ritika Dagar"
+      },
+      {
+        "affiliation": [],
+        "name": "Shubhadeep Biswas"
+      },
+      {
+        "affiliation": [],
+        "name": "Cheng Peng"
+      },
+      {
+        "affiliation": [],
+        "name": "Joseph Robinson"
+      },
+      {
+        "affiliation": [],
+        "name": "Matthias F. Kling"
+      },
+      {
+        "affiliation": [],
+        "name": "Apurva Mehta"
+      },
+      {
+        "affiliation": [],
+        "name": "Giacomo Coslovich"
+      },
+      {
+        "affiliation": [],
+        "name": "Georgi L. Dakovski"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2611.36999v1",
+    "published_date": "2026-11-27",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "qRIXS is a time-resolved resonant X-ray scattering (RIXS) instrument at the Linac Coherent Light Source (LCLS), primarily designed to exploit the high repetition rate of the LCLS-II X-ray free-electron laser and thereby overcome the low count rates that limit resonant inelastic X-ray scattering (RIXS). It enables high-energy-resolution studies of low-energy excitations in quantum materials driven out of equilibrium, with element and orbital selectivity. Complementary X-ray absorption spectroscopy (XAS) and resonant elastic X-ray scattering (REXS) capabilities support investigations of electronic structure, spin, orbital, and charge order, and their nonequilibrium dynamics. We describe the beam delivery optics and diagnostics, the qRIXS endstation and spectrometer, and the optical pump lasers and timing infrastructure. We report the commissioned performance of the instrument, including a resolving power above 10,000 across the soft X-ray window from the O K to the Cu L edges at a 33 kHz repetition rate, together with benchmark RIXS spectra of NiO and La$_2$CuO$_4$ and first time-resolved RIXS data on the cuprate superconductor La$_{2-x}$Ba$_x$CuO$_4$. We conclude with an outlook on planned upgrades to improve energy resolution and measurement efficiency and to extend the accessible science.",
+    "title": "The qRIXS instrument at the Linac Coherent Light Source",
+    "vector_matches": []
+  },
+  "2611.37075v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Yuan Da Liao"
+      },
+      {
+        "affiliation": [],
+        "name": "Zi Yang Meng"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2611.37075v1",
+    "published_date": "2026-11-27",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "How does a single Dirac cone acquire a mass through spontaneous Ising symmetry breaking? Quantum Monte Carlo (QMC) on the SLAC lattice established a benchmark for this transition, yet spherical spectra on 12 and 24 orbitals yielded markedly smaller inverse correlation-length exponents, $1/ν=0.65$ and $0.79$, respectively. We present, to our knowledge, the first large-scale projector QMC study of single-cone chiral Ising Gross--Neveu--Yukawa criticality on the sphere. Our joint layer updates rebuild the propagator once per imaginary-time layer instead of once per field, reducing the computational burden by a factor of order $N_0$ and enabling simulations with 612 orbitals, 25.5 times the orbital count of the largest spherical exact-diagonalization study. From spherical correlations alone we obtain $1/ν=1.23(7)$, $η_φ=0.37(2)$, and $η_ψ=0.119(12)$. The mass-ratio scaling favors the SLAC estimates over the small-sphere spectral values, and our $1/ν$ agrees with the mixed-correlator bootstrap. Our large-scale spherical QMC results establish an independent numerical benchmark and support a common universality class for the spherical and SLAC realizations.",
+    "title": "Single-Cone Chiral Ising Universality from Quantum Monte Carlo on the Sphere",
+    "vector_matches": []
+  },
+  "2611.37370v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Ramón L. Panadés-Barrueta"
+      },
+      {
+        "affiliation": [],
+        "name": "Davide Materia"
+      },
+      {
+        "affiliation": [],
+        "name": "Matteo A. C. Rossi"
+      },
+      {
+        "affiliation": [],
+        "name": "Roberto Di Remigio Eikås"
+      }
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "id": "2611.37370v1",
+    "published_date": "2026-11-27",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "We present portc, an open-source multi-GPU and out-of-core implementation of successive randomized compression (SRC) that extends randomized tensor-train rounding to stacks of several tensor trains without forming their full product. Partitioning the structured random projections distributes contractions and orthogonalization across GPUs while staging intermediates across device memory, host memory and disk, supported by an analytical cost model and an exact compression-error identity. On a 50-site stack compressed from bond dimension 256000 to 2000, portc achieves speed-ups over a single device of 3.8x on four NVLink-connected GH200s and 5.8x on eight PCIe-connected RTX PRO 6000 cards. A Heisenberg-picture simulation of a 127-qubit kicked Ising circuit reaches operator bond dimension 8192, to our knowledge the largest reported for a matrix-product simulation of this circuit, illustrating both norm-loss diagnostics and the limits of a one-dimensional ansatz. Overall, the structure of SRC enables large tensor-train contractions to be distributed across devices and memory hierarchies with quantitatively predictable performance, while the experiments clarify when stacked compression improves the accuracy-cost trade-off over pairwise compression.",
+    "title": "portc: Parallel Out-of-Core Randomized Tensor-Network Compression",
+    "vector_matches": []
+  },
+  "2611.37665v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Xiaoyun Yu"
+      },
+      {
+        "affiliation": [],
+        "name": "Yicheng Chen"
+      },
+      {
+        "affiliation": [],
+        "name": "Peichen Zhong"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2611.37665v1",
+    "published_date": "2026-11-27",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Charge-aware machine learning interatomic potentials (MLIPs) capture long-range electrostatics and electrical response, but retaining neural activations across the global electrostatic solve creates an activation memory wall that limits simulation scale. Here we introduce ERStream, a GPU engine for learned-charge equivariant MLIPs, applied to one- and two-layer MACE-ER and DPA4C-ER. ERStream discards forward activations before the global solve and rematerializes them per tile afterward, confining neural memory to one tile without altering the trained potential. Evaluating long-range forces and Born-effective-charge response at every step, one-layer MACE-ER accommodates 300 million water atoms on one NVIDIA B200 and 81 million on one RTX~5090, while eight GPUs achieve a 7.8-fold speed-up for a 2.1-million-atom solvated protein. Trained solely on energies and forces, these models reproduce SrTiO$_3$ phonon splitting and water-cluster infrared spectra. ERStream also runs explicit-solvent protein dynamics, a 10-million-atom isolated water droplet, and solid--liquid wetting. Removing this activation memory wall brings device-scale simulations of collective electrostatic, interfacial, and field-driven phenomena within reach of routine atomistic modeling.",
+    "title": "Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming",
+    "vector_matches": []
+  },
+  "2611.37684v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Zhenhao Zhou"
+      },
+      {
+        "affiliation": [],
+        "name": "Yi Li"
+      },
+      {
+        "affiliation": [],
+        "name": "Yang Cao"
+      },
+      {
+        "affiliation": [],
+        "name": "Zhenpeng Yao"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2611.37684v1",
+    "published_date": "2026-11-27",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Point defects play important roles in a wide range of materials applications. The rich electronic and structural behavior of oxygen vacancies makes them a useful case study for understanding point-defect energetics. Here, we systematically separated their formation energies into relaxation and non-relaxation contributions and examined the information needed to predict each. We established the first large-scale database of experimental oxide phases to combine configurational searches using bond distortions and atomic rattling, complete sampling of inequivalent oxygen sites, and supercells with defect-image separations exceeding 10 A. The database contains 1,005 vacancy sites in 439 oxides. We identified distinct sets of descriptors for the two contributions. The models relate fixed-ion removal energies to pristine electronic spectra and eigenvalues, while data-driven analysis identifies band-edge positions as effective descriptors of the energy-level information. Structural relaxation emerges as the main bottleneck in predicting total formation energies. Using these descriptors, we trained multiple machine-learning models to predict the individual contributions and the total formation energy. Our models outperform defect graph neural networks and other models based on oxide formation enthalpy, oxygen p-band centres, band gaps and oxygen-cation electronegativity differences. We also achieve more accurate total formation energies than simulations using the machine-learning interatomic potentials (MLIPs) EqV3 for structural relaxation and energy evaluation. Finally, we provide relaxation trajectories recording atomic positions, energies, forces and stresses at every ionic step, offering the data for developing MLIPs in defective structures.",
+    "title": "Uncovering the Electronic and Structural Origins of Oxygen-Vacancy Formation Energies through Data-Driven Learning",
+    "vector_matches": []
+  },
+  "2611.37739v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Joao Elias F. S. Rodrigues"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2611.37739v1",
+    "published_date": "2026-11-27",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Most crystals, textured ceramics and layered van der Waals materials are dielectrically anisotropic, yet textbook electrostatics in matter is almost always restricted to isotropic media. We give a compact, self-contained treatment of electrostatics in a linear, homogeneous, non-magnetic medium described by a symmetric, positive-definite permittivity tensor, valid in the quasistatic regime. The Green's function is obtained in one step through the metric induced by the inverse permittivity tensor, and the Dirichlet and Neumann problems are formulated with the conormal derivative. Four consequences are worked out. (i) The Coulomb interaction is non-central and, along a principal axis, is screened by the geometric mean of the two other principal permittivities, so it is least screened along the axis of largest permittivity. (ii) Beyond the dipole order the multipole moments must be adapted to the metric: the conventional traceless quadrupole tensor gives errors of 50-100% in monoclinic CdWO4, and the correct quadrupole tensor is derived. (iii) Planar grounded electrodes and insulating boundaries admit an exact point image for any orientation of the crystal axes, which gives a closed-form four-probe resistance for anisotropic conductors. (iv) A charge buried in a crystal is seen from outside at a face-dependent apparent depth and lateral position: in rutile TiO2 the apparent depth ranges from 0.72h on (001) to 1.39h on (110), and the apparent position is shifted laterally by 0.26h on (011). Finally, the Laplace problem of an anisotropic ellipsoid in an anisotropic host under a uniform field is solved in closed form; for spherical pores in rutile, component-wise isotropic estimates are off by up to 16% for the local field and 6% for the Maxwell Garnett permittivity.",
+    "title": "Electrostatics of homogeneous anisotropic dielectrics: Green's function, metric-adapted multipoles, and consequences for buried charges, surface probes and inclusions",
+    "vector_matches": []
+  },
+  "2611.37788v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Hing Nin Chan"
+      },
+      {
+        "affiliation": [],
+        "name": "Wenqing Xie"
+      },
+      {
+        "affiliation": [],
+        "name": "Sing Lam Wong"
+      },
+      {
+        "affiliation": [],
+        "name": "Hoi Chun Po"
+      }
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "id": "2611.37788v1",
+    "published_date": "2026-11-27",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "We develop a modified formulation of zipper entanglement renormalization for gapped free-fermion systems that enables exact state factorization. Unlike conventional entanglement renormalization, zipper entanglement renormalization employs disentangling unitaries, referred to as zipper unitaries, with exponentially decaying spatial tails. These unitaries disentangle exponentially localized occupied and empty modes into a product-state sector while preserving the nontrivial topology in the remaining courier sector. Applying zipper entanglement renormalization to Chern insulators, we find numerically that repeated renormalization iterations converge to nontrivial fixed points with finite, nonzero correlation lengths, while preserving the Chern number throughout the flow. We further show that once a representative fixed-point is obtained, other states within the same gapped phase can be realized as fixed points through suitably chosen zipper unitaries. This fixed-point structure enables scale-invariant state reconstruction, in which the same momentum-dependent unitary transformation is reused across RG scales through Brillouin-zone downsampling. We demonstrate this construction for the Qi--Wu--Zhang model on the square lattice and the Haldane model on the honeycomb lattice. In both cases, the target Chern-insulator ground states are reconstructed with errors approaching machine precision, faithfully reproducing their exponentially decaying real-space correlations. However, this exponential decay of correlations is highly sensitive to small perturbations in the reconstruction and is not faithfully reproduced by the approximate tensor-network representations considered here, even with the layered structure of zipper entanglement renormalization.",
+    "title": "Chern Insulators as Fixed Points of Entanglement Renormalization",
+    "vector_matches": []
+  },
+  "2611.37847v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Abibat Adekoya-Olowofela"
+      },
+      {
+        "affiliation": [],
+        "name": "Sukriti Manna"
+      },
+      {
+        "affiliation": [],
+        "name": "Shola Folarin"
+      },
+      {
+        "affiliation": [],
+        "name": "Mikhail Trought"
+      },
+      {
+        "affiliation": [],
+        "name": "Benjamin Emley"
+      },
+      {
+        "affiliation": [],
+        "name": "Ann Straccia"
+      },
+      {
+        "affiliation": [],
+        "name": "Avinesh Ojha"
+      },
+      {
+        "affiliation": [],
+        "name": "Subramanian K. R. S. Sankaranarayanan"
+      },
+      {
+        "affiliation": [],
+        "name": "Xueping Qin"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2611.37847v1",
+    "published_date": "2026-11-27",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Long-range electrostatic interactions strongly influence the structure, dynamics, and transport of liquid electrolytes. Although charge-aware machine-learned interatomic potentials (MLIPs) enable a more explicit treatment of these interactions, the physical meaning of their learned electrostatic variables remains unclear. Here, we develop and analyze the latent electrostatic representation learned by a Moment Tensor Potential with Latent Electrostatics (MTP-LES) for a LiPF$_6$/EC/EMC electrolyte. The model is trained exclusively on density functional theory (DFT) energies and forces, without supervision on atomic charges, dipole moments, Born effective charges, or ion-pair labels. We find statistically robust, practically large, and structure-resolved differences between contact ion-pair and solvent-separated ion-pair environments in the latent Li charge, the coordinating-oxygen response, and the long-range LES energy, with effect sizes exceeding $|d| = 1$ and 95% bootstrap confidence intervals that exclude zero. Within the model's energy partition, the associated ensemble has an LES contribution approximately 0.5 eV lower and a short-range contribution approximately 0.9 eV higher than the dissociated ensemble, revealing compensating long- and short-range contributions that are obscured in the total energy alone. The coordinating-oxygen response remains distinct after accounting for O-Li distance, indicating sensitivity to the broader ion-pairing and solvation environment rather than to nearest-neighbor geometry alone. These findings establish that latent electrostatic variables learned solely from energies and forces can distinguish ion-pairing and solvation environments in a liquid electrolyte, providing a basis for evaluating the learned electrostatic representation of charge-aware MLIPs against independent structural observables.",
+    "title": "Interpreting Latent Electrostatics in Charge-Aware Machine Learning Potentials for Battery Electrolytes",
+    "vector_matches": []
+  },
+  "2611.37950v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Thomas Barthel"
+      }
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "id": "2611.37950v1",
+    "published_date": "2026-11-27",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "The multiscale entanglement renormalization ansatz (MERA) is believed to efficiently capture low-energy states of strongly correlated quantum many-body systems and can be implemented on quantum computers with a system-size independent number of qubits using tensor Trotterization. This work describes techniques for measuring bipartite Rényi entanglement entropies of MERA states on classical computers and quantum computers using the replica trick. The causal structure of MERA enables a holographic Rényi measurement, where integer-order entropies are determined by the expectation value of cyclic shift operators on renormalized sites at the edge of causal-cone tensor networks for the subsystem boundary. On quantum computers, the measurement can be implemented for any Rényi order using fermionic Fourier transforms and parity-controlled flux operators. For the Rényi-2 entropy, simple circuits of Hadamard and CNOT gates suffice, and we describe similar custom circuits for the Rényi-3 and Rényi-4 entropies. We substantiate a time-complexity advantage for the replica-based scheme over state tomography as well as classical shadows with uniform local Pauli measurements.",
+    "title": "Replica-based holographic measurement schemes for Rényi entanglement entropies on classical and quantum computers",
+    "vector_matches": []
+  },
+  "2611.37958v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Boran Zhou"
+      },
+      {
+        "affiliation": [],
+        "name": "Ya-Hui Zhang"
+      }
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "id": "2611.37958v1",
+    "published_date": "2026-11-27",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Fractional Chern insulators (FCIs) are topologically ordered states characterized by a fractionally quantized Hall conductivity and a finite bulk gap, conventionally realized in partially filled narrow Chern bands. In this work, we challenge this convention by considering a topologically trivial band at filling $ν=\\frac{1}{3}$. In the flat-band limit, we obtain an exact FCI ground state with $σ_{xy}=-\\frac{2e^2}{3h}$. By tuning the dispersion of the parent band, we identify a topological phase transition to another FCI with $σ_{xy}=\\frac{e^2}{3h}$ using exact diagonalization (ED) and density matrix renormalization group (DMRG). At the transition point, an emergent spinless Dirac fermion coexists with a topologically ordered background. Through spectral function calculations, we show that the Dirac fermion is formed by the physical electron $c$ and an emergent dark fermion $ψ$. Doping away from this critical point by either electron or hole gives rise to a fractionalized Fermi liquid (FL$^*$) phase with a small Fermi surface.",
+    "title": "Mixed-valence fractional Chern insulators and fractionalized Fermi liquid in a topologically trivial band",
+    "vector_matches": []
   }
 }
