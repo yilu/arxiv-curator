@@ -822,6 +822,30 @@
     "title": "Spin-charge separation in 1d Momentum-Mixing Hatsugai-Kohmoto",
     "vector_matches": []
   },
+  "2612.04476v2": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Amir Ibrahim"
+      },
+      {
+        "affiliation": [],
+        "name": "Peizhi Mai"
+      },
+      {
+        "affiliation": [],
+        "name": "Philip W. Phillips"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2612.04476v2",
+    "published_date": "2026-12-02",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Using the recently developed momentum-mixing Hatsugai-Kohmoto framework (MMHK)\\cite{twisted}, we compute the spin and charge velocities in the 1D Hubbard model. From just a 10-momentum mixing scheme over a wide range of doping and interaction strength, we obtain results for both velocities that differ by less than a few percent from exact Bethe ansatz. Coupled with the recent benchmarks in 2D\\cite{twisted,zeros}, accurate determination of the charge and spin velocities in 1D now establishes MMHK as an accurate versatile method for tackling strongly correlated physics regardless of the spatial dimension.",
+    "title": "Spin-charge separation in 1d Momentum-Mixing Hatsugai-Kohmoto",
+    "vector_matches": []
+  },
   "2612.04479v1": {
     "authors": [
       {
@@ -2222,6 +2246,502 @@
     "score": 0,
     "summary": "Wide band gap (WBG) and emerging ultra-wide band gap (UWBG) semiconductors are transforming modern power electronics by surpassing the silicon limit. Potential candidate search is time-consuming and computationally demanding. The matminer library, a reliable source for data mining and feature engineering for materials informatics, was made compatible for transfer learning (TL) framework. Our matminerTL model was developed using a dense feed-forward deep neural network trained via an unsupervised autoencoder with the Materials Project dataset. Combining data-driven analyses with machine learning algorithms, we fine-tuned the optimized neural architecture with task-specific prediction heads (regression and classification) to capture diverse properties, such as, thermodynamic formation energy, electronic band gap, and mechanical bulk and shear moduli, across multiple datasets. Presently, matminerTL can use hybrid feature set by complementing compositional features with structural features, like, radial distribution function (RDF), FingerPrint (FP), and Smooth Overlap of Atomic Positions (SOAP). Prediction accuracies were compared with the conventional Random Forest and XGBoost models. By limiting our potential candidate search to stable (U)WBG ternary materials from mechanical hardness to softness we isolated materials systems, like, B-C-N, Mg-Si-N, K-Mg/Zn/Te-F, and K-Ca-Cl/Br with satisfactory prediction accuracies. We further validated these materials using density functional theory (DFT)-based structure optimization, and phonon calculations. We then classified them by their ductility and brittleness measures along with their thermodynamic stability assessment on the convex hull. Through this systematic validation approach, we demonstrated that matminerTL delivers robust, scalable predictions.",
     "title": "Transfer learning of superhard to flexible wide band gap inorganic materials",
+    "vector_matches": []
+  },
+  "2612.08242v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Tanveer Muntaseer"
+      },
+      {
+        "affiliation": [],
+        "name": "Paul C. H. Li"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2612.08242v1",
+    "published_date": "2026-12-04",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Computing the spin-orbit spillage of one material with DFT takes two self-consistent calculations and a post-processing step; on a laptop this was about 20 minutes for BaMg2Bi2. That is fine for one material and impossible for tens of thousands. This note explains how we trained the Orbital Graph Convolutional Neural Network (OGCNN) to predict the spillage directly from a crystal structure, and then used it on a list of 36,383 Materials Project structures. The training data are the 11,376 materials in JARVIS-DFT that have a published spillage. On 1,139 materials the model never saw, the regression error (MAE) is 0.41 and the classifier's ROC AUC is 0.79, close to published graph networks on the same target. BaMg2Bi2, held out of training completely, is predicted at 1.98 against 2.075 from DFT. We built the 36,383 input structures automatically (half from JARVIS, half through the Materials Project API), output a predicted spillage, a probability and the DFT band gap for each, flagged predictions that the model cannot be trusted on, and arrived at 44 candidates. We compare the predictions with an earlier OGCNN run on the same list and found consistency in 77% (34/44) of the candidates.",
+    "title": "From 36,383 Structures to a Short List: How We Predict the Spin-Orbit Spillage with OGCNN",
+    "vector_matches": []
+  },
+  "2612.08449v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Niccolò Baldelli"
+      },
+      {
+        "affiliation": [],
+        "name": "Filippo Vicentini"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2612.08449v1",
+    "published_date": "2026-12-05",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "We introduce a quasiparticle ansatz for Neural Quantum States that gives access to spectral functions of large two dimensional systems, constructed from a ground state expressed as a Vision Transformer with a String Bond State head. We show that by projecting the Hamiltonian onto the tangent space of a single tensor of the head of the ground state, we can compute energies and spectral weights for localized excitations from a linear eigenvalue problem. We validate the method by computing the Dynamical Structure Factor of the square lattice Heisenberg model up to $48\\times48$ sites. We perform the same calculation for the triangular lattice on systems of up to $N=1728$ spins, and argue that the magnon at the $Y_1$ point lies above the continuum edge, suggesting its decay.",
+    "title": "Large scale spectroscopy of quantum matter with quasiparticle neural quantum states",
+    "vector_matches": []
+  },
+  "2612.08627v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Yantao Wu"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2612.08627v1",
+    "published_date": "2026-12-05",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "TensorMC is a JAX-based Python library for the numerical simulation of ground states and time evolution of strongly correlated lattice models. It uses tensor network states, particularly projected entangled-pair states, as the wavefunction ansatz to perform variational Monte Carlo (VMC) calculations. The sampling is done using multiple Markov chains in parallel with batched tensors, designed to be run on GPUs. Bosonic, fermionic, and gauge-invariant ansätze share a common VMC driver. The library ships with a suite of paper-reproduction projects, each cross-checked against an independent exact benchmark, which provide the learning material and context for AI agents.",
+    "title": "TensorMC: a Python library for tensor network calculations with Monte Carlo methods",
+    "vector_matches": []
+  },
+  "2612.09154v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Sergei V. Kalinin"
+      },
+      {
+        "affiliation": [],
+        "name": "Richard Yu Liu"
+      },
+      {
+        "affiliation": [],
+        "name": "Aditya Raghavan"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2612.09154v1",
+    "published_date": "2026-12-05",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Machine learning can identify new materials, predict their properties, and propose synthesis and processing routes. Scientific discovery also requires accessing useful outcomes beyond initial observations. We introduce a likelihood-operations-reward (LOR) framework that distinguishes learned candidate distributions, operations that make new structures and processes accessible, and functional targets that guide or evaluate exploration. We investigate these relationships using FerroSim, a model of electric-field processing in a disordered ferroic lattice, with six representations of processing histories: Legendre, Fourier, and B-spline expansions, adaptive segments, operation grammars, and directly sampled waveforms. In the tested implementations, genetic and quality-diversity methods explore more complex controls than GFlowNet and guided-diffusion proposals. Direct waveform search achieves the highest terminal polarization curl across 20 disorder realizations under the implemented evaluation protocol. However, simple waveforms retain most of the discovered functionality, while the complexity required for further improvement varies considerably across representations. These results demonstrate how representation and search operations shape out-of-distribution exploration, functional discovery, and the complexity of the resulting processing histories.",
+    "title": "Evolutionary Search Beyond the Training Distribution: The Role of Genotype Spaces on Discovering Optimal Processing Histories",
+    "vector_matches": []
+  },
+  "2612.09191v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Changming Yue"
+      },
+      {
+        "affiliation": [],
+        "name": "Francesco Petocchi"
+      },
+      {
+        "affiliation": [],
+        "name": "Shintaro Takayoshi"
+      },
+      {
+        "affiliation": [],
+        "name": "Thierry Giamarchi"
+      },
+      {
+        "affiliation": [],
+        "name": "Philipp Werner"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2612.09191v1",
+    "published_date": "2026-12-05",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "K$_2$Cr$_3$As$_3$ is a quasi-one-dimensional spin-triplet superconductor that has recently attracted renewed attention following phase-sensitive experiments and photoemission studies. Standard approaches based on density functional theory and the random phase approximation fail to account for the electronic structure revealed by photoemission spectroscopy. Here, we combine an {\\it ab initio} analysis of a five-orbital extended Hubbard model with a minimal two-orbital chain model to elucidate key features of the Fermi surface and the power-law suppression of low-energy spectral weight. By comparing dynamical mean-field theory (DMFT) and extended dynamical mean-field theory (EDMFT), we demonstrate that only EDMFT, which incorporates nonlocal Coulomb interactions, correctly reproduces the observed Fermi-surface sheets. The two-orbital model derived from the EDMFT results provides an approximate realization of an SU(4) Hubbard chain and is investigated using density-matrix renormalization group (DMRG) calculations and analytical methods. While the model with {\\it ab initio} inspired local interactions yields nearly gapless Tomonaga-Luttinger-liquid behavior, it fails to reproduce the experimentally observed linear suppression of the density of states near the Fermi energy. Both the (E)DMFT and DMRG results point to a crucial role of nonlocal interactions between Cr $d$ electrons in extended molecular orbitals.",
+    "title": "Correlated electronic structure of K$_2$Cr$_3$As$_3$",
+    "vector_matches": []
+  },
+  "2612.09210v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Viera Skákalová"
+      },
+      {
+        "affiliation": [],
+        "name": "Thuy An Bui"
+      },
+      {
+        "affiliation": [],
+        "name": "Peter Kotrusz"
+      },
+      {
+        "affiliation": [],
+        "name": "Marcin Kurpas"
+      },
+      {
+        "affiliation": [],
+        "name": "Martin Lukáč"
+      },
+      {
+        "affiliation": [],
+        "name": "Paulina Jureczko"
+      },
+      {
+        "affiliation": [],
+        "name": "Martin Gmitra"
+      },
+      {
+        "affiliation": [],
+        "name": "Marian Precner"
+      },
+      {
+        "affiliation": [],
+        "name": "Peter Huťar"
+      },
+      {
+        "affiliation": [],
+        "name": "Martin Hulman"
+      },
+      {
+        "affiliation": [],
+        "name": "Philipp Kraus"
+      },
+      {
+        "affiliation": [],
+        "name": "Janina Maultzsch"
+      },
+      {
+        "affiliation": [],
+        "name": "Clemens Mangler"
+      },
+      {
+        "affiliation": [],
+        "name": "Igor Píš"
+      },
+      {
+        "affiliation": [],
+        "name": "Federica Bondino"
+      },
+      {
+        "affiliation": [],
+        "name": "Karol Hricovini"
+      },
+      {
+        "affiliation": [],
+        "name": "Christine Richter"
+      },
+      {
+        "affiliation": [],
+        "name": "Sarath Sasi"
+      },
+      {
+        "affiliation": [],
+        "name": "Ján Minár"
+      },
+      {
+        "affiliation": [],
+        "name": "Peter Bencok"
+      },
+      {
+        "affiliation": [],
+        "name": "Manuel Längle"
+      },
+      {
+        "affiliation": [],
+        "name": "Kimmo Mustonen"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2612.09210v1",
+    "published_date": "2026-12-05",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Two-dimensional (2D) materials are commonly obtained by exfoliation or epitaxial growth, leaving many theoretically predicted compounds difficult to access experimentally. Here, we demonstrate synthesis in graphene oxide (SinGO), a low-temperature wet-chemical approach that produces 2D metal iodides directly between graphene layers during the reduction of graphene oxide. By varying the metal salt precursor, we synthesize eight graphene-confined metal iodides comprising monoiodides, diiodides, and triiodides. Atomic-resolution scanning transmission electron microscopy establishes their distinct crystal structures, complemented by electron energy-loss spectroscopy and X-ray absorption spectroscopy for chemical characterization. By combining material synthesis and encapsulation in a single process, SinGO provides a versatile route to graphene-confined 2D metal iodides, with potential applicability to other material systems.",
+    "title": "Low-Temperature Synthesis of Graphene-Confined Two-Dimensional Metal Iodides",
+    "vector_matches": []
+  },
+  "2612.09299v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Haoyuan Shi"
+      },
+      {
+        "affiliation": [],
+        "name": "Henry Margasak"
+      },
+      {
+        "affiliation": [],
+        "name": "Juan José Mendoza-Arenas"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2612.09299v1",
+    "published_date": "2026-12-06",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Embedding quantum matter in optical cavities enables the manipulation of ordered phases in correlated electron systems by quantum fluctuations of light. However, the extent to which electron-photon coupling modifies superconducting correlations in such systems, and the nature of the mechanism that governs this modification, remain open questions. Here, we use matrix product states to simulate the ground state of a half-filled one-dimensional extended Hubbard model in its singlet superconducting phase, coupled to a single-mode cavity. We show that electron-photon coupling enhances singlet pairing correlations, as reflected in an increase of the charge Luttinger parameter, with an enhancement that grows with the coupling and the cavity frequency. The Luttinger-liquid description no longer holds beyond a critical coupling that increases with the cavity frequency. An analytical treatment reveals the mechanism underlying the enhancement of pairing correlations: a cavity-induced renormalization of the electron hopping, which accounts for its dependence on both the coupling strength and the cavity frequency. Our results provide theoretical insights for developing novel strategies to control the electronic properties of quantum materials.",
+    "title": "Cavity-Induced Enhancement of Singlet Pairing in a One-Dimensional Extended Hubbard Model",
+    "vector_matches": []
+  },
+  "2612.10392v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Jiarui Zhao"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2612.10392v1",
+    "published_date": "2026-12-07",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Even when a quantum Monte Carlo partition function is sign free, evaluating high-order space-time correlations and nonlocal observables typically demands specialized estimators or modified ensembles. We develop the loop-trace estimator (LTE) for stochastic series expansion simulations with a sign-free, nonbranching loop representation. By summing analytically over internal loop states, LTE converts arbitrary local insertions into ordered matrix traces and, combined with exact time slicing, decouples measurement from sampling without Trotter error. A single unmodified partition-function run simultaneously yields multipoint imaginary-time Green's functions, finite-angle noncollinear rotations, disorder operators, and reduced density matrices (RDMs). On antiferromagnetic Heisenberg chains, LTE agrees with exact diagonalization up to 16th-order unequal-time correlations, resolves 48th-order equal-time correlations on larger chains, and cuts RDM errors by over an order of magnitude relative to open-boundary sampling at equal sweep budgets via translation averaging. The principle extends directly to longitudinal fields, higher-spin, $SU(q)$, and XXZ models.",
+    "title": "Loop-Trace Estimators for Multipoint Space-Time Correlations in Quantum Monte Carlo",
+    "vector_matches": []
+  },
+  "2612.10416v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Yosep Park"
+      },
+      {
+        "affiliation": [],
+        "name": "Seong Yun Hong"
+      },
+      {
+        "affiliation": [],
+        "name": "Yeonghun Lee"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2612.10416v1",
+    "published_date": "2026-12-07",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Two-level system (TLS) defects in superconducting qubits contribute to dielectric loss and charge noise, limiting qubit coherence times. Josephson junction tunnel barriers are considered major host regions for these defects, yet identifying their atomistic structures remains challenging due to the rare-event nature of structural transitions. To overcome this bottleneck, we present a machine-learning-assisted simulated annealing approach that integrates on-the-fly machine learning force field molecular dynamics (MLFF-MD) with quantum mechanical calculations. Through nanosecond-scale simulated annealing of amorphous alumina generated from scratch, we directly sample rare atomic fluctuations and identify an oxygen-centered bistable motif characterized by abrupt changes in the local Al-O bonding environment. Subsequent density functional theory (DFT)-nudged elastic band (NEB) calculations and numerical solutions of the one-dimensional (1D) Schr{ö}dinger equation along a mass-weighted configuration coordinate reveal inter-well quantum tunneling, yielding a sub-terahertz energy-level splitting. By extending atomistic simulations to nanosecond timescales while retaining ab initio accuracy, this simulated annealing methodology is uniquely suited for investigating atomistic TLS origins and guiding materials engineering in superconducting qubits.",
+    "title": "Machine-learning-assisted simulated annealing for two-level systems in superconducting qubits",
+    "vector_matches": []
+  },
+  "2612.10595v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Dan Ye"
+      },
+      {
+        "affiliation": [],
+        "name": "Jie Li"
+      },
+      {
+        "affiliation": [],
+        "name": "Shanni Xie"
+      },
+      {
+        "affiliation": [],
+        "name": "Wenjun Xiong"
+      },
+      {
+        "affiliation": [],
+        "name": "Zi-Xiang Hu"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2612.10595v1",
+    "published_date": "2026-12-07",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "The zeros of a fractional quantum Hall (FQH) ground state encode its topological order. We study their statistics across the $ν=1/3$ transition in $H(η)=(1-η)V_1+ηV_3$. Pinning all but one electron leaves two unpinned zeros per pinned electron; their displacement ratio $ ζ=(z_1-z_{\\rm e} )/( z_2- z_{\\rm e} )$ is a local, symmetry-invariant descriptor. Bootstrap densities of $ζ$ over pinning configurations are classified by a multilayer perceptron, whose output measures zero clustering. On the disk the output changes smoothly near $η\\approx0.32$; for the $N=6$ torus it turns sharply and crosses $P({\\rm ordered})=1/2$ at $η=0.409$. An exact-diagonalization criterion using the energies alone, the sign change of $dE_0/dη=\\langle V_3\\rangle-\\langle V_1\\rangle$ within the degenerate Laughlin multiplet, gives $η_c=0.400$, in the same window as the gap minimum reported previously. The same protocol applied to rotating dipolar fermions under tilt also follows the many-body gap minimum, extending the test beyond the $V_1$--$V_3$ model (Appendix B).",
+    "title": "Machine learning zero clustering across the fractional quantum Hall transition",
+    "vector_matches": []
+  },
+  "2612.10853v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Jiyong Hyun"
+      },
+      {
+        "affiliation": [],
+        "name": "See-eun Tae"
+      },
+      {
+        "affiliation": [],
+        "name": "Dong Gwon Heo"
+      },
+      {
+        "affiliation": [],
+        "name": "Jun Yeong Heo"
+      },
+      {
+        "affiliation": [],
+        "name": "Si Hyeok Yang"
+      },
+      {
+        "affiliation": [],
+        "name": "Iksoo Jeon"
+      },
+      {
+        "affiliation": [],
+        "name": "Na Young Lee"
+      },
+      {
+        "affiliation": [],
+        "name": "Minkyu Jeong"
+      },
+      {
+        "affiliation": [],
+        "name": "Jin Woo Choi"
+      },
+      {
+        "affiliation": [],
+        "name": "Deok-Yong Cho"
+      },
+      {
+        "affiliation": [],
+        "name": "Hong Seok Lee"
+      },
+      {
+        "affiliation": [],
+        "name": "Sang Don Bu"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2612.10853v1",
+    "published_date": "2026-12-07",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Polycrystalline ferroelectric nanotubes provide a three-dimensional architecture in which radius, wall thickness, and mechanical boundary conditions influence strain, polarization, and domain configurations. This introductory review integrates four complementary research areas. First, we describe template-directed fabrication of polycrystalline nanotubes for investigating curvature, strain gradients, and finite-size effects. Second, we discuss X-ray absorption spectroscopy as a probe of local atomic coordination and ionic displacements. Third, we examine how growth kinetics and compositional control tune the size and emission wavelength of halide perovskite nanocrystals, while ligand chemistry, surface passivation, and encapsulation improve emission efficiency and stability. These insights provide a basis for exploring interfacial charge transfer and light emission in ferroelectric nanotube-nanocrystal hybrids. Finally, we review solution-processed fiber-shaped devices for energy harvesting, storage, light emission, transistor operation, and environmental sensing. The proposed integration of oxide ferroelectrics, optically active nanocrystals, and flexible fiber architectures connects dielectric polarization, interface-controlled charge transfer, and mechanically compliant processing. This review emphasizes that geometry, local structure, and interface chemistry must be considered when translating nanoscale physical properties into wearable electronics.",
+    "title": "Polycrystalline Ferroelectric Nanotubes and Related Functional Materials: From Fabrication to Wearable Electronics",
+    "vector_matches": []
+  },
+  "2612.11031v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Youssra Anene"
+      },
+      {
+        "affiliation": [],
+        "name": "Matteo Crispino"
+      },
+      {
+        "affiliation": [],
+        "name": "Luca de' Medici"
+      },
+      {
+        "affiliation": [],
+        "name": "Lorenzo Fratino"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2612.11031v1",
+    "published_date": "2026-12-07",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "We study the effect of Hund's coupling and next-nearest-neighbor hopping $t'$ on the competing Mott and antiferromagnetic phases in the half-filled two-orbital Hubbard model on the honeycomb lattice, using slave-spin mean-field theory. We construct the phase diagram for the critical interactions of the Mott and Néel transitions with respect to $t'$, a hopping that breaks particle-hole symmetry and frustrates Néel order in the strong-coupling regime. We observe that, below the Lifshitz transition at $t'/t=1/3$, the paramagnetic and antiferromagnetic solutions are insensitive to $t'$, while for $t'/t>1/3$ the critical interactions of both the Mott and the Néel transitions increase. Conversely, increasing the Hund's coupling decreases the critical interactions of both transitions, without changing the response of the Mott transition to $t'$. We also show that, in the absence of Hund's coupling, the semimetal-to-antiferromagnet transition is first order, realizing a coexistence region between a paramagnetic semimetal and an antiferromagnetic insulator; a finite Hund's coupling makes the transition continuous, and a large $t'$ makes it first order again.",
+    "title": "Néel and Mott transitions in the two-orbital Honeycomb Hubbard Model: role of Hund's coupling and next-nearest-neighbor hopping",
+    "vector_matches": []
+  },
+  "2612.11173v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Hiuyu Ting"
+      },
+      {
+        "affiliation": [],
+        "name": "Zhilong Song"
+      },
+      {
+        "affiliation": [],
+        "name": "Lixue Cheng"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2612.11173v1",
+    "published_date": "2026-12-07",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "Accelerating materials discovery requires fast classifiers that combine broad chemical intuition with 3D structural awareness and trustworthy uncertainty estimates. Multimodal and generative large language models (LLMs) bring transferable chemical knowledge, yet they are costly to train, slow to decode, and unreliable when class probabilities must be extracted from free text. Here, we evaluate compact (0.6B-4B) decision models, which bypass text generation to output class probabilities directly, and fuse them with 3D crystal graph neural networks (GNNs). Standalone decision models rival specialized predictors and similarly sized generative LLMs across experimental and crystal benchmarks, while scaling from 2B down to 0.6B parameters cuts median inference latency by ~38% and single-GPU fine-tuning time by 27-38%. With 3D structures, lightweight fusion of frozen language and geometric representations surpasses both standalone baselines in accuracy and area under the receiver operating characteristic curve (AUROC) across all six task-model combinations. It also improves temperature-calibrated probability quality, lowering negative log-likelihood by up to 12% and Brier score by up to 13% over text alone. Prioritizing the 80% most confident band-gap candidates cuts misclassifications by 27-28% relative to standalone models. More broadly, these findings challenge the default reliance on generative LLMs for scientific screening, establishing compact, non-generative multimodal fusion as a fast, trustworthy blueprint for resource-efficient materials discovery.",
+    "title": "Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction",
+    "vector_matches": []
+  },
+  "2612.11186v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Ildikó Pethes"
+      },
+      {
+        "affiliation": [],
+        "name": "Youssef Ghandaoui"
+      },
+      {
+        "affiliation": [],
+        "name": "Dóra Zalka"
+      },
+      {
+        "affiliation": [],
+        "name": "Stefan Michalik"
+      },
+      {
+        "affiliation": [],
+        "name": "Takashi Honda"
+      },
+      {
+        "affiliation": [],
+        "name": "László Pusztai"
+      },
+      {
+        "affiliation": [],
+        "name": "Ildikó Harsányi"
+      },
+      {
+        "affiliation": [],
+        "name": "Radwan Chahal"
+      },
+      {
+        "affiliation": [],
+        "name": "Pierre Lucas"
+      },
+      {
+        "affiliation": [],
+        "name": "Virginie Nazabal"
+      },
+      {
+        "affiliation": [],
+        "name": "Pál Jóvári"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2612.11186v1",
+    "published_date": "2026-12-07",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "The structure of Ge-Bi-S and Ge-Bi-Sb-S glasses with 6 - 17 at. % Bi content was investigated by neutron diffraction, X-ray diffraction, and extended X-ray absorption spectroscopy (EXAFS) at the Ge, and Sb K-edges, and Bi L3-edge complemented by Raman spectroscopy and thermal analysis. The diffraction and EXAFS data sets were fitted using the reverse Monte Carlo method. The resulting large-scale structural models were analyzed to determine short-range order parameters. The investigated glasses are chemically ordered: the experimental data can be fitted by models in which Ge, Bi, and Sb atoms have only S neighbors (and S-S bonds are present only in S-rich glasses). The constituent elements mostly follow the 8 - $N$ rule, Ge, Bi, Sb, and S atoms have 4, 3, 3, and 2 nearest neighbors, respectively. Additional correlations at 2.8 - 3.3 Å originating most probably from long Bi-S pairs were also detected.",
+    "title": "Atomic scale structure and thermal stability of Ge-Bi-S and Ge-Bi-Sb-S glasses",
+    "vector_matches": []
+  },
+  "2612.11302v1": {
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Zhaochen Liu"
+      },
+      {
+        "affiliation": [],
+        "name": "Lu Zhang"
+      }
+    ],
+    "discovery_sources": [],
+    "id": "2612.11302v1",
+    "published_date": "2026-12-07",
+    "reasoning": "Could not be analyzed by LLM.",
+    "score": 0,
+    "summary": "We introduce propagator backflow, in which a mean-field state is propagated in imaginary time with the interaction replaced by the Hartree field of the configuration being evaluated. Each amplitude is then a single determinant whose orbitals depend on the configuration. Making the field a learned function of the local environment, shared by all sites, defines a variational hierarchy. For the Hubbard model at $U/t=8$ and hole doping $1/8$, the onsite Hartree field already gives lower energies than Jastrow-backflow states, and learned local fields come within $0.4$ to $0.9\\%$ of the lowest published variational energies. At half filling for $U/t=6$ and 8, the optimized mean-field state approaches a classical Néel state that carries only the Marshall sign. Our results show that imaginary-time propagation conditioned on the configuration gives compact and interpretable backflow wave functions.",
+    "title": "Propagator Backflow: Fermionic Wave Functions from Configuration-Conditioned Imaginary-Time Evolution",
     "vector_matches": []
   }
 }
