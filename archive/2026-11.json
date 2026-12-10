@@ -20354,14 +20354,41 @@
         "name": "Tianyu Zhu"
       }
     ],
+    "categories": [
+      "physics.chem-ph",
+      "cond-mat.mtrl-sci",
+      "physics.comp-ph"
+    ],
     "discovery_sources": [],
+    "doi": null,
     "id": "2611.35224v1",
+    "matching_keywords": [
+      "machine learning"
+    ],
     "published_date": "2026-11-25",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "While focused on machine-learning acceleration for quantum chemistry and TDDFT, its application to many-body GW and Bethe-Salpeter calculations in solids partially aligns with your interest in many-body electronic structure methods.",
+    "score": 0.55,
+    "suggested_keywords": [
+      "Bethe-Salpeter equation",
+      "GW approximation",
+      "electronic excitations"
+    ],
     "summary": "Predicting electronic excitations in molecules and materials requires an accurate description of electron-hole interactions, whose computational cost grows steeply with system size. Here we present neural adaptive response functions (NARF), a machine learning framework that learns compact, atom-centered bases for electron-hole interactions, enabling excited-state calculations at much lower cost. By predicting these bases from local atomic environments, a model trained on only 706 small molecules reproduces the lowest singlet and triplet excitation energies with root-mean-square errors of 16-35 meV, while accelerating range-separated hybrid time-dependent density functional theory calculations by up to 100-fold. The same model transfers to larger systems and different density functionals without retraining, and to transition-metal complexes with fine-tuning. Furthermore, a model trained on mean-field data for small nanoclusters remains accurate in many-body $GW$ and Bethe-Salpeter calculations of unseen nanoclusters and periodic solids. This work opens up opportunities for efficient large-scale excited-state simulations, as illustrated by the absorption spectrum of a 2,520-atom pigment ring of a bacterial light-harvesting complex.",
     "title": "Learning compact and transferable representations of electron-hole interactions for large-scale excited-state simulations",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u9iWguZQMMsC",
+        "score": 0.5928800702095032
+      },
+      {
+        "liked_paper_id": "2506.22574v1",
+        "score": 0.5621505975723267
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:fPk4N6BV_jEC",
+        "score": 0.5573806166648865
+      }
+    ]
   },
   "2611.35237v1": {
     "authors": [
@@ -20425,16 +20452,37 @@
         "name": "Tushar Pandey"
       }
     ],
+    "categories": [],
     "discovery_sources": [
       "dmrg_preprints"
     ],
+    "doi": null,
     "id": "2611.35323v1",
+    "matching_keywords": [],
     "published_date": "2026-11-25",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "This article studies quantum error correction and decoding algorithms for the surface code, distinct from your preferences in condensed matter physics and superconductivity.",
+    "score": 0.2,
+    "suggested_keywords": [
+      "surface code",
+      "quantum error correction",
+      "depolarizing noise"
+    ],
     "summary": "Optimal post-selection ranks syndromes by the posterior of the most likely class, while matching decoders rank them by the complementary gap. We show that for the rotated surface code under code-capacity depolarizing noise, the gap of independent X and Z matching at distance 11 and half acceptance leaves a failure rate $310$ times the optimum at $p=0.08$, $51$ times at $p=0.11$ and about $1300$ times at $p=0.05$, against $5.4$ under uncorrelated X and Z noise with the marginal rates of $p=0.08$. We compute every class posterior by boundary matrix-product-state contraction of four stabilizer cosets. Ranked by this posterior, the matching decision is within 1.2% of optimal up to half acceptance, so the loss lies in ranking. Reweighting for Y errors removes about half of the logarithmic loss, but its gap leaves a factor $10$ to $23$ averaged over acceptance, against about $3$ under uncorrelated noise. At $p=0.08$ the acceptance-averaged loss of the independent gap grows with distance up to $d=13$.",
     "title": "Complementary-gap post-selection in the surface code under depolarizing noise",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.20106v1",
+        "score": 0.28324592113494873
+      },
+      {
+        "liked_paper_id": "2507.01856v1",
+        "score": 0.26991206407546997
+      },
+      {
+        "liked_paper_id": "2506.21431v1",
+        "score": 0.2426060438156128
+      }
+    ]
   },
   "2611.35336v1": {
     "authors": [
@@ -20532,14 +20580,40 @@
         "name": "Xue Jiang"
       }
     ],
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
     "discovery_sources": [],
+    "doi": null,
     "id": "2611.35611v1",
+    "matching_keywords": [
+      "altermagnetism",
+      "nonequilibrium"
+    ],
     "published_date": "2026-11-26",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "This paper investigates symmetry-driven electronic structure and spin dynamics in an altermagnet, aligning with your interest in quantum materials, correlated electronic states, and band topology.",
+    "score": 0.75,
+    "suggested_keywords": [
+      "altermagnetism",
+      "ultrafast spin dynamics",
+      "ferroelasticity"
+    ],
     "summary": "Ultrafast demagnetization induced by femtosecond optical excitation provides a fundamental route toward high-speed magnetic information processing. However, achieving nonvolatile and programmable control of nonequilibrium spin response remains a major challenge. Here, using first-principles calculations and real-time time-dependent density functional theory (rt-TDDFT), we investigate polarization-dependent ultrafast spin dynamics in two-dimensional ferroelastic altermagnetic V2STeO. We show that ferroelastic switching not only generates distinct spin-current responses but also strongly modifies the ultrafast demagnetization behavior through reversible reconstruction of the low energy electronic structure. In particular, the ferroelastic distortion reshapes the symmetry-protected momentum-dependent spin splitting and orbital anisotropy associated with altermagnetism, thereby altering the polarization-dependent optical excitation channels and the resulting angular momentum transfer pathways. Consequently, ferroelastic states exhibit qualitatively distinct demagnetization dynamics, ranging from rapid nonthermal quenching to nonmonotonic evolution accompanied by transient recovery. These pathways can be selectively activated by the combined action of ferroelastic switching and light polarization. Our results reveal a fundamental interplay among ferroelastic symmetry, altermagnetic spin splitting, nonequilibrium carrier dynamics, and ultrafast angular-momentum transfer, and establish ferroelastic switching as a symmetry-engineering strategy for programmable ultrafast spin manipulation in two-dimensional altermagnetic spintronic devices.",
     "title": "Ferroelasticity-Controlled Ultrafast Spin Dynamics in 2D Altermagnetic V2STeO",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.13431v1",
+        "score": 0.5643014907836914
+      },
+      {
+        "liked_paper_id": "2508.17834v1",
+        "score": 0.5123882293701172
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:M3NEmzRMIkIC",
+        "score": 0.5102332830429077
+      }
+    ]
   },
   "2611.35971v1": {
     "authors": [
@@ -20556,14 +20630,40 @@
         "name": "Michele Pizzochero"
       }
     ],
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cond-mat.mes-hall"
+    ],
     "discovery_sources": [],
+    "doi": null,
     "id": "2611.35971v1",
+    "matching_keywords": [
+      "green's function"
+    ],
     "published_date": "2026-11-26",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "This study investigates defect-induced topological electronic states in rhombohedral graphite using Green's functions and DFT, aligning well with your interests in topological band structures and material defects.",
+    "score": 0.82,
+    "suggested_keywords": [
+      "rhombohedral graphite",
+      "topological interface states",
+      "stacking faults"
+    ],
     "summary": "Rhombohedral graphite hosts topological surface states arising from the realization of the Su-Schrieffer-Heeger model in the out-of-plane direction. Here, we extend this picture from the surface to the bulk by envisioning stacking faults as designer defects for realizing topological interface states. Using density functional theory and non-equilibrium Green's function calculations, we systematically examine all symmetry-inequivalent stacking faults in rhombohedral graphite and their impact on the electronic structure. We demonstrate that these defects induce low-energy topological states localized around the fault in otherwise periodic bulk rhombohedral graphite, which exhibit a weak energy dispersion and strong sublattice polarization. We further show that electron transport is sensitive to the local stacking configuration, thus providing experimentally accessible signatures of individual stacking faults. Overall, our findings establish stacking faults as a novel route to creating topological interface states in the bulk of rhombohedral graphite via defect engineering.",
     "title": "Defect-induced topological interface states in rhombohedral graphite",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:NaGl4SEjCO4C",
+        "score": 0.4840385913848877
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:RGFaLdJalmkC",
+        "score": 0.4756712317466736
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:qjMakFHDy7sC",
+        "score": 0.44157707691192627
+      }
+    ]
   },
   "2611.36282v1": {
     "authors": [
@@ -20753,14 +20853,41 @@
         "name": "Thomas M. Truskett"
       }
     ],
+    "categories": [
+      "cond-mat.soft",
+      "cond-mat.mtrl-sci",
+      "cond-mat.stat-mech"
+    ],
     "discovery_sources": [],
+    "doi": null,
     "id": "2611.36794v1",
+    "matching_keywords": [
+      "nonequilibrium"
+    ],
     "published_date": "2026-11-27",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "This work focuses on classical soft-matter colloidal self-assembly, which falls outside your core focus on quantum materials and correlated electron physics.",
+    "score": 0.1,
+    "suggested_keywords": [
+      "colloidal assembly",
+      "Brownian dynamics",
+      "Ollivier-Ricci curvature"
+    ],
     "summary": "Nonequilibrium assembly of colloids with short-range attractive and long-range repulsive interactions can produce a wide variety of microstructures, but predicting assembly outcomes remains challenging, limiting opportunities to engineer materials with targeted properties. Here, we use Brownian dynamics simulations and experiments to study the formation of colloidal clusters that emerge in quasi-two-dimensional mixtures of large and small nonmagnetic microsphere monolayers immersed in a magnetized ferrofluid. Application of a magnetic field normal to the monolayer allows for dynamic modulation of the competition between attractions and repulsions, and hence the emergent structure and dynamics, in a manner that depends on the microsphere sizes and mixing ratio. To characterize these complex assemblies, we develop and compare complementary structural and topological cluster descriptors: a geometric classifier that resolves local symmetry via identification of crystalline alloy motifs and a force-weighted graph analysis that quantifies Olivier--Ricci curvature. We find that dynamic persistence of clusters depends nonmonotonically on microsphere size ratio, but correlates with the emergence of close-packed large-particle motifs or binary alloy structures in which large-particle cages tightly enclose small microspheres to maximize attractions. We further show that characteristic persistence times strongly anticorrelate with Ollivier-Ricci curvature of force-weighted cluster graphs across the simulated dataset. Clusters dissociate at high magnetic fields, except for in microsphere mixtures with a 2:1 radius ratio, which projects to the magic radius ratio for the stable S1 square phase in the quasi-two-dimensional monolayer.",
     "title": "Size asymmetry and dynamic cluster persistence in quasi-two-dimensional colloids with competitive interactions",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:ldfaerwXgEUC",
+        "score": 0.40674281120300293
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:NMxIlDl6LWMC",
+        "score": 0.3865323066711426
+      },
+      {
+        "liked_paper_id": "2506.13431v1",
+        "score": 0.38642269372940063
+      }
+    ]
   },
   "2611.36999v1": {
     "authors": [
@@ -21136,14 +21263,40 @@
         "name": "Joao Elias F. S. Rodrigues"
       }
     ],
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.class-ph"
+    ],
     "discovery_sources": [],
+    "doi": null,
     "id": "2611.37739v1",
+    "matching_keywords": [
+      "green's function"
+    ],
     "published_date": "2026-11-27",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "The study develops a classical electrostatics framework for anisotropic dielectric media, which has minimal overlap with many-body correlation effects or unconventional superconductors.",
+    "score": 0.2,
+    "suggested_keywords": [
+      "anisotropic dielectrics",
+      "Green's functions",
+      "electrostatics"
+    ],
     "summary": "Most crystals, textured ceramics and layered van der Waals materials are dielectrically anisotropic, yet textbook electrostatics in matter is almost always restricted to isotropic media. We give a compact, self-contained treatment of electrostatics in a linear, homogeneous, non-magnetic medium described by a symmetric, positive-definite permittivity tensor, valid in the quasistatic regime. The Green's function is obtained in one step through the metric induced by the inverse permittivity tensor, and the Dirichlet and Neumann problems are formulated with the conormal derivative. Four consequences are worked out. (i) The Coulomb interaction is non-central and, along a principal axis, is screened by the geometric mean of the two other principal permittivities, so it is least screened along the axis of largest permittivity. (ii) Beyond the dipole order the multipole moments must be adapted to the metric: the conventional traceless quadrupole tensor gives errors of 50-100% in monoclinic CdWO4, and the correct quadrupole tensor is derived. (iii) Planar grounded electrodes and insulating boundaries admit an exact point image for any orientation of the crystal axes, which gives a closed-form four-probe resistance for anisotropic conductors. (iv) A charge buried in a crystal is seen from outside at a face-dependent apparent depth and lateral position: in rutile TiO2 the apparent depth ranges from 0.72h on (001) to 1.39h on (110), and the apparent position is shifted laterally by 0.26h on (011). Finally, the Laplace problem of an anisotropic ellipsoid in an anisotropic host under a uniform field is solved in closed form; for spherical pores in rutile, component-wise isotropic estimates are off by up to 16% for the local field and 6% for the Maxwell Garnett permittivity.",
     "title": "Electrostatics of homogeneous anisotropic dielectrics: Green's function, metric-adapted multipoles, and consequences for buried charges, surface probes and inclusions",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:GnPB-g6toBAC",
+        "score": 0.34011679887771606
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:2osOgNQ5qMEC",
+        "score": 0.33281081914901733
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:M05iB0D1s5AC",
+        "score": 0.3126465082168579
+      }
+    ]
   },
   "2611.37788v1": {
     "authors": [
@@ -21230,16 +21383,39 @@
         "name": "Thomas Barthel"
       }
     ],
+    "categories": [],
     "discovery_sources": [
       "dmrg_preprints"
     ],
+    "doi": null,
     "id": "2611.37950v1",
+    "matching_keywords": [
+      "tensor network"
+    ],
     "published_date": "2026-11-27",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "This paper focuses on tensor network algorithms and quantum circuit implementations for Rényi entropy measurements, lying closer to quantum information theory than correlated electron phenomenology.",
+    "score": 0.3,
+    "suggested_keywords": [
+      "MERA",
+      "Rényi entropy",
+      "quantum circuits"
+    ],
     "summary": "The multiscale entanglement renormalization ansatz (MERA) is believed to efficiently capture low-energy states of strongly correlated quantum many-body systems and can be implemented on quantum computers with a system-size independent number of qubits using tensor Trotterization. This work describes techniques for measuring bipartite Rényi entanglement entropies of MERA states on classical computers and quantum computers using the replica trick. The causal structure of MERA enables a holographic Rényi measurement, where integer-order entropies are determined by the expectation value of cyclic shift operators on renormalized sites at the edge of causal-cone tensor networks for the subsystem boundary. On quantum computers, the measurement can be implemented for any Rényi order using fermionic Fourier transforms and parity-controlled flux operators. For the Rényi-2 entropy, simple circuits of Hadamard and CNOT gates suffice, and we describe similar custom circuits for the Rényi-3 and Rényi-4 entropies. We substantiate a time-complexity advantage for the replica-based scheme over state tomography as well as classical shadows with uniform local Pauli measurements.",
     "title": "Replica-based holographic measurement schemes for Rényi entanglement entropies on classical and quantum computers",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.20106v1",
+        "score": 0.5827916860580444
+      },
+      {
+        "liked_paper_id": "2506.14703v1",
+        "score": 0.44556570053100586
+      },
+      {
+        "liked_paper_id": "2506.21431v1",
+        "score": 0.44113659858703613
+      }
+    ]
   },
   "2611.37958v1": {
     "authors": [
@@ -21329,16 +21505,40 @@
         "name": "Eduardo Miranda"
       }
     ],
+    "categories": [
+      "cond-mat.stat-mech",
+      "cond-mat.str-el"
+    ],
     "discovery_sources": [
       "dmrg_preprints"
     ],
+    "doi": null,
     "id": "2611.39017v1",
+    "matching_keywords": [],
     "published_date": "2026-11-28",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "Focuses on non-equilibrium driving and quantum thermodynamics in 1D Luttinger liquids, which is somewhat removed from the user's emphasis on high-Tc superconductivity and multi-orbital electronic structure.",
+    "score": 0.45,
+    "suggested_keywords": [
+      "Luttinger liquid",
+      "quantum criticality",
+      "excess work"
+    ],
     "summary": "Finite-time driving of quantum systems generally produces excess energy above the quasistatic result. We study this problem for weakly driven one-dimensional critical systems in the Luttinger-liquid universality class. Combining linear response theory with bosonization, we obtain the asymptotic behavior of the excess work and show that the exponent controlling its decay is determined by the scaling dimension of the operator coupled to the source of work. We uncover a hierarchy of dynamical regimes in which this exponent increases continuously with the scaling dimension before saturating at universal plateau values. By engineering protocols with vanishing derivatives at the beginning and end of the control process, these plateaus can be systematically accessed, leading to asymptotic suppression of excess work. The resulting scaling applies to both global (bulk) and local control. We further support our analytical results with time-dependent density-matrix renormalization group calculations. Our findings establish a universal framework for understanding and optimizing finite-time control in quantum critical systems.",
     "title": "Decay of excess work in one-dimensional quantum critical systems",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:GnPB-g6toBAC",
+        "score": 0.4594428241252899
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:fPk4N6BV_jEC",
+        "score": 0.4146897494792938
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:tOudhMTPpwUC",
+        "score": 0.40051108598709106
+      }
+    ]
   },
   "2611.39040v1": {
     "authors": [
@@ -21448,14 +21648,41 @@
         "name": "Changyong Song"
       }
     ],
+    "categories": [
+      "physics.app-ph",
+      "cond-mat.mtrl-sci",
+      "physics.optics"
+    ],
     "discovery_sources": [],
+    "doi": null,
     "id": "2611.39181v1",
+    "matching_keywords": [
+      "neural network"
+    ],
     "published_date": "2026-11-29",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "While the user has an interest in X-ray probes of quantum materials, this work focuses specifically on machine learning algorithms for phase retrieval in coherent diffraction imaging rather than correlated electronic physics.",
+    "score": 0.45,
+    "suggested_keywords": [
+      "coherent diffraction imaging",
+      "X-ray free-electron laser",
+      "phase retrieval"
+    ],
     "summary": "Time-resolved coherent diffraction imaging (CDI) with ultrashort, ultraintense X-ray pulses from X-ray free-electron lasers (XFELs) has enabled the ultrafast tracking of non-equilibrium nanoscale dynamics in various materials, opening a new horizon in ultrafast science. However, current studies rely heavily on extensive human effort to retrieve the phases of single-pulse diffraction patterns, a critical bottleneck as research is accelerated by high-repetition-rate XFELs and large language models. Here we introduce k2rNN, a neural network that reconstructs r-space images from k-space patterns in a single step, together with Diffraction model V2, a physics model that generates realistic patterns. On simulated data and on experimental data from one 12-hour shift at PAL-XFEL, k2rNN outperforms existing algorithms and models in accuracy and robustness, and its lightweight variant reaches a throughput of 1,240 patterns per second. Together, they offer a significant methodological advance in time-resolved CDI, facilitating next-generation ultrafast studies.",
     "title": "Accurate non-iterative phase retrieval for time-resolved coherent diffraction imaging at X-ray free electron lasers",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u9iWguZQMMsC",
+        "score": 0.46997198462486267
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:cFHS6HbyZ2cC",
+        "score": 0.4265633523464203
+      },
+      {
+        "liked_paper_id": "2511.14505v1",
+        "score": 0.4195660948753357
+      }
+    ]
   },
   "2611.39275v1": {
     "authors": [
@@ -22001,14 +22228,39 @@
         "name": "Bin-Bin Mao"
       }
     ],
+    "categories": [
+      "cond-mat.str-el"
+    ],
     "discovery_sources": [],
+    "doi": null,
     "id": "2611.41113v1",
+    "matching_keywords": [
+      "quantum monte carlo"
+    ],
     "published_date": "2026-11-30",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "The study investigates quantum critical phenomena and low-energy spectra using quantum Monte Carlo, touching upon theoretical many-body physics themes relevant to correlated systems.",
+    "score": 0.55,
+    "suggested_keywords": [
+      "surface criticality",
+      "entanglement spectrum",
+      "quantum Monte Carlo"
+    ],
     "summary": "How is physical surface criticality encoded in the low-energy entanglement spectrum? Here we show that the entanglement spectrum provides a way to separate the surface degrees of freedom from the bulk, revealing distinct physical mechanisms underlying different surface critical regimes. We study the (2+1)-dimensional transverse-field Ising model at its bulk quantum critical point, taking a complete physical surface chain as the subsystem. By combining the reduced density matrix sampling and the multi-replica tricks in quantum Monte Carlo, we investigate the low-energy spectra and magnetic responses of the corresponding entanglement Hamiltonian. In the ordinary regime, the low-energy spectrum exhibits finite gaps in the probed momentum sectors, consistent with a surface behavior governed by bulk critical fluctuations. In the extraordinary regime, an increasingly near-degenerate zero-momentum doublet emerges, reflecting the spectral signature expected from surface ordering. Most intriguingly, near the special coupling, both low-energy gaps display similar power-law scaling, with effective exponents close to 1/2. This behavior points to a nontrivial interplay between bulk critical fluctuations and gapless surface degrees of freedom. Our results demonstrate that the entanglement spectrum does more than characterize the surface excitations: it offers a distinct perspective on how bulk and surface critical modes organize and interact across different surface critical regimes.",
     "title": "Surface criticality in the low-energy entanglement spectrum of the (2+1)D transverse-field Ising model",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.15516v1",
+        "score": 0.5615143775939941
+      },
+      {
+        "liked_paper_id": "2506.14703v1",
+        "score": 0.5599569082260132
+      },
+      {
+        "liked_paper_id": "2507.00837v1",
+        "score": 0.553986132144928
+      }
+    ]
   },
   "2611.41358v1": {
     "authors": [
@@ -22021,16 +22273,39 @@
         "name": "Zeki Zeybek"
       }
     ],
+    "categories": [
+      "math.OC"
+    ],
     "discovery_sources": [
       "dmrg_preprints"
     ],
+    "doi": null,
     "id": "2611.41358v1",
+    "matching_keywords": [],
     "published_date": "2026-11-30",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "Although it draws on DMRG and PEPS concepts, the paper applies tensor networks to black-box optimization algorithms rather than correlated electron systems.",
+    "score": 0.3,
+    "suggested_keywords": [
+      "PEPS optimization",
+      "tensor networks",
+      "black-box optimization"
+    ],
     "summary": "Optimization algorithms are used virtually everywhere in science and engineering. They can be roughly categorized into gradient-based and gradient-free algorithms. Gradient-based algorithms are efficient when reliable derivative information is available. However, derivatives may be costly, noisy, or unavailable, for example when objective evaluations rely on measurements or the landscape is rugged. Gradient-free algorithms are useful in that setting, but representing and updating an effective search strategy becomes challenging in high-dimensional search spaces. Here, we consider a gradient-free probabilistic optimization framework employing projected entangled pair states (PEPS), which we call PEPS-Opt. In this approach, a probability distribution parameterized by a PEPS is iteratively refined to favor configurations with better objective values. We employ a DMRG-like local sweep algorithm that exploits the multilinear structure of the PEPS to update its tensors. We extend direct sampling to 1-norm parameterized PEPS and introduce quantics PEPS with Gray-code encoding for continuous optimization variables. The method is benchmarked on continuous functions, Ising spin glasses, and parameter optimization of the quantum approximate optimization algorithm (QAOA), using both exact and shot-noise-limited objective evaluations. Across these problems, PEPS-Opt achieves competitive performance with established gradient-free optimizers, proving particularly effective on rugged landscapes and for deeper QAOA circuits, while remaining robust under finite-shot measurement noise.",
     "title": "Learning Probability Distributions for Black-Box Optimization with Projected Entangled Pair States",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.20106v1",
+        "score": 0.5751073956489563
+      },
+      {
+        "liked_paper_id": "2506.11227v1",
+        "score": 0.5360054969787598
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u9iWguZQMMsC",
+        "score": 0.5014802813529968
+      }
+    ]
   },
   "2611.41410v1": {
     "authors": [
@@ -22316,14 +22591,40 @@
         "name": "Christoph Schran"
       }
     ],
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.chem-ph"
+    ],
     "discovery_sources": [],
+    "doi": null,
     "id": "2611.41780v1",
+    "matching_keywords": [
+      "machine learning"
+    ],
     "published_date": "2026-11-30",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "This paper investigates high-pressure superionic water phases and proton transport, which diverges substantially from your core interests in correlated electron systems and unconventional superconductors.",
+    "score": 0.15,
+    "suggested_keywords": [
+      "superionic phase",
+      "extreme pressure",
+      "nanoconfinement"
+    ],
     "summary": "Confined at the nanoscale, water forms phases with no bulk counterpart. It turns superionic at around 10 GPa, an order of magnitude below bulk, while preserving its molecular identity. In contrast, bulk water becomes superionic and non-molecular only under extreme conditions, beyond 100 GPa and thousands of kelvin. How these two superionic states connect, where confinement meets extreme pressure, remains unexplored. Here, using machine learning potentials at first-principles accuracy, we map the phase behaviour of water confined between idealised walls from ambient conditions to 550 GPa. We find that confined water hosts two distinct superionic states: a molecular one that persists up to 225 GPa, and an atomic one with symmetric O-H-O bonds at even higher pressures. Across this crossover, proton transport changes from the Grotthuss mechanism to angular hops of the hydrogens about the oxygens. Replacing the idealised walls with fully flexible diamond surfaces, we find that both transport regimes persist. Electronically, the oxygen lone pairs survive compression and the band gap of the water-wall system falls well below that of bulk water. Confinement thus opens a new route to high-pressure phases of water, reshaping its structure, proton dynamics and electronic properties alike.",
     "title": "From molecular to atomic superionic water under extreme confinement and pressure",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u_35RYKgDlwC",
+        "score": 0.5256847143173218
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:fPk4N6BV_jEC",
+        "score": 0.48653894662857056
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:f2IySw72cVMC",
+        "score": 0.45968884229660034
+      }
+    ]
   },
   "2611.41818v1": {
     "authors": [
@@ -22550,14 +22851,40 @@
         "name": "Liang Wu"
       }
     ],
+    "categories": [
+      "cond-mat.mes-hall",
+      "cond-mat.mtrl-sci"
+    ],
     "discovery_sources": [],
+    "doi": null,
     "id": "2612.00244v1",
+    "matching_keywords": [
+      "green's function"
+    ],
     "published_date": "2026-11-30",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "This experimental and DFT study of a layered transition-metal chalcogenide connects to quantum materials research, though its primary focus is on nonlinear optics and second harmonic generation rather than unconventional superconductivity or strong correlations.",
+    "score": 0.5,
+    "suggested_keywords": [
+      "van der Waals semiconductors",
+      "second harmonic generation",
+      "chiral materials"
+    ],
     "summary": "Second harmonic generation (SHG) in van der Waals semiconductors has attracted considerable interest for integrated photonics, particularly in materials that remain noncentrosymmetric beyond the monolayer limit. However, emerging material candidates are underexplored, and the evolution of the susceptibility as these systems are thinned from the bulk to a few atomic layers remains incompletely understood. Here, we experimentally observe giant room-temperature SHG in thin films of the chiral van der Waals semiconductor AgCrP$_2$Se$_6$, with the peak intensity in a 12 nm sample reaching 115 times that of our GaAs reference. We find that this is due to cavity enhancement combined with a strong SHG susceptibility of $χ_{xxx}=460 \\pm 60$ pm/V at 800 nm excitation, establishing AgCrP$_2$Se$_6$ as one of the strongest reported bulk nonlinear van der Waals semiconductors at comparable above-gap excitation energies. Further, we develop a framework for thickness-dependent SHG studies that simultaneously models cavity enhancement and surface susceptibility based on the Green's function method of nonlinear optics. We demonstrate that the primary experimental signature of surface susceptibility is in samples thinner than 10 nm, where it can explain an anomalously suppressed SHG intensity. We investigate this thinner-than-10-nm regime with first-principles calculations, and demonstrate that the surfaces of thin films modify their electronic structure and intrinsic SHG coefficients. Our results highlight emerging transition-metal phosphorus chalcogenides as candidates for nonlinear optics, and show that cavity enhancement and surface contributions must be simultaneously considered for the accurate interpretation of SHG experiments in vdW semiconductors.",
     "title": "Giant Cavity-Enhanced Second Harmonic Generation in the Chiral van der Waals Semiconductor AgCrP$_2$Se$_6$ at Room Temperature",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.21480v1",
+        "score": 0.4475085139274597
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:4fKUyHm3Qg0C",
+        "score": 0.4350077509880066
+      },
+      {
+        "liked_paper_id": "2506.22435v1",
+        "score": 0.42282724380493164
+      }
+    ]
   },
   "2612.00412v1": {
     "authors": [
