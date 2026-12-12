@@ -735,16 +735,40 @@
         "name": "Indrakshi Raychowdhury"
       }
     ],
+    "categories": [],
     "discovery_sources": [
       "dmrg_preprints"
     ],
+    "doi": null,
     "id": "2612.03193v1",
+    "matching_keywords": [
+      "matrix product state",
+      "tensor network"
+    ],
     "published_date": "2026-12-02",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "While it focuses on quantum simulation and lattice gauge theory, the use of tensor networks and quantum many-body dynamics loosely connects to the user's theoretical physics background.",
+    "score": 0.45,
+    "suggested_keywords": [
+      "lattice gauge theory",
+      "quantum simulation",
+      "tensor network methods"
+    ],
     "summary": "We study the real-time dynamics of a pure $(2+1)$-dimensional $\\mathbb Z_2$ gauge theory on an 80-site square lattice using 63 superconducting qubits on an IBM quantum processing unit (QPU). The direct lattice contains 142 gauge links, while an exact solution of Gauss's law leaves 63 independent plaquette variables to be represented by the qubit register. Using the measured flux profiles, we demonstrate in our QPU experiment a finite-time crossover in string persistence between magnetic-to-electric coupling ratios $K/Γ=1$ and 2. Across this interval, the time-averaged loss of central flux overtakes the independent-spin value, while the contrast with the surrounding flux decreases. The scan over nine magnetic couplings connects the persistent string at weak coupling with its oscillatory relaxation at stronger coupling. The lower electric cost of bending a string helps explain its response relative to the surrounding bulk. In the loop quench, we find that the elementary-loop occupation reaches its first maximum before the total flux, revealing a change in the arrangement of flux as the electric energy continues to grow. We also study coupling ramps, for which the QPU measurements resolve the early central-link dynamics and matrix product states characterize the transverse broadening. To reconstruct these observables, we use depth-matched reference circuits and symmetry pooling to mitigate errors in two-spin and four-spin correlators. Comparisons with Pauli propagation and tensor networks connect the measurements to the dynamics of an extended gauge field.",
     "title": "Observing Loop dynamics and a crossover in string persistence in $2+1$dimensional 80-site $\\mathbb Z_2$ gauge theory",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.11227v1",
+        "score": 0.47862720489501953
+      },
+      {
+        "liked_paper_id": "2506.14703v1",
+        "score": 0.4726170301437378
+      },
+      {
+        "liked_paper_id": "2506.21480v1",
+        "score": 0.4476887583732605
+      }
+    ]
   },
   "2612.03405v1": {
     "authors": [
@@ -1212,7 +1236,7 @@
       },
       {
         "liked_paper_id": "2506.13431v1",
-        "score": 0.5272647142410278
+        "score": 0.5272646546363831
       }
     ]
   },
@@ -1434,15 +1458,15 @@
     "vector_matches": [
       {
         "liked_paper_id": "2506.13431v1",
-        "score": 0.6202870011329651
+        "score": 0.6202870607376099
       },
       {
         "liked_paper_id": "yBtX0C4AAAAJ:2osOgNQ5qMEC",
-        "score": 0.5403381586074829
+        "score": 0.5403382182121277
       },
       {
         "liked_paper_id": "2506.15516v1",
-        "score": 0.5392459630966187
+        "score": 0.5392460227012634
       }
     ]
   },
@@ -2013,16 +2037,42 @@
         "name": "Raul Tempone"
       }
     ],
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "math.NA",
+      "math.PR"
+    ],
     "discovery_sources": [
       "dmrg_preprints"
     ],
+    "doi": null,
     "id": "2612.05598v1",
+    "matching_keywords": [],
     "published_date": "2026-12-03",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "The paper presents numerical algorithms for stochastic chemical reaction networks, bearing little relevance to solid-state physics or strongly correlated materials.",
+    "score": 0.15,
+    "suggested_keywords": [
+      "rare event simulation",
+      "stochastic reaction networks",
+      "tensor train format"
+    ],
     "summary": "We consider rare-event estimation for stochastic reaction networks, where standard Monte Carlo simulation becomes inefficient due to high relative variance of the underlying random variable. We formulate variance reduction as a stochastic optimal control problem and use its linear Kolmogorov backward equation representation to construct near-optimal importance sampling propensities. The high-dimensional value function is approximated offline in low-rank tensor train format on a truncated state space, while the forward trajectories are simulated with the stochastic simulation algorithm under the same controlled propensities used in the likelihood ratio. Consequently, tensor train truncation affects the efficiency of the change of measure, but the final importance sampling estimator remains unbiased. We provide an error analysis relating the accuracy of the backward equation solution with the resulting variance. Numerical results show substantial variance and CPU-time reductions compared with standard Monte Carlo.",
     "title": "Tensor Train Importance Sampling for Unbiased Estimation of Rare Event Probabilities for Stochastic Reaction Networks",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.20106v1",
+        "score": 0.4606611728668213
+      },
+      {
+        "liked_paper_id": "2506.17015v1",
+        "score": 0.3569639325141907
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:pyW8ca7W8N0C",
+        "score": 0.3343006372451782
+      }
+    ]
   },
   "2612.05603v1": {
     "authors": [
@@ -3499,14 +3549,39 @@
         "name": "Yinwei Li"
       }
     ],
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
     "discovery_sources": [],
+    "doi": null,
     "id": "2612.07763v1",
+    "matching_keywords": [
+      "machine learning"
+    ],
     "published_date": "2026-12-04",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "This study employs first-principles calculations and crystal structure searches to explore high-pressure phase stability in complex oxides, sharing some methodological overlap with condensed matter materials research.",
+    "score": 0.65,
+    "suggested_keywords": [
+      "high-pressure physics",
+      "first-principles calculations",
+      "crystal structure prediction"
+    ],
     "summary": "Mg-silicates are among the most abundant minerals in planetary interiors and may represent potential hosts for helium incorporation. However, how helium interacts with dense silicate frameworks and the mechanisms enabling its incorporation remain largely unknown. Here, combining machine learning-accelerated crystal structure searches with first-principles calculations, we investigate helium-silicate system to explore material physics underlying this problem and finally identify two remarkable stable helium silicates, Mg$_2$SiO$_4$He and Mg$_2$SiO$_4$He$_2$, at 250-930 GPa and 0 K. Quasi-harmonic free-energy calculations further show that the stability window can be substantially lowered toward pressures near 135 GPa under thermal conditions. These phases stabilize via pressure-induced reorganization of post-perovskite-derived Mg-Si-O frameworks, generating interstitial cavities that trap helium without direct chemical bonding. Quantitative analysis suggests that favorable volume reduction plays a dominant role in their stabilization as pressure increases. These results establish a new class of He-bearing dense silicates, provide a microscopic perspective on how inert helium may be accommodated in chemically realistic silicate frameworks under extreme conditions. The overlap between the predicted stability fields and extreme pressure-temperature conditions relevant to planetary interiors suggests that Mg-silicate frameworks may represent previously unrecognized hosts for helium.",
     "title": "Helium Trapping in Mg-Silicates at Multi-Megabar Pressures",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.23823v1",
+        "score": 0.4638415277004242
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u_35RYKgDlwC",
+        "score": 0.41035890579223633
+      },
+      {
+        "liked_paper_id": "2506.15516v1",
+        "score": 0.4054926633834839
+      }
+    ]
   },
   "2612.07767v1": {
     "authors": [
@@ -3719,16 +3794,42 @@
         "name": "Annabelle Bohrdt"
       }
     ],
+    "categories": [
+      "cond-mat.str-el"
+    ],
     "discovery_sources": [
       "dmrg_preprints"
     ],
+    "doi": null,
     "id": "2612.07965v1",
+    "matching_keywords": [
+      "cuprate",
+      "resonant inelastic x-ray scattering"
+    ],
     "published_date": "2026-12-04",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "It investigates microscopic parameters in cuprates using resonant x-ray scattering data and correlated many-body models, bridging your interests in resonant scattering and correlated electron physics.",
+    "score": 0.9,
+    "suggested_keywords": [
+      "resonant inelastic x-ray scattering",
+      "cuprate ladders",
+      "Hamiltonian learning"
+    ],
     "summary": "The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handful of microscopic parameters. Yet, these parameters are not known a priori. Spectroscopic measurements such as the dynamical spin structure factor resolve magnetic excitations in momentum and energy and are highly sensitive to such couplings. However, inferring the parameters from a measured spectrum is a hard inverse problem, as every candidate parameter set requires an expensive many-body simulation and distinct sets can produce nearly indistinguishable spectra. We introduce a machine-learning-driven inference pipeline that reconstructs microscopic Hamiltonian parameters from a single measured spectrum. It has four steps: i) Space-filling sampling designs and tensor-network simulations generate a database of spectra, from which ii) a convolutional network distills multi-scale features, iii) a Gaussian process locates the optimal parameters globally, iv) and a differentiable neural surrogate refines them locally. Benchmarked on simulated spectra of doped cuprate ladders with known parameters, the pipeline recovers the couplings of extended Fermi-Hubbard and $t$-$J$ models accurately, although the nearest-neighbor interaction between holes remains difficult to determine from the spin spectrum. Applied to resonant inelastic x-ray scattering data on the cuprate ladder compound Sr$_{14}$Cu$_{24}$O$_{41}$, the pipeline infers parameters in agreement with previous studies of the extended Fermi-Hubbard description, among them an attractive interaction between doped holes, and extends the analysis to $t$-$J$ models that had not been examined in this context. Being agnostic to the model and the probe, the pipeline opens a route to systematic Hamiltonian reconstruction across quantum materials.",
     "title": "Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.11227v1",
+        "score": 0.5446823835372925
+      },
+      {
+        "liked_paper_id": "2506.11222v1",
+        "score": 0.5388830304145813
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u9iWguZQMMsC",
+        "score": 0.5343753099441528
+      }
+    ]
   },
   "2612.07979v1": {
     "authors": [
@@ -3882,16 +3983,43 @@
         "name": "Yantao Wu"
       }
     ],
+    "categories": [
+      "cond-mat.str-el",
+      "physics.comp-ph"
+    ],
     "discovery_sources": [
       "dmrg_preprints"
     ],
+    "doi": null,
     "id": "2612.08627v1",
+    "matching_keywords": [
+      "tensor network",
+      "variational monte carlo"
+    ],
     "published_date": "2026-12-05",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "This work presents a numerical library for strongly correlated lattice models using tensor networks and Monte Carlo, aligning with your interest in many-body computational solvers.",
+    "score": 0.7,
+    "suggested_keywords": [
+      "tensor network states",
+      "variational Monte Carlo",
+      "strongly correlated electrons"
+    ],
     "summary": "TensorMC is a JAX-based Python library for the numerical simulation of ground states and time evolution of strongly correlated lattice models. It uses tensor network states, particularly projected entangled-pair states, as the wavefunction ansatz to perform variational Monte Carlo (VMC) calculations. The sampling is done using multiple Markov chains in parallel with batched tensors, designed to be run on GPUs. Bosonic, fermionic, and gauge-invariant ansätze share a common VMC driver. The library ships with a suite of paper-reproduction projects, each cross-checked against an independent exact benchmark, which provide the learning material and context for AI agents.",
     "title": "TensorMC: a Python library for tensor network calculations with Monte Carlo methods",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.20106v1",
+        "score": 0.6782870292663574
+      },
+      {
+        "liked_paper_id": "2506.17015v1",
+        "score": 0.5293492078781128
+      },
+      {
+        "liked_paper_id": "2507.01856v1",
+        "score": 0.5250185132026672
+      }
+    ]
   },
   "2612.09134v1": {
     "authors": [
@@ -4271,15 +4399,15 @@
     "vector_matches": [
       {
         "liked_paper_id": "yBtX0C4AAAAJ:isC4tDSrTZIC",
-        "score": 0.4736851155757904
+        "score": 0.473685085773468
       },
       {
         "liked_paper_id": "yBtX0C4AAAAJ:MXK_kJrjxJIC",
-        "score": 0.40932759642601013
+        "score": 0.4093276560306549
       },
       {
         "liked_paper_id": "yBtX0C4AAAAJ:M05iB0D1s5AC",
-        "score": 0.40066108107566833
+        "score": 0.40066102147102356
       }
     ]
   },
@@ -5107,14 +5235,39 @@
         "name": "Qunchao Fan"
       }
     ],
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
     "discovery_sources": [],
+    "doi": null,
     "id": "2612.11853v1",
+    "matching_keywords": [
+      "neural network"
+    ],
     "published_date": "2026-12-07",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "The paper focuses on graph neural networks for inorganic crystal surface energies and morphologies, which is outside your primary focus on correlated oxides and high-temperature superconductivity.",
+    "score": 0.25,
+    "suggested_keywords": [
+      "surface energy",
+      "graph convolutional networks",
+      "Wulff morphology"
+    ],
     "summary": "Crystal surfaces govern heterogeneous catalysis, corrosion resistance, crystal growth, and the equilibrium morphology of functional materials, yet the underlying surface energy is costly to obtain. Machine-learning surrogate models offer a promising route, but their graph representations are designed for three-dimensionally periodic crystals and break down at surfaces where periodicity along the surface normal is truncated. Here we present the surface graph convolutional neural network (SGCNN), which embeds the bulk crystal into the slab graph to preserve the bulk coordination environment of surface atoms and remedy the broken periodicity. Trained on nearly 18,000 surface samples, the model predicts surface energies with an MAE of 7.6 meV Å-2 and R2=0.88, a 12% reduction in error compared with CGCNN (8.6 meV Å-2). We further demonstrate that the model trained on computationally cheaper surfaces can be extrapolated to complex surfaces that are expensive to calculate. Moreover, the model achieves DFT-level accuracy in predicting Wulff morphologies and recovers 11 out of 18 experimentally observed facets for 10 of 12 intermetallic compounds, providing valuable data for the community.",
     "title": "Surface graph convolutional neural networks for surface energy prediction and equilibrium morphology of inorganic crystals",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u_35RYKgDlwC",
+        "score": 0.4661972224712372
+      },
+      {
+        "liked_paper_id": "2506.13359v1",
+        "score": 0.3976573944091797
+      },
+      {
+        "liked_paper_id": "2511.14505v1",
+        "score": 0.3900493085384369
+      }
+    ]
   },
   "2612.11881v1": {
     "authors": [
@@ -7167,16 +7320,44 @@
         "name": "Markus Reiher"
       }
     ],
+    "categories": [
+      "physics.chem-ph",
+      "cond-mat.str-el",
+      "cs.AI",
+      "physics.comp-ph"
+    ],
     "discovery_sources": [
       "dmrg_preprints"
     ],
+    "doi": null,
     "id": "2612.15591v1",
+    "matching_keywords": [
+      "density matrix renormalization group"
+    ],
     "published_date": "2026-12-06",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "Although DMRG is an important correlated-electron method, the paper focuses primarily on AI-driven software development for quantum chemistry rather than condensed matter materials.",
+    "score": 0.4,
+    "suggested_keywords": [
+      "density matrix renormalization group",
+      "quantum chemistry",
+      "AI-assisted coding"
+    ],
     "summary": "Autonomous artificial intelligence (AI) agents are rapidly changing how scientific research and software are produced. We present VibeMaquis, an open-source, spin-adapted, and GPU-accelerated density matrix renormalization group (DMRG) program for quantum chemistry written entirely by AI agents. Guided by domain expertise with comparatively little effort, the agents built the package from scratch in a few months, a task that has traditionally required years of dedicated development. In our measurements on standard benchmark systems, executed on a single node with four GH200 GPUs, VibeMaquis is several times faster than other open-source multi-GPU DMRG programs and more than an order of magnitude faster than the a CPU alternative executed on 1024 cores. Finally, we discuss what this new mode of software development, prompted by a domain expert and facilitated by AI agents, implies for the future quantum chemical software development and the training of domain experts.",
     "title": "When the Code Writes Itself: AI Agents Are Reshaping the Development of Complex Software in Quantum Chemistry",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:tOudhMTPpwUC",
+        "score": 0.4082943797111511
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u9iWguZQMMsC",
+        "score": 0.3983909785747528
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:fPk4N6BV_jEC",
+        "score": 0.39551669359207153
+      }
+    ]
   },
   "2612.15644v1": {
     "authors": [
@@ -7242,14 +7423,40 @@
         "name": "Victor Galitski"
       }
     ],
+    "categories": [
+      "cond-mat.supr-con",
+      "cond-mat.str-el"
+    ],
     "discovery_sources": [],
+    "doi": null,
     "id": "2612.15694v1",
+    "matching_keywords": [
+      "cuprate"
+    ],
     "published_date": "2026-12-09",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "This paper directly addresses the origin of strange metallicity and charge organization in high-temperature cuprate superconductors, closely matching your interests in cuprate physics and charge correlations.",
+    "score": 0.95,
+    "suggested_keywords": [
+      "strange metallicity",
+      "cuprate superconductors",
+      "marginal Fermi liquid"
+    ],
     "summary": "A theory of strange metals in high-temperature superconducting cuprates is presented. Its central ingredient is the charge disorder of the dopants, which pins charged Néel domain walls into a glass. The glass rearrangements are shown to behave as two-level systems with approximately flat density of states. First, we demonstrate that a hole strongly binds to a domain wall and calculate the wall energy as a function of the linear density of interacting holes. The wall becomes energetically favorable at about 1/3 linear filling. Further doping produces itinerant carriers between the walls. The naive Luttinger theorem is violated for them, since some holes are \"eaten up\" by the walls. The nearest-neighbor hops are suppressed by the short-range Néel order, which leads to a pseudogap at the antinodes. We then examine the energetics of the walls in a random potential of the dopants using classical Monte-Carlo annealing to find the local glassy minima and low-energy hole moves. A central result of the paper is that the density-of-states of the wall moves is remarkably flat down to very low temperatures (cut off only by the system size). We then requantize the holes to examine their low-energy glassy moves, which leads to the standard picture of two-level systems (TLSs). This naturally leads to linear-in-$T$ heat capacity and resistivity - the strange metal. Mass renormalization of the pseudogapped holes gives rise to an additional logarithmic correction to the specific heat - the \"marginal Fermi liquid.\" Finally, we show that interactions between the TLSs mediated by the itinerant holes result in a Lorentzian distribution of TLS asymmetries, whose low-energy density of states does not depend on the TLS number. When these interactions dominate, this leads to the Planckian coefficient universally of order one by the same mechanism that was proposed to explain the universality of glasses.",
     "title": "Charged Glass Mechanism of Strange Metallicity in High-Temperature Superconductors",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.15770v1",
+        "score": 0.5722123980522156
+      },
+      {
+        "liked_paper_id": "2506.21480v1",
+        "score": 0.5605957508087158
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:iH-uZ7U-co4C",
+        "score": 0.5532090067863464
+      }
+    ]
   },
   "2612.15802v1": {
     "authors": [
@@ -7893,16 +8100,37 @@
         "name": "Huangjun Zhu"
       }
     ],
+    "categories": [],
     "discovery_sources": [
       "dmrg_preprints"
     ],
+    "doi": null,
     "id": "2612.17178v1",
+    "matching_keywords": [],
     "published_date": "2026-12-10",
-    "reasoning": "Could not be analyzed by LLM.",
-    "score": 0,
+    "reasoning": "This paper focuses on quantum computing measurement optimization for molecular chemistry, which diverges from the user's primary focus on correlated electron systems, superconductivity, and electronic structure.",
+    "score": 0.2,
+    "suggested_keywords": [
+      "quantum chemistry",
+      "Clifford circuits",
+      "shadow estimation"
+    ],
     "summary": "Estimating molecular energies on quantum computers requires coordinating circuit selection with shot allocation. From a state-independent confidence bound, we derive marginal gains that guide both tasks and concentrate shots on a compact circuit library. Optimal continuous shot fractions are independent of the total budget and can be rounded once to construct a repeatable batch. At depth two and beyond, sequential gate fixing can obscure interlayer dependencies induced by overlapping light cones and favor identity gates in the deepest two-qubit layer. We instead optimize a smooth product ensemble of Clifford circuits jointly across layers using exact tensor-network gradients. Conditional projection then yields a deterministic circuit without decreasing the expected score. Across seven molecules with $8$--$20$ qubits, our method reduces the estimated shot count for chemical accuracy relative to product-basis ShadowGrouping by a median of $55\\%$ at depth two and $64\\%$ at depth three (up to a factor of $8.1$), while cutting the number of distinct circuits on HCl by over two orders of magnitude.",
     "title": "Joint Optimization of Shallow Clifford Measurements for Molecular Energy Estimation",
-    "vector_matches": []
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.20106v1",
+        "score": 0.47695106267929077
+      },
+      {
+        "liked_paper_id": "2506.11227v1",
+        "score": 0.4748555123806
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u9iWguZQMMsC",
+        "score": 0.4661729037761688
+      }
+    ]
   },
   "2612.17286v1": {
     "authors": [
