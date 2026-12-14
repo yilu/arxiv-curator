@@ -2298,6 +2298,7 @@
     ]
   },
   "2612.05762v1": {
+    "analysis_model": "gemini-3.8-flash",
     "authors": [
       {
         "affiliation": [],
@@ -2317,32 +2318,39 @@
     ],
     "discovery_sources": [],
     "doi": null,
+    "finding": "Electronic correlations induce a strong frequency dependence in electron-phonon coupling, creating particle-hole asymmetric scattering that reproduces unconventional Seebeck coefficient behavior seen in hole-doped cuprates.",
     "id": "2612.05762v1",
     "matching_keywords": [
       "cuprate"
     ],
+    "method": "Supercell finite-difference DMFT on the Hubbard-Holstein model",
     "published_date": "2026-12-03",
-    "reasoning": "This work directly combines dynamical mean-field theory (DMFT) with strongly correlated physics in the Hubbard-Holstein model and discusses direct implications for hole-doped cuprate superconductors.",
-    "score": 0.95,
+    "reading_note": {
+      "evidence": "A sufficiently large supercell (16 × 16) is used to converge the interpolated q-dependent e-ph coupling.",
+      "note": "Calculations employ a 16x16 finite-difference supercell to accurately obtain momentum-dependent electron-phonon coupling across the Brillouin zone within DMFT.",
+      "page": 2
+    },
+    "reasoning": "Develops a DMFT-based approach to frequency-dependent electron-phonon interactions relevant to transport and spectroscopic anomalies in cuprates.",
+    "score": 0.75,
     "suggested_keywords": [
-      "dynamical mean-field theory",
+      "Hubbard-Holstein model",
       "electron-phonon coupling",
-      "cuprate superconductors"
+      "Seebeck coefficient"
     ],
     "summary": "Electronic correlation both renormalizes the strength of the coupling between electrons and phonons and introduces less explored many-body effects such as a dependence of the coupling on electronic frequency. In this letter, we develop a supercell finite-difference method to calculate the correlation-renormalized electron-phonon coupling at all phonon wavevectors within dynamical mean-field theory and use the results to calculate the phonon contribution to the electrical resistivity and Seebeck coefficient. Working with the Hubbard-Holstein model, we find that correlation introduces a strong frequency dependence in the electron-phonon coupling which leads to a large particle-hole asymmetry in the scattering of electrons by phonons and an unconventional sign and temperature dependence of the Seebeck coefficient, even when the electron-phonon interaction accounts for a minority of the total scattering. This trend in the Seebeck coefficient is similar to observed behavior in hole-doped cuprates, calling for further investigation of the role of strongly correlated electron-phonon coupling in real materials.",
     "title": "Unconventional Thermoelectricity from Dynamical Electron-Phonon Coupling",
     "vector_matches": [
       {
         "liked_paper_id": "2506.22435v1",
-        "score": 0.5999426245689392
+        "score": 0.5999425649642944
       },
       {
         "liked_paper_id": "yBtX0C4AAAAJ:4fKUyHm3Qg0C",
-        "score": 0.5395187139511108
+        "score": 0.5395185947418213
       },
       {
         "liked_paper_id": "2506.15770v1",
-        "score": 0.504560649394989
+        "score": 0.5045605897903442
       }
     ]
   },
@@ -4127,6 +4135,7 @@
     ]
   },
   "2612.09191v1": {
+    "analysis_model": "gemini-3.8-flash",
     "authors": [
       {
         "affiliation": [],
@@ -4157,32 +4166,34 @@
       "dmrg_preprints"
     ],
     "doi": null,
+    "finding": "Nonlocal Coulomb interactions captured by EDMFT are essential to reproduce the experimental Fermi surface of quasi-one-dimensional K2Cr3As3, though minimal models still miss the linear suppression of low-energy spectral weight.",
     "id": "2612.09191v1",
     "matching_keywords": [
       "hubbard model"
     ],
+    "method": "EDMFT and DMRG on extended multi-orbital Hubbard models for K2Cr3As3",
     "published_date": "2026-12-05",
-    "reasoning": "Directly matches your interest in dynamical mean-field theory (DMFT/EDMFT) applied to correlated electronic structures and unconventional superconductors.",
-    "score": 0.95,
+    "reasoning": "Offers useful methodological comparisons between DMFT, EDMFT, and DMRG for treating nonlocal interactions in correlated multi-orbital materials.",
+    "score": 0.68,
     "suggested_keywords": [
       "EDMFT",
-      "K2Cr3As3",
-      "triplet superconductivity"
+      "extended Hubbard model",
+      "nonlocal interactions"
     ],
     "summary": "K$_2$Cr$_3$As$_3$ is a quasi-one-dimensional spin-triplet superconductor that has recently attracted renewed attention following phase-sensitive experiments and photoemission studies. Standard approaches based on density functional theory and the random phase approximation fail to account for the electronic structure revealed by photoemission spectroscopy. Here, we combine an {\\it ab initio} analysis of a five-orbital extended Hubbard model with a minimal two-orbital chain model to elucidate key features of the Fermi surface and the power-law suppression of low-energy spectral weight. By comparing dynamical mean-field theory (DMFT) and extended dynamical mean-field theory (EDMFT), we demonstrate that only EDMFT, which incorporates nonlocal Coulomb interactions, correctly reproduces the observed Fermi-surface sheets. The two-orbital model derived from the EDMFT results provides an approximate realization of an SU(4) Hubbard chain and is investigated using density-matrix renormalization group (DMRG) calculations and analytical methods. While the model with {\\it ab initio} inspired local interactions yields nearly gapless Tomonaga-Luttinger-liquid behavior, it fails to reproduce the experimentally observed linear suppression of the density of states near the Fermi energy. Both the (E)DMFT and DMRG results point to a crucial role of nonlocal interactions between Cr $d$ electrons in extended molecular orbitals.",
     "title": "Correlated electronic structure of K$_2$Cr$_3$As$_3$",
     "vector_matches": [
       {
         "liked_paper_id": "2507.00837v1",
-        "score": 0.6559340953826904
+        "score": 0.6559341549873352
       },
       {
         "liked_paper_id": "2506.14703v1",
-        "score": 0.6470391154289246
+        "score": 0.6470392346382141
       },
       {
         "liked_paper_id": "2506.11227v1",
-        "score": 0.585206925868988
+        "score": 0.5852069854736328
       }
     ]
   },
@@ -4935,6 +4946,7 @@
     ]
   },
   "2612.11031v1": {
+    "analysis_model": "gemini-3.8-flash",
     "authors": [
       {
         "affiliation": [],
@@ -4958,24 +4970,26 @@
     ],
     "discovery_sources": [],
     "doi": null,
+    "finding": "Hund's coupling lowers the critical interactions for Mott and Neel transitions in the honeycomb two-orbital Hubbard model, while frustration from next-nearest-neighbor hopping stabilizes the semimetal phase past a Lifshitz transition.",
     "id": "2612.11031v1",
     "matching_keywords": [
       "hubbard model"
     ],
+    "method": "Slave-spin mean-field theory on a honeycomb Hubbard model",
     "published_date": "2026-12-07",
-    "reasoning": "It investigates Mott and Néel transitions in multi-orbital Hubbard systems with Hund's coupling using mean-field techniques, aligning directly with your interests in correlated electron models and phase transitions.",
-    "score": 0.92,
+    "reasoning": "Addresses correlated multi-orbital physics and Hund's coupling, but the honeycomb geometry and slave-spin mean-field approach are peripheral to nickelates/cuprates.",
+    "score": 0.42,
     "suggested_keywords": [
-      "multi-orbital Hubbard model",
-      "Mott transition",
-      "slave-spin mean-field"
+      "two-orbital Hubbard model",
+      "slave-spin mean-field",
+      "Hund's coupling"
     ],
     "summary": "We study the effect of Hund's coupling and next-nearest-neighbor hopping $t'$ on the competing Mott and antiferromagnetic phases in the half-filled two-orbital Hubbard model on the honeycomb lattice, using slave-spin mean-field theory. We construct the phase diagram for the critical interactions of the Mott and Néel transitions with respect to $t'$, a hopping that breaks particle-hole symmetry and frustrates Néel order in the strong-coupling regime. We observe that, below the Lifshitz transition at $t'/t=1/3$, the paramagnetic and antiferromagnetic solutions are insensitive to $t'$, while for $t'/t>1/3$ the critical interactions of both the Mott and the Néel transitions increase. Conversely, increasing the Hund's coupling decreases the critical interactions of both transitions, without changing the response of the Mott transition to $t'$. We also show that, in the absence of Hund's coupling, the semimetal-to-antiferromagnet transition is first order, realizing a coexistence region between a paramagnetic semimetal and an antiferromagnetic insulator; a finite Hund's coupling makes the transition continuous, and a large $t'$ makes it first order again.",
     "title": "Néel and Mott transitions in the two-orbital Honeycomb Hubbard Model: role of Hund's coupling and next-nearest-neighbor hopping",
     "vector_matches": [
       {
         "liked_paper_id": "2507.00837v1",
-        "score": 0.6696685552597046
+        "score": 0.669668436050415
       },
       {
         "liked_paper_id": "2506.16503v1",
@@ -7015,6 +7029,7 @@
     ]
   },
   "2612.15028v1": {
+    "analysis_model": "gemini-3.8-flash",
     "authors": [
       {
         "affiliation": [],
@@ -7040,24 +7055,26 @@
     ],
     "discovery_sources": [],
     "doi": null,
+    "finding": "Full-cell DMFT with bare interactions significantly reduces the orbital-localization dependence of the Ni 3d mass enhancement in LaNiO2 to 4-11%, showing that downfolding truncation is the primary source of previous ambiguities.",
     "id": "2612.15028v1",
     "matching_keywords": [
       "nickelate"
     ],
+    "method": "Full-cell DMFT on LaNiO2",
     "published_date": "2026-12-09",
-    "reasoning": "This work directly intersects two of your primary interests by applying dynamical mean-field theory (DMFT) to investigate electronic correlations in infinite-layer nickelates.",
+    "reasoning": "Directly tackles the long-standing model-construction and orbital-choice ambiguity in infinite-layer nickelates using ab initio DMFT.",
     "score": 0.95,
     "suggested_keywords": [
       "infinite-layer nickelates",
       "full-cell DMFT",
-      "orbital localization"
+      "mass enhancement"
     ],
     "summary": "Dynamical mean-field theory (DMFT) calculations of correlated materials usually start from a downfolded low-energy model, whose construction depends on the choice of localized orbitals. In the infinite-layer nickelates, this choice alone has been found to change the correlation contribution to the quasiparticle mass enhancement by as much as a factor of three. Here, we examine the localization dependence of an ab initio full-cell formulation of DMFT, in which the impurity contains all orbitals of the unit cell and interacts through the bare Coulomb interaction, avoiding the construction of a low-energy model. Using four localization schemes for LaNiO$_2$, we find that the correlation contribution to the mass enhancement of the Ni $3d_{x^2-y^2}$-derived band is much reduced, and varies by only 4-11%. A much larger dependence appears when the active space of the impurity solver is too small, and it is largely removed once the active space contains the strongly correlated Ni $3d$ and O $2p$ degrees of freedom. Our results suggest that much of the localization dependence seen in downfolded DFT+DMFT originates from the truncation of the correlated space. Within a full-cell treatment, this supports the standard chemical choice of a complete active space spanning the valence orbitals involved in bonding, whose adequacy can be checked in practice by monitoring convergence.",
     "title": "Orbital localization dependence in full-cell dynamical mean-field theory of an infinite-layer nickelate",
     "vector_matches": [
       {
         "liked_paper_id": "yBtX0C4AAAAJ:3s1wT3WcHBgC",
-        "score": 0.6001781225204468
+        "score": 0.600178062915802
       },
       {
         "liked_paper_id": "2506.13399v1",
@@ -7417,6 +7434,7 @@
     ]
   },
   "2612.15694v1": {
+    "analysis_model": "gemini-3.8-flash",
     "authors": [
       {
         "affiliation": [],
@@ -7429,32 +7447,34 @@
     ],
     "discovery_sources": [],
     "doi": null,
+    "finding": "Disorder-pinned charged domain walls in cuprates form a glass of two-level systems with a flat density of states, proposed to yield Planckian strange-metal transport and marginal Fermi liquid thermodynamics.",
     "id": "2612.15694v1",
     "matching_keywords": [
       "cuprate"
     ],
+    "method": "Classical Monte Carlo annealing and two-level-system model for cuprates",
     "published_date": "2026-12-09",
-    "reasoning": "This paper directly addresses the origin of strange metallicity and charge organization in high-temperature cuprate superconductors, closely matching your interests in cuprate physics and charge correlations.",
-    "score": 0.95,
+    "reasoning": "Presents an alternative disorder-driven glassy mechanism for strange metallicity and antinodal pseudogap physics in high-Tc cuprates.",
+    "score": 0.72,
     "suggested_keywords": [
-      "strange metallicity",
-      "cuprate superconductors",
-      "marginal Fermi liquid"
+      "strange metal",
+      "domain walls",
+      "cuprates"
     ],
     "summary": "A theory of strange metals in high-temperature superconducting cuprates is presented. Its central ingredient is the charge disorder of the dopants, which pins charged Néel domain walls into a glass. The glass rearrangements are shown to behave as two-level systems with approximately flat density of states. First, we demonstrate that a hole strongly binds to a domain wall and calculate the wall energy as a function of the linear density of interacting holes. The wall becomes energetically favorable at about 1/3 linear filling. Further doping produces itinerant carriers between the walls. The naive Luttinger theorem is violated for them, since some holes are \"eaten up\" by the walls. The nearest-neighbor hops are suppressed by the short-range Néel order, which leads to a pseudogap at the antinodes. We then examine the energetics of the walls in a random potential of the dopants using classical Monte-Carlo annealing to find the local glassy minima and low-energy hole moves. A central result of the paper is that the density-of-states of the wall moves is remarkably flat down to very low temperatures (cut off only by the system size). We then requantize the holes to examine their low-energy glassy moves, which leads to the standard picture of two-level systems (TLSs). This naturally leads to linear-in-$T$ heat capacity and resistivity - the strange metal. Mass renormalization of the pseudogapped holes gives rise to an additional logarithmic correction to the specific heat - the \"marginal Fermi liquid.\" Finally, we show that interactions between the TLSs mediated by the itinerant holes result in a Lorentzian distribution of TLS asymmetries, whose low-energy density of states does not depend on the TLS number. When these interactions dominate, this leads to the Planckian coefficient universally of order one by the same mechanism that was proposed to explain the universality of glasses.",
     "title": "Charged Glass Mechanism of Strange Metallicity in High-Temperature Superconductors",
     "vector_matches": [
       {
         "liked_paper_id": "2506.15770v1",
-        "score": 0.5722123980522156
+        "score": 0.5722123384475708
       },
       {
         "liked_paper_id": "2506.21480v1",
-        "score": 0.5605957508087158
+        "score": 0.5605956315994263
       },
       {
         "liked_paper_id": "yBtX0C4AAAAJ:iH-uZ7U-co4C",
-        "score": 0.5532090067863464
+        "score": 0.5532089471817017
       }
     ]
   },
