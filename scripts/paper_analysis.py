@@ -89,9 +89,11 @@ class FreeGemini:
         self.disabled = set()
         self.remaining = LLM_DAILY_LIMIT if free_key else 0
         self.next_call = 0.0
+        self.deadline = time.monotonic() + 12 * 60
 
     def available(self, model):
-        return self.remaining > 0 and model not in self.disabled
+        return (self.remaining > 0 and model not in self.disabled
+                and max(self.next_call, time.monotonic()) < self.deadline)
 
     def request(self, model, instructions, source):
         import requests
@@ -101,7 +103,10 @@ class FreeGemini:
         delay = self.next_call - time.monotonic()
         if delay > 0:
             time.sleep(delay)
-        self.next_call = time.monotonic() + 60 / LLM_RPM_LIMIT
+        started = time.monotonic()
+        if started >= self.deadline:
+            return None
+        self.next_call = started + 60 / LLM_RPM_LIMIT
         self.remaining -= 1
         payload = {
             "systemInstruction": {"parts": [{"text": instructions}]},
@@ -116,7 +121,7 @@ class FreeGemini:
             response = requests.post(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                 headers={"x-goog-api-key": self.key}, json=payload,
-                timeout=(5, 45), allow_redirects=False,
+                timeout=(5, min(105, self.deadline - started)), allow_redirects=False,
             )
             if response.status_code != 200:
                 # An authentication or payment error applies to this whole key.
@@ -124,18 +129,20 @@ class FreeGemini:
                 if response.status_code in (401, 402):
                     self.remaining = 0
                 self.disabled.add(model)
-                print(f"{model} returned HTTP {response.status_code}. Pausing it for this run.")
+                print(f"{model} returned HTTP {response.status_code}. Pausing it for this run.", flush=True)
                 return None
             candidate = response.json()["candidates"][0]
             if candidate.get("finishReason", "STOP") != "STOP":
+                print(f"{model} returned an incomplete response.", flush=True)
                 return None
             parts = candidate["content"]["parts"]
             return json.loads("".join(p.get("text", "") for p in parts if not p.get("thought")))
-        except requests.RequestException:
+        except (ValueError, KeyError, IndexError, TypeError, AttributeError):
+            print(f"{model} returned an unreadable response.", flush=True)
+        except requests.RequestException as exc:
             self.disabled.add(model)
-            print(f"{model} unavailable. Pausing it for this run.")
-        except (KeyError, IndexError, TypeError, AttributeError, ValueError):
-            print(f"{model} returned an unreadable response.")
+            print(f"{model} {type(exc).__name__} after {time.monotonic() - started:.1f}s. "
+                  "Pausing it for this run.", flush=True)
         return None
 
 
@@ -235,8 +242,9 @@ def enrich_papers(papers, client):
     for paper in selected:
         if not any(client.available(m) for m in GEMINI_MODELS):
             break
-        if next_download > time.monotonic():
-            time.sleep(max(0, next_download - time.monotonic()))
+        delay = next_download - time.monotonic()
+        if delay > 0:
+            time.sleep(delay)
         next_download = time.monotonic() + 15
         pages = pdf_pages(paper["id"])
         if not pages:
@@ -246,5 +254,5 @@ def enrich_papers(papers, client):
             if client.available(model):
                 detail = verified_note(client.request(model, READ_INSTRUCTIONS, source), pages)
                 if detail:
-                    paper["reading_note"] = detail
+                    paper["reading_note"] = {**detail, "model": model}
                     break

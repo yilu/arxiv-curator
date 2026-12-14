@@ -271,7 +271,7 @@ def analyze_new_papers(papers, taste_profile):
     enrich_papers(papers, client)
     counts = Counter(p["analysis_model"] for p in papers)
     notes = sum("reading_note" in p for p in papers)
-    print(f"Ranked {len(papers)} papers using {dict(counts)}. Verified {notes} PDF passages.")
+    print(f"Ranked {len(papers)} papers using {dict(counts)}. Matched {notes} PDF passages.", flush=True)
 
 
 def refresh_reading_list():
@@ -286,7 +286,7 @@ def refresh_reading_list():
     )[:5]
     records = [p.copy() for p in selected]
     for paper in records:
-        for field in ("reading_note", "finding", "method"):
+        for field in ("finding", "method"):
             paper.pop(field, None)
     taste = json.loads(Path(TASTE_PROFILE_PATH).read_text()) if Path(TASTE_PROFILE_PATH).exists() else []
     match_taste(records, taste)

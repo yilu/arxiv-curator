@@ -86,9 +86,26 @@ class AnalysisTests(unittest.TestCase):
             self.assertEqual(digest.count(p["summary"]), 1)
 
     @patch("requests.post")
+    def test_timeouts_use_the_backup_without_logging_sensitive_errors(self, post):
+        import requests
+        from contextlib import redirect_stdout
+        from io import StringIO
+
+        item = article()
+        post.side_effect = [requests.ReadTimeout("test-free-key"), response([ranking(item)])]
+        output = StringIO()
+        with redirect_stdout(output):
+            analysis.rank_papers([item], self.liked, self.client)
+        self.assertEqual(item["analysis_model"], "gemini-3.8-flash")
+        self.assertIn("ReadTimeout", output.getvalue())
+        self.assertNotIn("test-free-key", output.getvalue())
+
+    @patch("requests.post")
     def test_no_key_and_exhausted_budget_both_work_offline(self, post):
         self.client.remaining = 0
-        for client in [analysis.FreeGemini(None), self.client]:
+        expired = analysis.FreeGemini("test-free-key")
+        expired.deadline = 0
+        for client in [analysis.FreeGemini(None), self.client, expired]:
             p = article()
             analysis.rank_papers([p], self.liked, client)
             self.assertEqual(p["score"], 0.71)
