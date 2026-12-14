@@ -1,5 +1,6 @@
 # scripts/recommend.py
 
+import argparse
 import os
 import json
 import shutil
@@ -7,13 +8,12 @@ import time
 import re
 from pathlib import Path
 from datetime import datetime, timezone
-from collections import defaultdict
+from collections import Counter, defaultdict
 from jinja2 import Environment, FileSystemLoader
 from config import (
     ARXIV_CATEGORIES, EMBEDDING_MODEL, TASTE_PROFILE_PATH,
-    RECOMMENDATION_LIMIT, LLM_RPM_LIMIT, LLM_DAILY_LIMIT, LLM_BATCH_SIZE,
+    RECOMMENDATION_LIMIT,
     DMRG_URL, DMRG_SOURCE_TAG, DMRG_SITE_LIMIT, ARCHIVE_START_DATE,
-    GEMINI_MODEL
 )
 from archive_store import load_archive, paper_rank_key, save_archive
 
@@ -23,8 +23,6 @@ from archive_store import load_archive, paper_rank_key, save_archive
 # installing torch, which matters for the lightweight site-only regen workflow.
 
 FOLLOWED_AUTHORS_PATH = 'followed_authors.json'
-GEMINI_MODEL_NAME = os.environ.get("GEMINI_MODEL", GEMINI_MODEL)
-GEMINI_API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL_NAME}:generateContent"
 LLM_FAILURE_REASON = "Could not be analyzed by LLM."
 
 START_DATE = datetime.strptime(ARCHIVE_START_DATE, '%Y-%m-%d').replace(tzinfo=timezone.utc)
@@ -240,79 +238,71 @@ def get_papers_from_dmrg_site():
         return set()
 
 
-def get_llm_batch_analysis(papers, liked_papers, api_key, retry_on_429=True):
-    """
-    Sends multiple papers to the Gemini LLM in one call.
-    Expects papers to be a list of dicts with keys: id, title, summary.
-    Returns a dict mapping paper_id -> result dict.
-    """
-    import requests
-    liked_papers_details = "\n---\n".join([f"Title: {p['title']}" for p in liked_papers])
-    paper_blocks = "\n\n".join([
-        f"ID: {p['id']}\nTitle: {p['title']}\nAbstract: {p['summary']}"
-        for p in papers
-    ])
-    prompt = f"""
-You are a helpful research assistant. A user has previously liked papers on these topics:
----
-{liked_papers_details}
----
-Now, consider the following papers:
-{paper_blocks}
+def match_taste(papers, taste_profile):
+    """Compute the references for each paper before asking Gemini to rank it."""
+    for paper in papers:
+        paper["vector_matches"] = []
+    if not taste_profile or not papers:
+        return
 
-For each paper, return a JSON array of objects with these keys:
-- "id": the ID given above
-- "score": relevance between 0.0 and 1.0
-- "reason": one-sentence justification
-- "suggested_keywords": up to 3 new, insightful keywords
+    import torch
+    from sentence_transformers import SentenceTransformer, util
 
-Respond ONLY with JSON.
-"""
-    payload = {
-        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {"responseMimeType": "application/json"}
-    }
-    headers = {"Content-Type": "application/json"}
-    params = {"key": api_key}
+    os.environ.pop('TRANSFORMERS_CACHE', None)
+    model = SentenceTransformer(EMBEDDING_MODEL)
+    liked = torch.tensor([item["vector"] for item in taste_profile])
+    texts = [f"Title: {p['title']}\nAbstract: {p['summary']}" for p in papers]
+    embeddings = model.encode(texts, convert_to_tensor=True, batch_size=64)
+    scores = util.cos_sim(embeddings, liked.to(embeddings.device))
+    values, indices = torch.topk(scores, k=min(3, len(taste_profile)))
+    for paper, row, ids in zip(papers, values.tolist(), indices.tolist()):
+        paper["vector_matches"] = [
+            {"score": value, "liked_paper_id": taste_profile[idx]["id"]}
+            for value, idx in zip(row, ids)
+        ]
 
-    try:
-        response = requests.post(GEMINI_API_URL, params=params, headers=headers, json=payload, timeout=120)
-        response.raise_for_status()
-        result = response.json()
-        content = result['candidates'][0]['content']['parts'][0]['text']
-        parsed = json.loads(content)
-        output = {}
-        if isinstance(parsed, list):
-            for item in parsed:
-                pid = item.get("id")
-                if pid:
-                    output[pid] = {
-                        "score": item.get("score"),
-                        "reason": item.get("reason"),
-                        "suggested_keywords": item.get("suggested_keywords", []),
-                    }
-        return output
-    except requests.exceptions.HTTPError as e:
-        status = getattr(e.response, "status_code", None)
-        if status == 429 and retry_on_429:
-            print("⚠️ LLM rate limited (429). Sleeping 65s and retrying once...")
-            time.sleep(65)
-            return get_llm_batch_analysis(papers, liked_papers, api_key, retry_on_429=False)
-        try:
-            print(f"🔴 LLM API call failed: {e} | Body: {e.response.text}")
-        except Exception:
-            print(f"🔴 LLM API call failed: {e}")
-        return {}
-    except Exception as e:
-        print(f"🔴 LLM API call failed: {e}")
-        return {}
+
+def analyze_new_papers(papers, taste_profile):
+    from paper_analysis import FreeGemini, enrich_papers, rank_papers
+
+    client = FreeGemini(os.environ.get("GEMINI_FREE_API_KEY"))
+    liked_titles = {item["id"]: item["title"][:350] for item in taste_profile}
+    rank_papers(papers, liked_titles, client)
+    enrich_papers(papers, client)
+    counts = Counter(p["analysis_model"] for p in papers)
+    notes = sum("reading_note" in p for p in papers)
+    print(f"Ranked {len(papers)} papers using {dict(counts)}. Verified {notes} PDF passages.")
+
+
+def refresh_reading_list():
+    """Refresh a small existing selection without creating a new notification."""
+    from feishu_notify import format_messages
+
+    archive = load_archive()
+    latest = max(p["published_date"][:7] for p in archive.values() if p.get("published_date"))
+    selected = sorted(
+        (p for p in archive.values() if (p.get("published_date") or "").startswith(latest)),
+        key=paper_rank_key,
+    )[:5]
+    records = [p.copy() for p in selected]
+    for paper in records:
+        for field in ("reading_note", "finding", "method"):
+            paper.pop(field, None)
+    taste = json.loads(Path(TASTE_PROFILE_PATH).read_text()) if Path(TASTE_PROFILE_PATH).exists() else []
+    match_taste(records, taste)
+    analyze_new_papers(records, taste)
+    # A temporary outage must never replace an existing analysis with a fallback.
+    enhanced = [p for p in records if p.get("finding")]
+    if not enhanced:
+        raise RuntimeError("No model results available for refresh. Keeping the original archive.")
+    archive.update({p["id"]: p for p in enhanced})
+    save_archive(archive)
+    print(f"Previewed {len(format_messages(enhanced))} digest parts. No notifications requested.")
+    return archive
+
 
 def update_archive():
-    """Fetches, analyzes, and archives papers from all sources."""
-    gemini_api_key = os.environ.get('GEMINI_API_KEY')
-    if not gemini_api_key:
-        print("🔴 GEMINI_API_KEY not set."); return [], None
-
+    """Fetch, rank and archive new papers even when the API is unavailable."""
     archive = load_archive()
     taste_profile = json.load(open(TASTE_PROFILE_PATH)) if os.path.exists(TASTE_PROFILE_PATH) else []
     taste_profile_exists = bool(taste_profile)
@@ -365,16 +355,6 @@ def update_archive():
     if not ids_to_process:
         print("✅ No new or failed papers to process. Exiting."); return [], archive
 
-    # Load the embedding model lazily — only now that we know there is work to do.
-    # On quiet days this avoids the (slow) torch/SentenceTransformer import+load.
-    import torch
-    from sentence_transformers import SentenceTransformer, util
-    os.environ.pop('TRANSFORMERS_CACHE', None)  # avoid deprecated-env-var warning
-    print("🧠 Loading embedding model...")
-    model = SentenceTransformer(EMBEDDING_MODEL)
-    liked_vectors = torch.tensor([item['vector'] for item in taste_profile]) if taste_profile_exists else None
-    print("✅ Model loaded.")
-
     versionless_ids = {pid.split('v')[0] for pid in ids_to_process}
 
     # Reuse Result objects we already fetched this run (category/author feeds)
@@ -398,128 +378,40 @@ def update_archive():
         papers_to_analyze.extend(fetch_papers_by_ids(ids_needing_fetch))
     print(f"✅ Have data for {len(papers_to_analyze)} papers to analyze.")
 
-    min_llm_interval = 60.0 / max(1, LLM_RPM_LIMIT)
-    print(f"⚠️ Enforcing at least {min_llm_interval:.2f}s between LLM calls (RPM limit: {LLM_RPM_LIMIT}).")
-    last_llm_call_time = None
-    llm_calls_made = 0
-    pending_batch = []
-    llm_results = {}
-    pending_entries = []
-    newly_added_ids = []
-
-    def flush_batch():
-        nonlocal pending_batch, llm_calls_made, last_llm_call_time
-        if not pending_batch:
-            return
-        if llm_calls_made >= LLM_DAILY_LIMIT:
-            print(f"⚠️ LLM daily limit reached ({LLM_DAILY_LIMIT}); marking {len(pending_batch)} papers for retry.")
-            for item in pending_batch:
-                llm_results[item['id']] = None
-            pending_batch = []
-            return
-        if last_llm_call_time is not None:
-            elapsed = time.time() - last_llm_call_time
-            if elapsed < min_llm_interval:
-                sleep_time = min_llm_interval - elapsed
-                print(f"   ⏳ Sleeping {sleep_time:.2f}s to respect LLM RPM limit...")
-                time.sleep(sleep_time)
-        batch_result = get_llm_batch_analysis(pending_batch, taste_profile[:5], gemini_api_key)
-        llm_calls_made += 1
-        last_llm_call_time = time.time()
-        llm_results.update(batch_result)
-        pending_batch = []
-
-    for i, paper in enumerate(papers_to_analyze):
+    # Re-fetching an older arXiv ID can return an already processed newer version.
+    # Update its discovery metadata without ranking it or notifying a second time.
+    incoming = {}
+    for paper in papers_to_analyze:
         paper_id = paper.entry_id.split('/abs/')[-1]
-        base_id = paper_id.split('v')[0]
-        print(f"  -> ({i+1}/{len(papers_to_analyze)}) Analyzing '{paper.title[:50]}...' ({paper_id})")
+        if not is_on_or_after_start_datetime(paper.published):
+            continue
+        existing = archive.get(paper_id, {})
+        sources = list(existing.get('discovery_sources', []))
+        if paper_id.split('v')[0] in dmrg_paper_ids and DMRG_SOURCE_TAG not in sources:
+            sources.append(DMRG_SOURCE_TAG)
+        if existing.get("reasoning") and existing["reasoning"] != LLM_FAILURE_REASON:
+            if sources != existing.get("discovery_sources", []):
+                existing["discovery_sources"] = sources
+            if taste_profile and not existing.get("vector_matches"):
+                incoming[paper_id] = existing
+            continue
+        incoming[paper_id] = {
+            "id": paper_id, "title": paper.title,
+            "authors": [{"name": a.name, "affiliation": getattr(a, "affiliation", None)}
+                        for a in paper.authors if a],
+            "summary": paper.summary.replace("\n", " "),
+            "published_date": paper.published.strftime("%Y-%m-%d"),
+            "categories": filter_arxiv_categories(paper.categories), "doi": paper.doi,
+            "matching_keywords": [kw for kw in KEYWORDS if kw.lower() in (paper.title + paper.summary).lower()],
+            "discovery_sources": sources,
+        }
 
-        existing_data = archive.get(paper_id)
-        is_new_recommendation = existing_data is None or existing_data.get('reasoning') == LLM_FAILURE_REASON
-
-        discovery_sources = existing_data.get('discovery_sources', []) if existing_data else []
-        if base_id in dmrg_paper_ids and DMRG_SOURCE_TAG not in discovery_sources:
-            discovery_sources.append(DMRG_SOURCE_TAG)
-
-        if existing_data and existing_data.get('reasoning') and existing_data.get('reasoning') != LLM_FAILURE_REASON:
-            llm_results[paper_id] = {
-                "score": existing_data.get('score', 0.0),
-                "reason": existing_data.get('reasoning'),
-                "suggested_keywords": existing_data.get('suggested_keywords', [])
-            }
-        else:
-            pending_batch.append({
-                "id": paper_id,
-                "title": paper.title,
-                "summary": paper.summary
-            })
-            if len(pending_batch) >= LLM_BATCH_SIZE:
-                flush_batch()
-
-        pending_entries.append({
-            "paper": paper,
-            "discovery_sources": discovery_sources,
-            "is_new_recommendation": is_new_recommendation
-        })
-
-    flush_batch()
-
-    # Batch-encode embeddings for every paper that needs one, in a single call.
-    # SentenceTransformer is far faster encoding a list at once than looping one
-    # paper at a time, which is what the per-entry loop below used to do.
-    embeddings_by_id = {}
-    if liked_vectors is not None:
-        to_embed = [
-            (e["paper"].entry_id.split('/abs/')[-1], e["paper"])
-            for e in pending_entries
-            if llm_results.get(e["paper"].entry_id.split('/abs/')[-1])
-        ]
-        if to_embed:
-            texts = [f"Title: {p.title}\nAbstract: {p.summary}" for _, p in to_embed]
-            print(f"🧮 Encoding {len(texts)} paper embedding(s) in one batch...")
-            batch_embeddings = model.encode(texts, convert_to_tensor=True, batch_size=64)
-            embeddings_by_id = {pid: emb for (pid, _), emb in zip(to_embed, batch_embeddings)}
-
-    for entry in pending_entries:
-        paper = entry["paper"]
-        paper_id = paper.entry_id.split('/abs/')[-1]
-        llm_result = llm_results.get(paper_id)
-
-        if llm_result:
-            vector_matches = []
-            new_paper_embedding = embeddings_by_id.get(paper_id)
-            if new_paper_embedding is not None:
-                cosine_scores = util.cos_sim(new_paper_embedding, liked_vectors)[0]
-                top_results = torch.topk(cosine_scores, k=min(3, len(taste_profile)))
-                for score, idx in zip(top_results[0], top_results[1]):
-                    # Store the optimized format: score and liked paper's ID
-                    vector_matches.append({
-                        'score': score.item(),
-                        'liked_paper_id': taste_profile[idx]['id']
-                    })
-
-            archive[paper_id] = {
-                'id': paper_id, 'title': paper.title,
-                'authors': [{'name': a.name, 'affiliation': getattr(a, 'affiliation', None)} for a in paper.authors if a],
-                'summary': paper.summary.replace('\n', ' '), 'published_date': paper.published.strftime('%Y-%m-%d'),
-                'categories': filter_arxiv_categories(paper.categories), 'doi': paper.doi,
-                'score': llm_result.get('score', 0.0), 'reasoning': llm_result.get('reason'),
-                'matching_keywords': [kw for kw in KEYWORDS if kw.lower() in (paper.title + paper.summary).lower()],
-                'suggested_keywords': llm_result.get('suggested_keywords', []),
-                'vector_matches': vector_matches,
-                'discovery_sources': entry["discovery_sources"]
-            }
-            if entry["is_new_recommendation"]:
-                newly_added_ids.append(paper_id)
-        else:
-            archive[paper_id] = {
-                'id': paper_id, 'title': paper.title,
-                'authors': [{'name': a.name, 'affiliation': getattr(a, 'affiliation', None)} for a in paper.authors if a],
-                'summary': paper.summary.replace('\n', ' '), 'published_date': paper.published.strftime('%Y-%m-%d'),
-                'reasoning': LLM_FAILURE_REASON, 'vector_matches': [], 'score': 0,
-                'discovery_sources': entry["discovery_sources"]
-            }
-            print(f"  -> Marking paper {paper_id} for retry due to LLM analysis failure.")
+    records = sorted(incoming.values(), key=lambda p: (p["published_date"], p["id"]), reverse=True)
+    match_taste(records, taste_profile)
+    new_records = [p for p in records if "reasoning" not in p]
+    analyze_new_papers(new_records, taste_profile)
+    newly_added_ids = [p["id"] for p in new_records]
+    archive.update(incoming)
 
     print(f"💾 Saving archive with {len(archive)} total papers (monthly shards)...")
     save_archive(archive)
@@ -643,7 +535,12 @@ def generate_site(new_paper_ids, archive=None):
     print("✅ Site generation complete.")
 
 if __name__ == "__main__":
-    newly_added_ids, archive = update_archive()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--refresh-reading-list", action="store_true")
+    if parser.parse_args().refresh_reading_list:
+        newly_added_ids, archive = [], refresh_reading_list()
+    else:
+        newly_added_ids, archive = update_archive()
     generate_site(newly_added_ids, archive)
     notification_path = os.environ.get('CURATOR_NEW_PAPERS_PATH')
     if notification_path and newly_added_ids:

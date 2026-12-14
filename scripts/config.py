@@ -35,11 +35,11 @@ RECOMMENDATION_LIMIT = 150
 # Earliest date to consider when ingesting new papers (YYYY-MM-DD).
 ARCHIVE_START_DATE = '2024-01-01'
 
-# Gemini model and limits
-GEMINI_MODEL = 'gemini-3.8-flash'
+# Free-tier models, in priority order. Keep the curator project unbilled.
+GEMINI_MODELS = ('gemini-4-hydrogen', 'gemini-3.8-flash')
 # The Requests Per Minute (RPM) limit for your Gemini API tier.
 LLM_RPM_LIMIT = 5
-# The Requests Per Day (RPD) limit for your Gemini API tier.
+# Global request ceiling per daily run, including fallback attempts and PDF notes.
 LLM_DAILY_LIMIT = 20
 # How many papers to bundle into a single LLM call.
 LLM_BATCH_SIZE = 5

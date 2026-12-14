@@ -6,6 +6,11 @@ on:
     # Runs at 05:00 UTC every day
     - cron: '0 5 * * *'
   workflow_dispatch:
+    inputs:
+      refresh_reading_list:
+        description: Refresh the latest month's five leading papers on the site without resending them
+        type: boolean
+        default: false
 
 # Use a consistent concurrency group to prevent any race conditions
 # with the feedback-processing workflow.
@@ -43,14 +48,27 @@ jobs:
           torch_cache_dir: ${{ github.workspace }}/.cache/torch
           pip_no_cache: 'true'
 
+      - name: Enable PDF text extraction
+        run: |
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends poppler-utils
+          fi
+        continue-on-error: true
+
       - name: Run Recommender Script
         id: recommend
         env:
           CURATOR_NEW_PAPERS_PATH: ${{ runner.temp }}/new-arxiv-papers.json
           GITHUB_REPOSITORY: ${{ github.repository }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # This key must stay attached to the existing unbilled project.
+          GEMINI_FREE_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          REFRESH_READING_LIST: ${{ inputs.refresh_reading_list }}
         run: |
-          python scripts/recommend.py
+          if [[ "$REFRESH_READING_LIST" == "true" ]]; then
+            python scripts/recommend.py --refresh-reading-list
+          else
+            python scripts/recommend.py
+          fi
           if [[ -s "$CURATOR_NEW_PAPERS_PATH" ]]; then
             echo "has_papers=true" >> "$GITHUB_OUTPUT"
           fi

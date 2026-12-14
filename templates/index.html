@@ -228,13 +228,27 @@
                             <div class="text-xs text-gray-500 mb-4 flex flex-wrap items-center gap-x-4 gap-y-2">
                                 <span class="font-mono">arXiv:{{ paper.id }}</span>
                                 <span>Published: {{ paper.published_date }}</span>
-                                <span class="font-semibold text-blue-700">LLM Score: {{ "%.3f"|format(paper.score) }}</span>
+                                <span class="font-semibold text-blue-700">{% if paper.analysis_model == "local" %}Local match{% else %}LLM Score{% endif %}: {{ "%.3f"|format(paper.score) }}</span>
                                 {% if dmrg_source_tag in paper.discovery_sources %}
                                 <span class="inline-block bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">{{ dmrg_source_tag }}</span>
                                 {% endif %}
                                 {% if paper.doi %}<a href="https://doi.org/{{ paper.doi }}" target="_blank" class="text-blue-600 hover:underline">DOI</a>{% endif %}
                                 <div class="flex flex-wrap gap-1">{% for category in paper.categories %}<span class="inline-block bg-gray-200 text-gray-700 text-xs px-2 py-0.5 rounded">{{ category }}</span>{% endfor %}</div>
                             </div>
+                            {% if paper.finding -%}
+                            <div class="mt-3 space-y-1">
+                                <p class="text-sm font-medium text-gray-900">{{ paper.finding | e }}</p>
+                                <p class="text-xs text-gray-600">Method · {{ paper.method | e }}</p>
+                                {% if paper.reading_note %}
+                                <details class="pt-1 text-sm text-gray-700">
+                                    <summary class="cursor-pointer text-blue-700 font-medium">{{ paper.reading_note.note | e }}</summary>
+                                    <p class="mt-2">“{{ paper.reading_note.evidence | e }}”
+                                        <a class="text-blue-600 hover:underline" target="_blank" rel="noopener" href="https://arxiv.org/pdf/{{ paper.id | e }}#page={{ paper.reading_note.page }}">PDF p. {{ paper.reading_note.page }}</a>
+                                    </p>
+                                </details>
+                                {% endif %}
+                            </div>
+                            {% endif -%}
                             <div class="mt-4">
                                 <button onclick="toggleAbstract('abstract-{{ paper.id | replace(".", "-") | replace("v", "-") }}')" class="text-xs text-blue-600 font-semibold hover:underline">Show Abstract</button>
                                 <button class="export-bibtex-btn text-xs text-purple-600 font-semibold hover:underline ml-4"
@@ -253,7 +267,7 @@
                                 <div>
                                     <h4 class="text-xs font-semibold text-gray-600 mb-2">Suggested Keywords:</h4>
                                     <div class="flex flex-wrap gap-2 items-center">
-                                        {% for keyword in paper.suggested_keywords %}<span class="inline-flex items-center bg-purple-100 text-purple-800 text-xs font-medium rounded-full"><span class="px-2.5 py-0.5">{{ keyword }}</span><a href="https://github.com/{{ github_repo }}/issues/new?template=feedback.yml&title=Promote+Keyword%3A+{{ keyword | urlencode }}&paper_details=Promoting+keyword+'{{keyword | urlencode}}'+from+paper+{{paper.id}}" target="_blank" title="Promote this keyword" class="mr-1.5 h-full inline-flex items-center justify-center hover:bg-purple-200 rounded-full w-5 h-5"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path d="M10.75 4.75a.75.75 0 00-1.5 0v4.5h-4.5a.75.75 0 000 1.5h4.5v4.5a.75.75 0 001.5 0v-4.5h4.5a.75.75 0 000-1.5h-4.5v-4.5z"></path></svg></a></span>{% endfor %}
+                                        {% for keyword in paper.suggested_keywords %}<span class="inline-flex items-center bg-purple-100 text-purple-800 text-xs font-medium rounded-full"><span class="px-2.5 py-0.5">{{ keyword | e if paper.analysis_model else keyword }}</span><a href="https://github.com/{{ github_repo }}/issues/new?template=feedback.yml&title=Promote+Keyword%3A+{{ keyword | urlencode }}&paper_details=Promoting+keyword+'{{keyword | urlencode}}'+from+paper+{{paper.id}}" target="_blank" title="Promote this keyword" class="mr-1.5 h-full inline-flex items-center justify-center hover:bg-purple-200 rounded-full w-5 h-5"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path d="M10.75 4.75a.75.75 0 00-1.5 0v4.5h-4.5a.75.75 0 000 1.5h4.5v4.5a.75.75 0 001.5 0v-4.5h4.5a.75.75 0 000-1.5h-4.5v-4.5z"></path></svg></a></span>{% endfor %}
                                     </div>
                                 </div>
                                 {% endif %}
@@ -261,8 +275,8 @@
                             <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
                                 {% if paper.reasoning %}
                                 <div class="bg-blue-50 border border-blue-200 rounded-lg p-3">
-                                    <h4 class="text-xs font-semibold text-blue-800 mb-2">LLM Reasoning</h4>
-                                    <p class="text-sm text-blue-900 italic">"{{ paper.reasoning }}"</p>
+                                    <h4 class="text-xs font-semibold text-blue-800 mb-2">{% if paper.analysis_model %}Why it matches{% else %}LLM Reasoning{% endif %}</h4>
+                                    <p class="text-sm text-blue-900 italic">"{{ paper.reasoning | e if paper.analysis_model else paper.reasoning }}"</p>
                                 </div>
                                 {% endif %}
                                 {% if paper.vector_matches %}

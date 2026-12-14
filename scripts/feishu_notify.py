@@ -16,6 +16,29 @@ SITE_URL = "https://yilu.me/arxiv/"
 MAX_TEXT_BYTES = 12_000
 
 
+def paper_block(rank, paper):
+    names = [a["name"] if isinstance(a, dict) else a for a in paper["authors"]]
+    source = "Local match" if paper.get("analysis_model") == "local" else "Score"
+    lines = [
+        f"{rank}. {paper['title']}", ", ".join(names),
+        f"{source}: {paper['score']:.3f} · https://arxiv.org/abs/{paper['id']}",
+    ]
+    if paper.get("finding"):
+        lines.extend(["", paper["finding"]])
+    if paper.get("method"):
+        lines.append(f"Method · {paper['method']}")
+    if paper.get("reasoning"):
+        lines.append(f"Relevance · {paper['reasoning']}")
+    if paper.get("reading_note"):
+        detail = paper["reading_note"]
+        lines.extend([
+            "", f"Reading note · {detail['note']}",
+            f"PDF p. {detail['page']} · https://arxiv.org/pdf/{paper['id']}#page={detail['page']}",
+        ])
+    lines.extend(["", paper["summary"]])
+    return "\n".join(lines)
+
+
 def format_messages(papers):
     if not papers:
         return []
@@ -24,13 +47,14 @@ def format_messages(papers):
     body = b""
     # Reserve space for the title, part number, and site link.
     limit = MAX_TEXT_BYTES - 256
-    for rank, paper in enumerate(sorted(papers, key=paper_rank_key), start=1):
-        names = [author["name"] if isinstance(author, dict) else author for author in paper["authors"]]
-        block = (
-            f"{rank}. {paper['title']}\n{', '.join(names)}\n"
-            f"Score: {paper['score']:.3f} · https://arxiv.org/abs/{paper['id']}\n\n"
-            f"{paper['summary']}"
-        ).encode()
+    ranked = sorted(papers, key=paper_rank_key)
+    if len(ranked) > 3:
+        highlights = [f"{rank}. {p['finding']}  https://arxiv.org/abs/{p['id']}"
+                      for rank, p in enumerate(ranked[:3], 1) if p.get("finding") and p["score"] >= 0.65]
+        if highlights:
+            body = ("Reading shortlist\n" + "\n".join(highlights)).encode()
+    for rank, paper in enumerate(ranked, start=1):
+        block = paper_block(rank, paper).encode()
         if body and len(body) + 2 + len(block) > limit:
             chunks.append(body.decode())
             body = b""
