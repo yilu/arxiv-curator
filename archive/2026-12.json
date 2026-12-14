@@ -8336,5 +8336,819 @@
         "score": 0.5662923455238342
       }
     ]
+  },
+  "2612.17674v1": {
+    "analysis_model": "local",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Sylvain Capponi"
+      },
+      {
+        "affiliation": [],
+        "name": "Philippe Lecheminant"
+      },
+      {
+        "affiliation": [],
+        "name": "Keisuke Totsuka"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "doi": null,
+    "id": "2612.17674v1",
+    "matching_keywords": [],
+    "published_date": "2026-12-10",
+    "reasoning": "Closest liked paper — Topological second-order spin-3/2 liquids with hinge Fermi arcs",
+    "score": 0.5217,
+    "summary": "The global phase diagram of the bond-alternating SU(4) bilinear-biquadratic spin chain is mapped out using complementary theoretical and numerical approaches. The model generalizes the Hida construction of the Haldane phase to a PSU(4) symmetry protected topological (SPT) phase, whose edge states transform in the self-conjugate 6 representation of the SU(4) group. We find that the quantum phase transition between this SPT phase and a trivial singlet phase is generically of first-order, becoming only continuous at a special integrable point characterized by an SU(4)$_1$ quantum criticality. The phase diagram is particularly rich, featuring a two-fold degenerate fully gapped C-breaking phase that spontaneously breaks the charge-conjugation symmetry C. It is argued that the two ground states correspond to the two remaining PSU(4) SPT phases, whose left and right edge states are interchanged by the charge conjugation symmetry C. The resulting Hida construction thus provides a unified description of all PSU(4) SPT phases allowed by the group-cohomology classification.",
+    "title": "Phase diagram of the SU(4) bilinear-biquadratic Hida spin chain",
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:RGFaLdJalmkC",
+        "score": 0.5217495560646057
+      },
+      {
+        "liked_paper_id": "2507.00386v1",
+        "score": 0.4996495544910431
+      },
+      {
+        "liked_paper_id": "2506.13431v1",
+        "score": 0.4974527955055237
+      }
+    ]
+  },
+  "2612.17702v1": {
+    "analysis_model": "local",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Lucian-Florin Godeanu"
+      }
+    ],
+    "categories": [
+      "cs.ET"
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "doi": null,
+    "id": "2612.17702v1",
+    "matching_keywords": [
+      "matrix product state"
+    ],
+    "published_date": "2026-12-10",
+    "reasoning": "Closest liked paper — Quantum Assisted Ghost Gutzwiller Ansatz",
+    "score": 0.4459,
+    "summary": "With the multitude of cloud-accessible quantum hardware now available from a variety of providers, there is a scheduling problem that existing tools do not address: how can it be decided which backend to send a quantum circuit to, and what if the circuit is not small enough for any one of the backends? This thesis introduces an experimental research framework, NASQ, that addresses this problem by integrating three contributions: the Quantum Reliability Score (QRS), which scores each circuit for each backend based on gate fidelity, depth penalty, calibration freshness and topology mismatch; automatic circuit partitioning via wire cutting, which transparently partitions circuits that are too large for the backend and predicts infeasibility without committing resources; and provider-specific noise simulation using thermal relaxation and depolarising models built from live calibration data. NASQ is validated through 89 executions distributed across five days on ten benchmark circuits (up to 200 qubits) across IBM Quantum and AWS Braket backends, under three systematic scenarios. Wire cutting enables execution of circuits exceeding backend capacity for sparse-entanglement families (QAOA, quantum adder), while correctly predicting infeasibility for all-to-all entanglement circuits (QFT). Matrix Product State simulation reduces memory from terabytes to megabytes for 40-qubit circuits. Three failure modes, sampling overhead saturation, depth-induced decoherence collapse, and MPS bond dimension explosion, are documented, turning scalability limits into measurable findings. The results demonstrate that noise-aware, calibration-driven backend orchestration is technically feasible and practically beneficial for QCaaS environments.",
+    "title": "NASQ: Real-Time Noise-Aware Backend Orchestration for Quantum Cloud Computing with Automatic Circuit Partitioning",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.21431v1",
+        "score": 0.44586193561553955
+      },
+      {
+        "liked_paper_id": "2507.01856v1",
+        "score": 0.365567684173584
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u9iWguZQMMsC",
+        "score": 0.3624652922153473
+      }
+    ]
+  },
+  "2612.17754v1": {
+    "analysis_model": "local",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Kyle Noordhoek"
+      },
+      {
+        "affiliation": [],
+        "name": "Christopher Akiki"
+      },
+      {
+        "affiliation": [],
+        "name": "Armand J. Lannerd"
+      },
+      {
+        "affiliation": [],
+        "name": "Christopher J. Bartel"
+      }
+    ],
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "id": "2612.17754v1",
+    "matching_keywords": [
+      "machine learning",
+      "nonequilibrium"
+    ],
+    "published_date": "2026-12-10",
+    "reasoning": "Closest liked paper — Origin of negative thermal expansion and pressure-induced amorphization in zirconium tungstate from a machine-learning potential",
+    "score": 0.5501,
+    "summary": "The development of foundation potentials (FPs) has accelerated high-throughput materials design and discovery by providing near-DFT accuracy at orders of magnitude lower computational cost. However, the zero-shot transferability of these bulk-trained potentials on surfaces remains an open question. We performed an extensive benchmark of the MACE family of FPs on surface thermodynamics across ~2,500 unique bulk oxide compositions, ~12,500 unique surface terminations, and ~1.35 million surface configurations. Bulk-trained FPs were found to generalize well to static estimates of surface energies, achieving mean absolute errors on the order of ~10 meV/$\\unicode{x212B}^2$ compared with DFT. When FPs were used to relax nonequilibrium surface structures, disagreements between the FP-predicted and DFT-calculated potential energy surfaces manifested in an underestimation of FP-relaxed surface energies, but average errors remained low. Beyond the energies of individual surface compositions, accurate surface thermodynamics depends on the ranking of competing surface structures originating from the same parent bulk structure. The mathematics of surface stability is such that small cleavage energy errors are magnified by small changes in surface composition. For the FPs tested here, errors in the transition chemical potential between competing surfaces were found to be on the order of ~1 eV, leading to large errors in predicted transition temperatures and oxygen pressures. When FPs were instead tasked with ranking stoichiometric surface reconstructions, where stability depends only on relative cleavage energies at fixed composition, FPs preserve the DFT-computed relative energy rankings with high fidelity. These results confirm the immediate utility of FPs as low-cost high-throughput screening tools but highlight the very high accuracies required for accurate surface phase transition predictions.",
+    "title": "Evaluating foundational machine learning interatomic potentials on solid-state surface thermodynamics",
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u_35RYKgDlwC",
+        "score": 0.5500896573066711
+      },
+      {
+        "liked_paper_id": "2506.11227v1",
+        "score": 0.4370252788066864
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:fPk4N6BV_jEC",
+        "score": 0.41882622241973877
+      }
+    ]
+  },
+  "2612.17767v1": {
+    "analysis_model": "local",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Sebastião dos A. Sousa-Júnior"
+      },
+      {
+        "affiliation": [],
+        "name": "Rubem Mondaini"
+      },
+      {
+        "affiliation": [],
+        "name": "Thereza Paiva"
+      },
+      {
+        "affiliation": [],
+        "name": "Tatiana G. Rappoport"
+      },
+      {
+        "affiliation": [],
+        "name": "Tarik P. Cysne"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el",
+      "cond-mat.mes-hall"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "id": "2612.17767v1",
+    "matching_keywords": [
+      "green's function",
+      "quantum monte carlo"
+    ],
+    "published_date": "2026-12-10",
+    "reasoning": "Closest liked paper — Spontaneous emergence of altermagnetism in the single-orbital extended Hubbard model",
+    "score": 0.5822,
+    "summary": "Orbital magnetism has been observed in a growing number of quantum materials, yet its theory for interacting systems still relies on approximations such as Hartree-Fock and dynamical mean-field theory. Here we compute the orbital magnetization with determinant quantum Monte Carlo, from unbiased real-space Green's functions, for the half-filled standard and modified Haldane models coupled to Holstein phonons. Although both models break time-reversal symmetry, neither is orbitally magnetized at weak coupling. Magnetism appears only when the electron-phonon coupling drives a charge-density-wave transition, which turns the standard model into an orbital antiferromagnet and the modified model into an orbital ferromagnet. The magnetization is largest at the onset of charge order and approaches the exact adiabatic limit at low phonon frequency. A Hubbard repulsion first enhances it, then destroys it by melting the charge order. These results set a benchmark for many-body theories of orbital magnetism.",
+    "title": "Electron-Phonon-Driven Orbital Magnetism on Haldane Models",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2507.00837v1",
+        "score": 0.5821552276611328
+      },
+      {
+        "liked_paper_id": "2506.11227v1",
+        "score": 0.5541216135025024
+      },
+      {
+        "liked_paper_id": "2506.13431v1",
+        "score": 0.5448132753372192
+      }
+    ]
+  },
+  "2612.17830v1": {
+    "analysis_model": "local",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Guoli Wu"
+      },
+      {
+        "affiliation": [],
+        "name": "Xu Wang"
+      },
+      {
+        "affiliation": [],
+        "name": "Ying Dai"
+      },
+      {
+        "affiliation": [],
+        "name": "Baibiao Huang"
+      },
+      {
+        "affiliation": [],
+        "name": "Yandong Ma"
+      }
+    ],
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "id": "2612.17830v1",
+    "matching_keywords": [
+      "altermagnetism"
+    ],
+    "published_date": "2026-12-11",
+    "reasoning": "Closest liked paper — Spontaneous emergence of altermagnetism in the single-orbital extended Hubbard model",
+    "score": 0.5449,
+    "summary": "Hidden altermagnetism---compensating opposite sector-wise spin splittings globally--is an emerging frontier, yet its intrinsic realization and boundary unlocking in reduced dimensions remain elusive. Here, combining spin-group theory with tight-binding modeling, we formulate a real-space criterion that separates altermagnetic connectors from cross-sector sewing operations and thereby establish intrinsic two-dimensional (2D) hidden altermagnets within a monolayer. We further show that dimensional reduction acts as a selective symmetry filter: an exact crystal-plane rule determines whether an edge retains the connector, the sewing operation, or neither, with connector-only edges realizing emergent edge altermagnetism through spin-orbit coupling. A systematic classification across 1421 collinear spin space groups, 448 spin layer groups (143 hosting 2D hidden altermagnets), and 36 edge types (18 hosting edge altermagnets) reveals a general dimensional hierarchy of symmetry-selected magnetic states. Illustrated in monolayer FePS3, distinct edges drive spin currents or Edelstein spin accumulations, offering an electrical probe of boundary-selected magnetism.",
+    "title": "2D Hidden Altermagnets and Emergent Edge Altermagnetism",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2507.00837v1",
+        "score": 0.5449167490005493
+      },
+      {
+        "liked_paper_id": "2506.18973v1",
+        "score": 0.530768096446991
+      },
+      {
+        "liked_paper_id": "2506.13431v1",
+        "score": 0.5123819708824158
+      }
+    ]
+  },
+  "2612.17831v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Hiroaki Kusunose"
+      },
+      {
+        "affiliation": [],
+        "name": "Masaichiro Mizumaki"
+      }
+    ],
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "XAS, RXS, RIXS, and RXES are unified under a complete multipole expansion, establishing closed-form coefficients, sum rules, and selection rules that capture electronic and toroidal multipoles.",
+    "id": "2612.17831v1",
+    "matching_keywords": [
+      "RIXS",
+      "XAS"
+    ],
+    "method": "Fast-collision multipole expansion with Racah algebra.",
+    "published_date": "2026-12-11",
+    "reasoning": "Provides a directly applicable analytical framework for calculating and interpreting XAS and RIXS cross sections and multipolar order in correlated materials.",
+    "score": 0.95,
+    "suggested_keywords": [
+      "RIXS theory",
+      "multipole expansion",
+      "sum rules"
+    ],
+    "summary": "We present a unified description of resonant x-ray spectroscopies---x-ray absorption (XAS), resonant elastic scattering (RXS), resonant inelastic scattering (RIXS), and resonant x-ray emission (RXES)---in terms of the complete multipole basis consisting of electric, magnetic, electric toroidal, and magnetic toroidal multipoles. Within the fast-collision and idealized-scattering-length approximations, the amplitudes and intensities are scalar products of geometric tensors, fixed by the experimental configuration, and electronic tensors, determined by the material. The electronic tensors are expanded in the complete multipole basis with coefficients given in closed form by $6j$ and $9j$ symbols, which determine the observable multipoles. The spatial-inversion and time-reversal properties of the geometric tensors fix the types of the observed multipoles, and combinations of the $j_\\pm$ edges yield sum rules that separate spinless and spinful components. RIXS gives access to dynamical correlation functions of the multipoles. In core-final-state RXES, the emission process acts as an analyzer of the orientation and alignment of the core hole, which gives access to higher-rank multipoles invisible in XAS and RXS. We give the RXES expansion coefficients in closed form for an arbitrary core level and for channels including E1-E2, which generalizes the work of van Veenendaal, Carra, and Thole, and we identify the terms that are forbidden in XAS but appear in RXES as toroidal multipoles. Finally, we show that existing sum rules and effective operators correspond to specific components of the complete multipole basis.",
+    "title": "Unified description of resonant x-ray spectroscopy in terms of the complete multipole basis",
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:cFHS6HbyZ2cC",
+        "score": 0.5190134048461914
+      },
+      {
+        "liked_paper_id": "2506.18363v1",
+        "score": 0.5151832103729248
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:M3NEmzRMIkIC",
+        "score": 0.5136644840240479
+      }
+    ]
+  },
+  "2612.17941v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Xiaoming Wen"
+      },
+      {
+        "affiliation": [],
+        "name": "Mehri Ghasemi"
+      },
+      {
+        "affiliation": [],
+        "name": "Xiaotao Hao"
+      },
+      {
+        "affiliation": [],
+        "name": "Baohua Jia"
+      }
+    ],
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "discovery_sources": [],
+    "doi": "10.1002/nam2.70024",
+    "finding": "Halide perovskites host long-lived lattice energy reservoirs that mediate transient energy exchange across electronic, phononic, and ionic degrees of freedom.",
+    "id": "2612.17941v1",
+    "matching_keywords": [
+      "nonequilibrium"
+    ],
+    "method": "Perspective/conceptual framework for halide perovskites.",
+    "published_date": "2026-12-11",
+    "reasoning": "Focuses on semiconductor and optoelectronic mechanisms in halide perovskites rather than correlated electron materials or many-body formalisms.",
+    "score": 0.25,
+    "suggested_keywords": [
+      "halide perovskites",
+      "carrier cooling",
+      "nonequilibrium optoelectronics"
+    ],
+    "summary": "Metal halide perovskites exhibit an extraordinary range of nonequilibrium phenomena that distinguish them from conventional semiconductors, including slowed hot-carrier cooling, efficient anti-Stokes photoluminescence, dynamic defect tolerance, variable long carrier lifetimes, light-soaking effects, persistent structural polarization, and long-lived memory responses. Although these phenomena are commonly interpreted through distinct physical mechanisms, their coexistence over timescales spanning more than twelve orders of magnitude suggests a broader nonequilibrium picture that remains to be fully established. In this Perspective, we discuss the emerging concept of lattice energy reservoirs (LERs) as a framework for understanding how energy can be transiently stored within the lattice and dynamically exchanged with electronic, phononic, ionic, and structural degrees of freedom. We examine how this nonequilibrium energy storage may provide a common physical basis for a wide range of unusual optoelectronic behaviors, while highlighting the experimental evidence, open questions, and opportunities for future investigation. Beyond offering new insights into the fundamental physics of halide perovskites, the LER framework suggests a new class of dynamic material functionalities, including adaptive optoelectronic responses, history-dependent carrier dynamics, and lattice-assisted energy management, providing new opportunities for designing next-generation optoelectronic materials and devices.",
+    "title": "Lattice Energy Reservoirs in Halide Perovskites: A Nonequilibrium Paradigm for Emerging Functionalities",
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u_35RYKgDlwC",
+        "score": 0.5205172896385193
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:NMxIlDl6LWMC",
+        "score": 0.4715324640274048
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:3s1wT3WcHBgC",
+        "score": 0.46700572967529297
+      }
+    ]
+  },
+  "2612.17972v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Zeyu Kang"
+      },
+      {
+        "affiliation": [],
+        "name": "Yi-feng Yang"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Infinite-layer nickelates exhibit universal exponential temperature scaling in transport over intermediate temperatures, signaling a crossover from Kondo to Mott-like behavior with hole doping.",
+    "id": "2612.17972v1",
+    "matching_keywords": [
+      "cuprate",
+      "nickelate"
+    ],
+    "method": "Phenomenological scaling analysis of published resistivity and Hall data.",
+    "published_date": "2026-12-11",
+    "reasoning": "Directly targets correlated electron physics, Kondo-Mott competition, and comparisons between cuprate and infinite-layer nickelate superconductors.",
+    "score": 0.92,
+    "suggested_keywords": [
+      "infinite-layer nickelates",
+      "Mott-Kondo scenario",
+      "Hall coefficient scaling"
+    ],
+    "summary": "We report the discovery of a universal exponential temperature scaling of the transport properties over broad intermediate temperature and doping ranges in infinite-layer nickelate superconductors. Our study is motivated by the Mott-Kondo scenario proposed earlier to explain the low-temperature upturn of the resistivity and the corresponding signature in the Hall coefficient. Our analysis of the existing resistivity and Hall coefficient data reveals a crossover from Kondo to Mott-like behavior with increasing hole doping in a variety of infinite-layer nickelate compounds, thus providing a unified explanation for their complex transport properties. In the Mott-like regime, both the conductivity and the Hall coefficient exhibit clear exponential temperature dependence, resembling that observed in hole-doped cuprates. On the other hand, the extracted temperature scales show no systematic suppression with hole doping, in contrast to those in cuprates. Our findings reveal both similarities and differences between the two superconducting families and urge for further spectroscopic studies.",
+    "title": "Universal Behavior of Transport Properties in Infinite-Layer Nickelates",
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:3s1wT3WcHBgC",
+        "score": 0.6623042821884155
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:738O_yMBCRsC",
+        "score": 0.6483393907546997
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:XiSMed-E-HIC",
+        "score": 0.6395683288574219
+      }
+    ]
+  },
+  "2612.18105v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Ling-Zhi Tang"
+      },
+      {
+        "affiliation": [],
+        "name": "Rui-Jie Chen"
+      },
+      {
+        "affiliation": [],
+        "name": "Qi Xie"
+      },
+      {
+        "affiliation": [],
+        "name": "Dan-Wei Zhang"
+      }
+    ],
+    "categories": [
+      "cond-mat.stat-mech",
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Strongly interacting static spin systems exhibit dynamical freezing of magnetization dynamics when a tunable field closes the doublet gap between isolated Neel states via destructive virtual tunneling.",
+    "id": "2612.18105v1",
+    "matching_keywords": [
+      "nonequilibrium"
+    ],
+    "method": "Perturbation theory and exact dynamics in 1D and 2D spin models.",
+    "published_date": "2026-12-11",
+    "reasoning": "Useful for understanding nonequilibrium dynamics and coherent control in strongly correlated spin Hamiltonians.",
+    "score": 0.58,
+    "suggested_keywords": [
+      "dynamical freezing",
+      "nonequilibrium dynamics",
+      "XXZ model"
+    ],
+    "summary": "Interacting quantum many-body systems typically thermalize and erase initial-state memory, making coherent control of their dynamics a central challenge. Here we uncover a type of dynamical freezing phenomenon in static, strongly interacting spin systems, in sharp contrast to the known emergent-symmetry-induced dynamical freezing in Floquet systems. A strong Ising interaction isolates two Néel states, and the coherent destruction of tunneling among virtual paths freezes their magnetization dynamics at a tunable field, where the doublet gap closes. For the one-dimensional transverse-field XXZ chain, we develop an effective perturbation theory on the freezing point and its scaling properties, compared with those determined from the doublet gap and frozen dynamics. Near the freezing point, we demonstrate that a sinc-like resonance in the time-averaged staggered magnetization sharpens with the integration time, enabling the dynamical-freezing-based sensing of local fields. Furthermore, we verify this dynamical freezing phenomenon under various spin Hamiltonians and in two dimensions. These results establish an interaction-assisted, time-independent route to freezing and controlling nonequilibrium quantum many-body dynamics.",
+    "title": "Dynamical freezing in static strongly interacting spin systems",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.13431v1",
+        "score": 0.5689061880111694
+      },
+      {
+        "liked_paper_id": "2507.00386v1",
+        "score": 0.5627135634422302
+      },
+      {
+        "liked_paper_id": "2507.00837v1",
+        "score": 0.5424700379371643
+      }
+    ]
+  },
+  "2612.18110v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Sheetal Devi"
+      },
+      {
+        "affiliation": [],
+        "name": "Junda Song"
+      },
+      {
+        "affiliation": [],
+        "name": "Deepak Garg"
+      },
+      {
+        "affiliation": [],
+        "name": "Denis Sheptyakov"
+      },
+      {
+        "affiliation": [],
+        "name": "Toni Shiroka"
+      },
+      {
+        "affiliation": [],
+        "name": "Shibabrata Nandi"
+      },
+      {
+        "affiliation": [],
+        "name": "Yixi Su"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "In PrMgAl11O19, persistent low-temperature magnetic fluctuations without static order down to 0.27 K are attributed to a locally split non-Kramers singlet ground state with a low-energy CEF excitation around 1.2 meV.",
+    "id": "2612.18110v1",
+    "matching_keywords": [
+      "quantum spin liquid"
+    ],
+    "method": "Neutron diffraction, INS, muSR, and heat capacity on PrMgAl11O19.",
+    "published_date": "2026-12-11",
+    "reasoning": "Offers an experimental benchmark on non-Kramers CEF physics and quantum magnetism, though distinct from correlated nickelates or core-level spectroscopy.",
+    "score": 0.55,
+    "suggested_keywords": [
+      "non-Kramers doublet",
+      "crystal electric field",
+      "inelastic neutron scattering"
+    ],
+    "summary": "Rare-earth-based hexaaluminates ReMAl$_{11}$O$_{19}$ (Re = rare earth; M = Mg or Zn) provide a platform for investigating quantum magnetism on geometrically frustrated triangular lattices. The low-temperature state of the non-Kramers triangular magnet PrMgAl$_{11}$O$_{19}$ remains under debate, with contrasting interpretations ranging from a quantum spin liquid to an induced quantum-Ising state arising from a splitting of the Pr$^{3+}$ ground-state quasi-doublet. Here, we combine high-resolution neutron diffraction, heat-capacity, muon spin relaxation ($μ$SR), and inelastic neutron scattering (INS) measurements to investigate its structural and magnetic properties. Neutron diffraction is consistent with a hexagonal average structure described by a single crystallographic Pr($2d$) site and reveals no detectable magnetic Bragg reflections down to 1.8 K. The heat capacity divided by temperature, $C/T$, exhibits a broad maximum near 4.5 K, while the zero-field magnetic heat capacity follows an approximately quadratic temperature dependence below 2 K, without a resolved double-feature anomaly. The $μ$SR measurements are consistent with persistent fluctuations down to 0.27 K, with no evidence of bulk static electronic order. INS further reveals a broad magnetic feature centered near 1.2 meV, which we interpret as a low-energy CEF excitation of Pr$^{3+}$, with a fitted intrinsic Gaussian FWHM of about 2 meV. Together, these observations are compatible with a locally split non-Kramers manifold in which singlet local ground states coexist with persistent low-temperature magnetic relaxation.",
+    "title": "Revisiting the Low-Temperature State of the Non-Kramers Triangular Magnet PrMgAl$_{11}$O$_{19}$",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.15516v1",
+        "score": 0.6469197273254395
+      },
+      {
+        "liked_paper_id": "2508.17292v1",
+        "score": 0.6173433065414429
+      },
+      {
+        "liked_paper_id": "2506.13431v1",
+        "score": 0.5745587944984436
+      }
+    ]
+  },
+  "2612.18337v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Yuki Nagai"
+      },
+      {
+        "affiliation": [],
+        "name": "Akio Tomiya"
+      },
+      {
+        "affiliation": [],
+        "name": "Hiroshi Ohno"
+      },
+      {
+        "affiliation": [],
+        "name": "Tsuyoshi Okubo"
+      },
+      {
+        "affiliation": [],
+        "name": "Takeshi Yamazaki"
+      }
+    ],
+    "categories": [
+      "physics.comp-ph",
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "doi": null,
+    "finding": "An agentic infrastructure (SAIGA) enables automated differentiation via Enzyme in large MPI-parallel physics codes like tensor-network (TeNeS) and lattice QCD software.",
+    "id": "2612.18337v1",
+    "matching_keywords": [],
+    "method": "Enzyme automatic differentiation and LLVM-level code integration.",
+    "published_date": "2026-12-11",
+    "reasoning": "Offers an automated method for calculating energy gradients in tensor-network simulations, though focused mainly on software infrastructure.",
+    "score": 0.45,
+    "suggested_keywords": [
+      "automatic differentiation",
+      "tensor networks",
+      "computational many-body"
+    ],
+    "summary": "We introduce SAIGA (Scalable Automatic In-place Gradient Architecture), a skill-based infrastructure that enables coding agents to add automatic differentiation to existing codes designed for large-scale MPI simulations and test the resulting derivatives. We demonstrate SAIGA in TeNeS and Bridge++, two MPI-parallel C++ codes, and in a serial calculation with the Fortran Lattice Tool Kit, with codebases ranging from about 16,000 to 221,000 lines. Enzyme differentiates local C++ and Fortran routines at the LLVM level, including in-place array updates. SAIGA supplies reusable rules for MPI communication and converged solutions, together with procedures for testing derivatives of the original energy or action. The resulting implementations compute tensor-network energy gradients and fermion-action derivatives, verified against finite differences. In Bridge++, the agent also chose a modification of the fermion operator and ran MPI-parallel hybrid Monte Carlo with the force obtained by automatic differentiation. The simulations run as compiled numerical code without further language-model calls.",
+    "title": "SAIGA: Skill-Based Software Infrastructure for Automatic Differentiation in Computational Physics",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2507.01856v1",
+        "score": 0.4499961733818054
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:tOudhMTPpwUC",
+        "score": 0.4163183867931366
+      },
+      {
+        "liked_paper_id": "2506.13359v1",
+        "score": 0.4019925594329834
+      }
+    ]
+  },
+  "2612.18398v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Rajesh Kumar Sahu"
+      },
+      {
+        "affiliation": [],
+        "name": "Sanskar Mishra"
+      },
+      {
+        "affiliation": [],
+        "name": "Palash Kumar Dey"
+      },
+      {
+        "affiliation": [],
+        "name": "Amrendra Kumar"
+      },
+      {
+        "affiliation": [],
+        "name": "Pabitra Sahu"
+      },
+      {
+        "affiliation": [],
+        "name": "M. N. Singh"
+      },
+      {
+        "affiliation": [],
+        "name": "Archna Sagdeo"
+      },
+      {
+        "affiliation": [],
+        "name": "Rashmi Singh"
+      },
+      {
+        "affiliation": [],
+        "name": "Prashant Shahi"
+      },
+      {
+        "affiliation": [],
+        "name": "C. Kamal"
+      },
+      {
+        "affiliation": [],
+        "name": "Soma Banik"
+      }
+    ],
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Mn doping in CoSn expands the kagome lattice, enhances Co Coulomb correlation energy, and preserves the topological flat band while altering Co/Mn valence fluctuations.",
+    "id": "2612.18398v1",
+    "matching_keywords": [
+      "x-ray absorption spectroscopy"
+    ],
+    "method": "XAS (Co/Mn L-edge), resonant PES, and transport on single crystals.",
+    "published_date": "2026-12-11",
+    "reasoning": "The resonant photoemission and XAS analysis of transition-metal 3d states and correlations directly connects to your spectroscopic and correlated-electron interests.",
+    "score": 0.72,
+    "suggested_keywords": [
+      "X-ray absorption spectroscopy",
+      "resonant photoemission",
+      "electronic correlations"
+    ],
+    "summary": "The unique electronic structure of hole-doped CoSn Kagome semimetals has attracted considerable interest owing to their novel transport properties. Here, we have investigated the structural, transport, and electronic properties of Co$_{1-x}$Mn$_x$Sn single crystals ($x$ = 0.01, 0.05, and 0.08), where Mn atoms act as hole doping at the Co atomic site. Increasing $x$ expands the Kagome lattice without inducing any temperature-dependent structural phase transition. The temperature-dependent resistivity and Seebeck coefficient exhibit anomalous behavior for $x$ = 0.05, yielding a large thermoelectric power factor of 7 mWm$^{-1}$K$^{-2}$ at 300~K. Core-level broadening with increasing $x$ indicates enhanced hybridization among the valence electronic states. The topological flat band persists at approximately -0.14 eV below $E_F$ for all compositions. The density of Mn 3$d$ states is found to increase and shift towards $E_F$ with the increasing $x$. The Coulomb correlation energy of Co 3$d$ states also increases with increasing $x$. Resonant photoemission spectroscopy reveals valence fluctuations involving divalent and trivalent Co and Mn 3$d$ states, consistent with Co and Mn L$_{2,3}$-edge X-ray absorption spectroscopy. The dependence of $x$ on the thermoelectric power factor is found to be associated with the density of divalent and trivalent Co and Mn 3$d$ states near $E_F$. The tunability of the thermoelectric power factor with temperature and composition establishes Co$_{1-x}$Mn$_x$Sn as a promising material for thermoelectric applications.",
+    "title": "Impact of Mn doping on the structural, transport, and electronic properties of CoSn Kagome semimetal",
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:738O_yMBCRsC",
+        "score": 0.5406279563903809
+      },
+      {
+        "liked_paper_id": "2506.16360v1",
+        "score": 0.5061585903167725
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:XiSMed-E-HIC",
+        "score": 0.4991273581981659
+      }
+    ]
+  },
+  "2612.18587v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Yuki Sato"
+      },
+      {
+        "affiliation": [],
+        "name": "Hiroshi Yano"
+      }
+    ],
+    "categories": [],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "doi": null,
+    "finding": "Signed distance functions for 3D engineering meshes can be efficiently represented as matrix product operators and block-encoded for quantum PDE solvers.",
+    "id": "2612.18587v1",
+    "matching_keywords": [],
+    "method": "Chebyshev approximation, MPO construction, and semidefinite programming.",
+    "published_date": "2026-12-11",
+    "reasoning": "Focuses on quantum algorithms for engineering PDE geometry rather than quantum many-body physics or correlated electron systems.",
+    "score": 0.15,
+    "suggested_keywords": [
+      "matrix product operators",
+      "block encoding",
+      "quantum algorithms"
+    ],
+    "summary": "Quantum algorithms for solving partial differential equations offer the potential to accelerate large-scale scientific and engineering simulations. However, their practical application requires efficient techniques for loading geometric information into quantum computers. In this work, we propose a framework for converting three-dimensional mesh-based geometries into block-encodings for quantum computation. The framework approximates a signed distance function using multivariate Chebyshev polynomials, constructs the corresponding diagonal operator as a matrix product operator (MPO), and converts it into a block-encoding through local unitary dilations. We establish a sufficient bound on the bond dimensions of an MPO that is independent of grid resolution for fixed polynomial degrees and patch decomposition of a computational domain. Furthermore, we formulate gauge optimization for an MPO as an equivalent semidefinite program, enabling global optimization of the subnormalization factor within the gauge family considered, with quantifiable optimality gaps. Numerical experiments demonstrate accurate geometric representations with moderate bond dimensions, substantial reductions in subnormalization factors through gauge optimization, and improved geometric fidelity through multipatch approximation. Our framework provides an interface between conventional engineering geometry data and quantum algorithms for partial differential equations.",
+    "title": "Loading mesh-based geometry via signed distance functions for quantum engineering simulations",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.13359v1",
+        "score": 0.520661473274231
+      },
+      {
+        "liked_paper_id": "2506.23550v1",
+        "score": 0.5090782046318054
+      },
+      {
+        "liked_paper_id": "2506.21431v1",
+        "score": 0.49629515409469604
+      }
+    ]
+  },
+  "2612.18649v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "F. X. Liu"
+      },
+      {
+        "affiliation": [],
+        "name": "Z. Song"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "doi": null,
+    "finding": "Translation-invariant spin models conserving total Sz generate exact multi-magnon Wannier-Stark ladders with universal spacing when subjected to a linear magnetic field gradient.",
+    "id": "2612.18649v1",
+    "matching_keywords": [],
+    "method": "Restricted spectrum-generating algebra applied to spin-1 XXZ chains.",
+    "published_date": "2026-12-11",
+    "reasoning": "Provides exact many-body algebra for coherent spin dynamics and Wannier-Stark physics applicable across various Heisenberg spin models.",
+    "score": 0.55,
+    "suggested_keywords": [
+      "Wannier-Stark ladder",
+      "spectrum-generating algebra",
+      "spin dynamics"
+    ],
+    "summary": "We investigate the formation of Wannier-Stark ladders (WSLs) in interacting quantum spin systems based on the restricted spectrum-generating algebra (RSGA). We consider a broad class of translation-invariant spin Hamiltonians that conserve the total spin in the z direction. Upon adding a spatially linear spin potential, the translation operator generates exact energy ladders with a common spacing determined solely by the potential gradient and the total magnetization. Remarkably, this ladder structure is independent of the microscopic form of the translation-invariant Hamiltonian. The result therefore applies to a wide range of quantum spin models, including long-range, high-spin, and mixed-spin systems. Our results establish a direct connection between translation symmetry, conserved magnetization, Wannier-Stark quantization, and coherent many-body dynamics in interacting quantum systems. As a concrete application, we study the crossover from nonintegrability to integrability in a spin-1 XXZ Heisenberg chain with single-ion anisotropy.",
+    "title": "Multi-Magnon Wannier-Stark Ladders in a Broad Class of Quantum Spin Systems",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.13431v1",
+        "score": 0.5444738864898682
+      },
+      {
+        "liked_paper_id": "2508.17834v1",
+        "score": 0.5272899866104126
+      },
+      {
+        "liked_paper_id": "2506.15516v1",
+        "score": 0.48012927174568176
+      }
+    ]
+  },
+  "2612.18673v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Mao Koike"
+      },
+      {
+        "affiliation": [],
+        "name": "T. Senthil"
+      },
+      {
+        "affiliation": [],
+        "name": "L. Shackleton"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "doi": null,
+    "finding": "Finite-density semion excitations in a chiral spin liquid under a magnetic field induce transverse magnetic order through a mechanism analogous to anyon superconductivity.",
+    "id": "2612.18673v1",
+    "matching_keywords": [
+      "density matrix renormalization group"
+    ],
+    "method": "Chern-Simons field theory and DMRG on a square-lattice spin model.",
+    "published_date": "2026-12-11",
+    "reasoning": "Useful for understanding magnetic plateau transitions, spin structure factor signatures, and DMRG descriptions of frustrated quantum magnets.",
+    "score": 0.65,
+    "suggested_keywords": [
+      "chiral spin liquid",
+      "magnetization plateau",
+      "semion condensation"
+    ],
+    "summary": "We study the fate of a chiral spin liquid in a magnetic field, which acts as a chemical potential for its spin-carrying semion excitations. We show that a finite density of semions can induce transverse magnetic order, providing a magnetic analogue of anyon-induced superconductivity. The transition is described by two species of nonrelativistic fermions coupled to a level-two Chern--Simons gauge field, and the two-semion continuum gives a square-root onset in the spin structure factor. We examine how lattice symmetries constrain the magnetic ordering pattern and how interlayer couplings affect the transition. Density matrix renormalization group calculations on a square-lattice spin model give evidence for transverse Néel order at finite polarization, supporting anyon-induced antiferromagnetism.",
+    "title": "Anyon-induced magnetic order: magnetization plateau transitions from chiral spin liquids",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2508.17292v1",
+        "score": 0.6509519219398499
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:RGFaLdJalmkC",
+        "score": 0.5812599658966064
+      },
+      {
+        "liked_paper_id": "2506.15516v1",
+        "score": 0.5402950048446655
+      }
+    ]
   }
 }
