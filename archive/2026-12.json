@@ -233,6 +233,7 @@
     ]
   },
   "2612.02362v1": {
+    "analysis_model": "gemini-4-hydrogen",
     "authors": [
       {
         "affiliation": [],
@@ -265,17 +266,25 @@
     ],
     "discovery_sources": [],
     "doi": null,
+    "finding": "In the antiferromagnetic phase of a large-coordination, strong-coupling Hubbard model, isolated in-gap Green's function zeros persist down to an emergent energy scale below the Neel temperature.",
     "id": "2612.02362v1",
     "matching_keywords": [
       "green's function",
       "hubbard model"
     ],
+    "method": "Analytical/many-body study of the Hubbard model at high coordination and large U.",
     "published_date": "2026-12-01",
-    "reasoning": "It investigates Green's function zeros and spectral properties of the Hubbard model in Mott antiferromagnets, connecting directly to the user's interest in DMFT and strongly correlated electron systems.",
-    "score": 0.9,
+    "reading_note": {
+      "evidence": "eventually merges with the exponentially decaying tail of the band at a lower temperature TZ ≈0.75TN .",
+      "model": "gemini-4-hydrogen",
+      "note": "The authors calculate that the in-gap Green's function zeros merge into the Hubbard band tail at TZ ≈ 0.75 TN, establishing a quantitative temperature window for their coexistence with antiferromagnetic order.",
+      "page": 4
+    },
+    "reasoning": "Relevant to single-particle Green's function topology and Luttinger-theorem physics in Mott antiferromagnets.",
+    "score": 0.78,
     "suggested_keywords": [
       "Green's function zeros",
-      "Mott insulator",
+      "Mott antiferromagnet",
       "Hubbard model"
     ],
     "summary": "Mott insulators are phases of matter in which the spectral gap is not a consequence of the Pauli principle but of the strong electrostatic repulsion. In the paramagnetic phase, the Mott gap is intrinsically linked to in-gap Green's function zeros, whose role has been recently studied in connection to the violation of the Luttinger theorem and to topology in interacting systems. Yet, it is less clear whether these features play a role in the thermodynamically stable phases at low temperatures, often characterized by long-range orders. Here, we answer this question by studying the antiferromagnetic phase of a Hubbard model with high coordination number and large interaction, unveiling the existence of an emerging energy scale below the Néel temperature, down to which isolated in-gap zeros persist in the long-range ordered phase.",
@@ -287,11 +296,11 @@
       },
       {
         "liked_paper_id": "2506.16503v1",
-        "score": 0.615707278251648
+        "score": 0.6157073974609375
       },
       {
         "liked_paper_id": "2506.15770v1",
-        "score": 0.6148537397384644
+        "score": 0.6148537993431091
       }
     ]
   },
@@ -961,6 +970,7 @@
     ]
   },
   "2612.03996v1": {
+    "analysis_model": "gemini-4-hydrogen",
     "authors": [
       {
         "affiliation": [],
@@ -988,25 +998,33 @@
     ],
     "discovery_sources": [],
     "doi": null,
+    "finding": "Differentiable variational projector QMC (VPQMC) achieves state-of-the-art ground-state energies in the 1/8-doped 2D Hubbard model, finding filled stripes at t'=0 and dominant 2/3-filled stripes at t'/t=-0.2 up to 32x32.",
     "id": "2612.03996v1",
     "matching_keywords": [
       "hubbard model",
       "quantum monte carlo"
     ],
+    "method": "Differentiable variational projector QMC on the 2D doped Hubbard model.",
     "published_date": "2026-12-02",
-    "reasoning": "This paper presents an advanced numerical method for simulating the doped 2D Hubbard model and directly addresses competing stripe phases that are central to the physics of cuprate superconductors.",
-    "score": 0.9,
+    "reading_note": {
+      "evidence": "the state spontaneously relaxes into a 2/3-filled stripe during optimization",
+      "model": "gemini-4-hydrogen",
+      "note": "Even when initialized from a competing half-filled stripe pattern, the VPQMC optimization at t'/t = -0.2 relaxes to a 2/3-filled stripe, supporting the robustness of this phase against recent NQS results.",
+      "page": 5
+    },
+    "reasoning": "Offers a transferable, sign-problem-mitigating many-body solver and benchmark stripe results for doped cuprate-like Hubbard models.",
+    "score": 0.85,
     "suggested_keywords": [
+      "projector QMC",
       "Hubbard model",
-      "stripe order",
-      "projector quantum Monte Carlo"
+      "stripe order"
     ],
     "summary": "We introduce variational projector quantum Monte Carlo (VPQMC), a differentiable framework that combines Gutzwiller-projected trial wave functions with finite imaginary-time evolution. Rather than pre-optimizing a static variational state, VPQMC directly minimizes the imaginary-time-projected energy via automatic differentiation. This strategy accelerates imaginary-time relaxation, avoids local-minimum trapping, and achieves the convergence to the ground state at short projection times, thereby keeping the fermion sign problem tractable. Applied to the 1/8-doped two-dimensional Hubbard model, VPQMC confirms robust filled stripes at $t'=0$ on lattices up to $16\\times16$, attaining energies competitive with or lower than state-of-the-art benchmarks. At $t'/t=-0.2$, our large-scale simulations reveal a dominant 2/3-filled stripe order across wide lattices up to the $32\\times32$ square geometry under periodic boundary conditions, yielding state-of-the-art ground-state energies. Together, these results shed crucial light on competing stripe orders in doped Hubbard model and establish VPQMC as a versatile, high-precision paradigm for strongly correlated systems.",
     "title": "Differentiable Variational Projector Quantum Monte Carlo: Accurate Simulation of the Hubbard Model",
     "vector_matches": [
       {
         "liked_paper_id": "2506.14703v1",
-        "score": 0.6720882058143616
+        "score": 0.6720881462097168
       },
       {
         "liked_paper_id": "2507.01856v1",
@@ -1014,7 +1032,7 @@
       },
       {
         "liked_paper_id": "2506.11227v1",
-        "score": 0.6395771503448486
+        "score": 0.6395772099494934
       }
     ]
   },
@@ -6647,6 +6665,7 @@
     ]
   },
   "2612.14459v1": {
+    "analysis_model": "gemini-4-hydrogen",
     "authors": [
       {
         "affiliation": [],
@@ -6662,15 +6681,17 @@
     ],
     "discovery_sources": [],
     "doi": null,
+    "finding": "A Green's-function DMFT formalism for intrinsic anomalous Hall and Nernst conductivities shows the conventional Mott relation can break down in correlated regimes while a generalized spectral-Hall relation holds.",
     "id": "2612.14459v1",
     "matching_keywords": [
       "hubbard model"
     ],
+    "method": "DMFT with finite-temperature orbital magnetization on the Haldane-Hubbard model.",
     "published_date": "2026-12-09",
-    "reasoning": "Directly combines dynamical mean-field theory (DMFT) with topological band effects to investigate correlated transport, closely matching your interests in DMFT and topological fermions.",
-    "score": 0.92,
+    "reasoning": "Provides a transferable Green's-function transport method for correlated topological or magnetic systems where Bloch-wavefunction formulas fail.",
+    "score": 0.72,
     "suggested_keywords": [
-      "dynamical mean-field theory",
+      "DMFT transport",
       "anomalous Nernst effect",
       "Haldane-Hubbard model"
     ],
@@ -6679,15 +6700,15 @@
     "vector_matches": [
       {
         "liked_paper_id": "2507.00837v1",
-        "score": 0.6321724057197571
+        "score": 0.6321723461151123
       },
       {
         "liked_paper_id": "yBtX0C4AAAAJ:3s1wT3WcHBgC",
-        "score": 0.5926423072814941
+        "score": 0.5926421880722046
       },
       {
         "liked_paper_id": "yBtX0C4AAAAJ:r0BpntZqJG4C",
-        "score": 0.5720927715301514
+        "score": 0.5720928907394409
       }
     ]
   },
@@ -7029,7 +7050,7 @@
     ]
   },
   "2612.15028v1": {
-    "analysis_model": "gemini-3.8-flash",
+    "analysis_model": "gemini-4-hydrogen",
     "authors": [
       {
         "affiliation": [],
@@ -7055,26 +7076,32 @@
     ],
     "discovery_sources": [],
     "doi": null,
-    "finding": "Full-cell DMFT with bare interactions significantly reduces the orbital-localization dependence of the Ni 3d mass enhancement in LaNiO2 to 4-11%, showing that downfolding truncation is the primary source of previous ambiguities.",
+    "finding": "Ab initio full-cell DMFT on LaNiO2 shows the Ni 3d_{x^2-y^2} correlation mass enhancement varies by only 4-11% across four localization schemes once the impurity active space includes both Ni 3d and O 2p orbitals.",
     "id": "2612.15028v1",
     "matching_keywords": [
       "nickelate"
     ],
-    "method": "Full-cell DMFT on LaNiO2",
+    "method": "Full-cell ab initio DMFT with bare Coulomb interaction on LaNiO2.",
     "published_date": "2026-12-09",
-    "reasoning": "Directly tackles the long-standing model-construction and orbital-choice ambiguity in infinite-layer nickelates using ab initio DMFT.",
-    "score": 0.95,
+    "reading_note": {
+      "evidence": "using a broadening of 0.1 eV and were single-shot, i.e. without DMFT self-consistency.",
+      "model": "gemini-4-hydrogen",
+      "note": "The full-cell GW+DMFT calculations are single-shot without DMFT self-consistency, which omits feedback from the impurity self-energy onto the hybridization.",
+      "page": 7
+    },
+    "reasoning": "Directly addresses orbital-localization sensitivity in infinite-layer nickelate DMFT and provides a convergence check for active-space truncation.",
+    "score": 0.96,
     "suggested_keywords": [
-      "infinite-layer nickelates",
+      "LaNiO2",
       "full-cell DMFT",
-      "mass enhancement"
+      "orbital localization"
     ],
     "summary": "Dynamical mean-field theory (DMFT) calculations of correlated materials usually start from a downfolded low-energy model, whose construction depends on the choice of localized orbitals. In the infinite-layer nickelates, this choice alone has been found to change the correlation contribution to the quasiparticle mass enhancement by as much as a factor of three. Here, we examine the localization dependence of an ab initio full-cell formulation of DMFT, in which the impurity contains all orbitals of the unit cell and interacts through the bare Coulomb interaction, avoiding the construction of a low-energy model. Using four localization schemes for LaNiO$_2$, we find that the correlation contribution to the mass enhancement of the Ni $3d_{x^2-y^2}$-derived band is much reduced, and varies by only 4-11%. A much larger dependence appears when the active space of the impurity solver is too small, and it is largely removed once the active space contains the strongly correlated Ni $3d$ and O $2p$ degrees of freedom. Our results suggest that much of the localization dependence seen in downfolded DFT+DMFT originates from the truncation of the correlated space. Within a full-cell treatment, this supports the standard chemical choice of a complete active space spanning the valence orbitals involved in bonding, whose adequacy can be checked in practice by monitoring convergence.",
     "title": "Orbital localization dependence in full-cell dynamical mean-field theory of an infinite-layer nickelate",
     "vector_matches": [
       {
         "liked_paper_id": "yBtX0C4AAAAJ:3s1wT3WcHBgC",
-        "score": 0.600178062915802
+        "score": 0.6001779437065125
       },
       {
         "liked_paper_id": "2506.13399v1",
@@ -7082,7 +7109,7 @@
       },
       {
         "liked_paper_id": "2506.16360v1",
-        "score": 0.587204098701477
+        "score": 0.5872039794921875
       }
     ]
   },
@@ -7792,6 +7819,7 @@
     ]
   },
   "2612.16589v1": {
+    "analysis_model": "gemini-4-hydrogen",
     "authors": [
       {
         "affiliation": [],
@@ -7872,28 +7900,30 @@
     ],
     "discovery_sources": [],
     "doi": null,
+    "finding": "In Tl2Ba2CuO6+delta under magnetic fields aligned within 0.2 degrees of the CuO2 planes, dc resistance rises up to twenty times its Tc value on cooling due to core-less Josephson vortex motion.",
     "id": "2612.16589v1",
     "matching_keywords": [
       "cuprate"
     ],
+    "method": "Dc transport measurements in precisely aligned in-plane magnetic fields on Tl2Ba2CuO6+delta.",
     "published_date": "2026-12-10",
-    "reasoning": "This paper investigates novel vortex physics and transport phenomena in the high-Tc cuprate superconductor Tl2Ba2CuO6+delta, highly aligned with the user's interest in cuprate superconductors.",
-    "score": 0.92,
+    "reasoning": "Experimental observation of a dissipative phase-coherent state in a layered cuprate, adjacent to theoretical interest in cuprate transport and superconductivity.",
+    "score": 0.58,
     "suggested_keywords": [
-      "cuprate superconductivity",
+      "Tl2Ba2CuO6+delta",
       "Josephson vortices",
-      "vortex dynamics"
+      "cuprate transport"
     ],
     "summary": "Superconductivity owes its name to its most celebrated property, electric currents that flow without loss. Here we report the opposite, an insulator-like behavior in the cuprate Tl$_2$Ba$_2$CuO$_{6+δ}$ in which the dc resistance rises on cooling below $T_c$ up to twenty times its value at Tc. The effect appears only under magnetic fields aligned within 0.2$^\\circ$ of the CuO$_2$ planes, and a small misalignment restores zero resistance. This Josephson solitonic insulator state arises because the motion of core-less Josephson vortices, phase solitons of the layered superconductor, unwinds the superconducting phase more effectively than scattering relaxes normal-state currents, and is damped only by the few quasiparticles that survive pairing. Such a highly dissipative yet phase-coherent state fills a conceptual gap among dissipative superconductors.",
     "title": "Josephson Solitonic Insulator in Tl$_2$Ba$_2$CuO$_{6+δ}$",
     "vector_matches": [
       {
         "liked_paper_id": "2506.21480v1",
-        "score": 0.5310609936714172
+        "score": 0.531061053276062
       },
       {
         "liked_paper_id": "2506.18363v1",
-        "score": 0.5225451588630676
+        "score": 0.5225452780723572
       },
       {
         "liked_paper_id": "yBtX0C4AAAAJ:2osOgNQ5qMEC",
