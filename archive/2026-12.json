@@ -17519,7 +17519,9 @@
     "categories": [
       "cond-mat.str-el"
     ],
-    "discovery_sources": [],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
     "doi": null,
     "id": "2612.31620v1",
     "matching_keywords": [
@@ -17545,6 +17547,130 @@
       }
     ]
   },
+  "2612.31788v1": {
+    "analysis_model": "local",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Zakaria Baba"
+      },
+      {
+        "affiliation": [],
+        "name": "Houman Owhadi"
+      }
+    ],
+    "categories": [
+      "math.NA",
+      "cs.LG"
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "doi": null,
+    "id": "2612.31788v1",
+    "matching_keywords": [
+      "tensor network"
+    ],
+    "published_date": "2026-12-19",
+    "reasoning": "Closest liked paper — Computing and compressing local vertex functions in imaginary and real frequencies from the multipoint numerical renormalization group using quantics tensor cross interpolation",
+    "score": 0.4773,
+    "summary": "Tensor-network compression depends critically on the network topology. We introduce TenParse, a learning-guided method for selecting tree tensor networks at a prescribed relative approximation error. TenParse searches over topologies by inserting one cut at a time, and scores each topology by the smallest storage that satisfies an upper bound on the error, computed from the singular values of its cuts. We show that this search is hard in the worst case: a near-optimal topology requires the spectra of exponentially many cuts, and remains NP-hard to find, in the order of the tensor, even when all spectra are known. In practice, tensors have structure, which TenParse learns to exploit. A policy-value network guides Monte Carlo tree search and conditions its decisions on the cut spectra acquired during numerical evaluations. These computations therefore both assess candidate topologies and provide information that guides subsequent exploration. A single network, trained on synthetic tensors only, handles varying tensor orders and mode sizes of real and synthetic data. We also bound the loss due to the surrogate, and derive spectral certificates that compare a network with the best one over all tree topologies. On small tensors, TenParse is near-optimal, at a fraction of the cost of exhaustive search. On larger tensors, it is competitive with the state of the art, improving compression in 74% of 117 scientific instances, with compression ratios up to 34.8 times higher.",
+    "title": "TenParse: Learning-Guided Structure Search for Tree Tensor Networks",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.13359v1",
+        "score": 0.4773101508617401
+      },
+      {
+        "liked_paper_id": "2506.22574v1",
+        "score": 0.4654107093811035
+      },
+      {
+        "liked_paper_id": "2506.23550v1",
+        "score": 0.45505663752555847
+      }
+    ]
+  },
+  "2612.32103v1": {
+    "analysis_model": "local",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Gerhard Hellstern"
+      },
+      {
+        "affiliation": [],
+        "name": "Danyal Maheshwari"
+      },
+      {
+        "affiliation": [],
+        "name": "Martin Zaefferer"
+      }
+    ],
+    "categories": [],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "doi": null,
+    "id": "2612.32103v1",
+    "matching_keywords": [
+      "matrix product state"
+    ],
+    "published_date": "2026-12-19",
+    "reasoning": "Closest liked paper — Vision Transformer Neural Quantum States for Impurity Models",
+    "score": 0.5303,
+    "summary": "Instantaneous Quantum Polynomial-time (IQP) Born machines can be trained classically via correlation losses before quantum-hardware sampling. Assessing whether trained states admit compact classical approximations is often obscured because tensor-network benchmarks conflate final-state entanglement, sequential gate contraction, and control design. We evaluate IQP circuits with up to four-body couplings trained on two-dimensional ferromagnetic Ising distributions using gate-by-gate Matrix Product State contraction, direct Tensor-Train Singular Value Decomposition (TT-SVD) on finer bond grids, all-cut Schmidt spectra, and causal ablations. On coarse bond grids, sequential contraction pushes trained and shuffled circuits to the full-rank cap, producing indistinguishable runtimes. Direct TT-SVD of the exact final statevector resolves this artifact: trained states saturate numerical Schmidt rank yet exhibit faster singular-value decay and lower, though still exponentially growing, approximate ranks than weight-stratified controls, though higher ranks than the phase-free target state $|\\sqrt{P_{\\mathrm{Ising}}}\\rangle$. The gap to the controls is consistent with global shuffling moving initialization angles near $π/4$ onto multi-qubit gates and with higher-order angles co-adapting to pairwise couplings; the gap to the target is consistent with residual fit error and IQP phases. CNOT ladders compound gate-by-gate truncation errors. Exact fast Walsh-Hadamard evaluation remains feasible for $n \\le 20$, and exact pairwise Boltzmann fits beat every trained IQP model.",
+    "title": "Control Confounding and Accuracy-Cost Trade-offs in Matrix Product State Simulation of Classically Trained IQP Generative Models",
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u9iWguZQMMsC",
+        "score": 0.5303435921669006
+      },
+      {
+        "liked_paper_id": "2506.21431v1",
+        "score": 0.5170282125473022
+      },
+      {
+        "liked_paper_id": "2506.11227v1",
+        "score": 0.49536702036857605
+      }
+    ]
+  },
+  "2612.32151v1": {
+    "analysis_model": "local",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Daming Li"
+      }
+    ],
+    "categories": [],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "doi": null,
+    "id": "2612.32151v1",
+    "matching_keywords": [],
+    "published_date": "2026-12-19",
+    "reasoning": "Closest liked paper — QUANTY, a quantum many-body scripting toolkit",
+    "score": 0.3911,
+    "summary": "We study a seven-dimensional SU(3) endpoint-representation model (\\(1\\oplus3\\oplus\\bar3\\)) and ask whether it can support a protected quantum code. For the natural direct Pauli routes the answer is negative. The two commuting Cartan components of the Gauss law define a classical diagonal constraint code whose Hamming distance equals the graph girth; we compute its parameters by tensor-network contraction. No affine scalar GF($p$) encoding exists for \\(p\\ge7\\), the natural three-bit parity code has classical distance at most two, the theta-graph projected single-link algebra is commutative at finite precision, and the weight-only adjoint encoding requires an extra label. Imposing all eight Gauss generators gives no protected maximal gauge-invariant space on the graphs studied: analytic loop singlets and numerical block-scalar diagnostics give weight-one logical observables, including a numerically obtained 81-dimensional space on a four-valent \\(2\\times2\\) torus. Using the Cartan code as a controlled testbed, we compare a maximum-likelihood (ML) baseline with a history-aware decoder. At \\(p=q=0.01\\) with two rounds and independent syndrome noise, history reduces the exact-recovery logical error rate by about a factor of five on Heawood and an order of magnitude on prism-3. The gain saturates for persistent errors and decreases with correlated syndrome-noise persistence, vanishing at full persistence for the sticky and Ornstein--Uhlenbeck models; we quantify this limit with the mutual information of consecutive syndrome-noise weights. Finally, topological subgroup benchmarks give the \\(Z_3\\) toric code \\([[2L^2,2,L]]_3\\) and an eight-dimensional \\(S_3\\) quantum-double torus ground space, with a restricted matrix-unit search consistent with distance two.",
+    "title": "Gauge-invariant codes and memory-aware decoding for a seven-dimensional SU(3) vertex-constraint model",
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:tOudhMTPpwUC",
+        "score": 0.39114469289779663
+      },
+      {
+        "liked_paper_id": "2506.23550v1",
+        "score": 0.37053391337394714
+      },
+      {
+        "liked_paper_id": "2506.21431v1",
+        "score": 0.36819836497306824
+      }
+    ]
+  },
   "2612.32201v1": {
     "analysis_model": "local",
     "authors": [
@@ -17565,7 +17691,9 @@
       "cond-mat.str-el",
       "cond-mat.supr-con"
     ],
-    "discovery_sources": [],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
     "doi": null,
     "id": "2612.32201v1",
     "matching_keywords": [
@@ -17697,7 +17825,9 @@
     "categories": [
       "cond-mat.str-el"
     ],
-    "discovery_sources": [],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
     "doi": null,
     "id": "2612.32542v1",
     "matching_keywords": [
@@ -17865,6 +17995,51 @@
       {
         "liked_paper_id": "2506.14703v1",
         "score": 0.544852614402771
+      }
+    ]
+  },
+  "2612.32976v1": {
+    "analysis_model": "local",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Weiye Gan"
+      },
+      {
+        "affiliation": [],
+        "name": "Zuoqiang Shi"
+      },
+      {
+        "affiliation": [],
+        "name": "Zhiwen Zhang"
+      }
+    ],
+    "categories": [
+      "math.NA"
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "doi": null,
+    "id": "2612.32976v1",
+    "matching_keywords": [],
+    "published_date": "2026-12-20",
+    "reasoning": "Closest liked paper — Computing and compressing local vertex functions in imaginary and real frequencies from the multipoint numerical renormalization group using quantics tensor cross interpolation",
+    "score": 0.4361,
+    "summary": "Grid-based representations of the unnormalized density in the Yau-Yau filter suffer from the curse of dimensionality when stored directly. We derive a priori upper bounds on the quantized tensor-train (QTT) ranks needed to approximate these filtering densities to prescribed accuracy, both in the Sobolev norm and in mean-square error on fixed grid. Under suitable assumptions on the gradient drift, observation function, and initial density, forward Kolmogorov propagation and observation updates preserve spectral Barron regularity. We bound the Barron norm of densities at each observation time in terms of the norm of the initial density and the sum of the norms of the observation increments. Since every cosine ridge function has QTT rank at most two on any quantized grid, shallow cosine network approximations yield QTT rank bounds for functions in the Barron space. The Fourier sampling also gives a QTT rank bound on fixed grids. Numerical experiments illustrate how the peak QTT rank varies with the state dimension at a fixed compression tolerance.",
+    "title": "Tensor-Train Rank Bounds for Densities in the Yau--Yau Filter",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.13359v1",
+        "score": 0.43614462018013
+      },
+      {
+        "liked_paper_id": "2506.20106v1",
+        "score": 0.3364790678024292
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:pyW8ca7W8N0C",
+        "score": 0.3347291946411133
       }
     ]
   },
@@ -18325,6 +18500,51 @@
       }
     ]
   },
+  "2612.33555v1": {
+    "analysis_model": "local",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Sascha H. Hauck"
+      },
+      {
+        "affiliation": [],
+        "name": "Matthias Kabel"
+      },
+      {
+        "affiliation": [],
+        "name": "Nicolas R. Gauger"
+      }
+    ],
+    "categories": [
+      "cs.CE"
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "doi": null,
+    "id": "2612.33555v1",
+    "matching_keywords": [],
+    "published_date": "2026-12-20",
+    "reasoning": "Closest liked paper — Computing and compressing local vertex functions in imaginary and real frequencies from the multipoint numerical renormalization group using quantics tensor cross interpolation",
+    "score": 0.4849,
+    "summary": "FFT-based computational homogenization computes the effective properties of heterogeneous materials directly from voxel images, but its memory requirements scale linearly with the number of voxels. Tensor trains (TTs) in the quantics format reduce this scaling to logarithmic in the resolution, provided their ranks remain bounded. This assumption breaks down for curved material interfaces, where the one-dimensional TT connectivity separates spatially adjacent voxels. We investigate whether projected entangled pair states (PEPS), whose connectivity reflects the underlying two- and three-dimensional geometry, can overcome this limitation. To this end, we formulate the homogenization scheme entirely in the quantics PEPS format, develop an optimization-based construction of the stiffness operator, and use alternating least squares (ALS) to carry out all operations required by the fixed-point iteration. The resulting solver reproduces the effective stiffness of the FFT-based solver at the tolerance of the fixed-point iteration. PEPS represent curved geometries with up to six times less memory than TTs with uniform ranks. However, rank-adaptive TTs recover this advantage. At the fit tolerance, PEPS are therefore not more memory-efficient than the best TT, and their iterations are up to almost four orders of magnitude slower than those of the TT-based solver. Only at moderate accuracies do PEPS require up to 37% less memory for the solution fields, which makes them candidates for preconditioners and initial guesses. These results show that the richer connectivity of PEPS offers representational advantages, but that exploiting them efficiently remains challenging due to the lack of suitable construction algorithms, canonical forms, and computationally inexpensive contractions.",
+    "title": "Exploring PEPS as a Classical Tensor-Network Approach to FFT-Based Homogenization: Opportunities and Limitations",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.13359v1",
+        "score": 0.4849340319633484
+      },
+      {
+        "liked_paper_id": "2507.01856v1",
+        "score": 0.411965012550354
+      },
+      {
+        "liked_paper_id": "2506.20106v1",
+        "score": 0.40915435552597046
+      }
+    ]
+  },
   "2612.33662v1": {
     "analysis_model": "local",
     "authors": [
@@ -18494,6 +18714,57 @@
       }
     ]
   },
+  "2612.33981v1": {
+    "analysis_model": "local",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Samira Sayedsalehi"
+      },
+      {
+        "affiliation": [],
+        "name": "Fabian Finger"
+      },
+      {
+        "affiliation": [],
+        "name": "Krysta Svore"
+      },
+      {
+        "affiliation": [],
+        "name": "Nader Bagherzadeh"
+      },
+      {
+        "affiliation": [],
+        "name": "Taylor L. Patti"
+      }
+    ],
+    "categories": [],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "doi": null,
+    "id": "2612.33981v1",
+    "matching_keywords": [],
+    "published_date": "2026-12-21",
+    "reasoning": "Closest liked paper — Vision Transformer Neural Quantum States for Impurity Models",
+    "score": 0.4471,
+    "summary": "Realizing fault-tolerant quantum computation will require accurate real-time decoders and ongoing code innovation. However, many decoders target just one code family, operate offline, or process every detector even when few events occur. To address these limitations, we introduce the Generalized Sparse Mamba Decoder (GSMD), a neural decoder for real-time streaming across diverse codes. It processes sparse sequences of detection events in linear time, avoiding the quadratic cost of full self-attention. We train its selective state-space models using the circuit's detector error model to capture memory-experiment event correlations. In simulations of 120 syndrome extraction rounds under SI1000 circuit-level noise, the same architecture decodes surface, color, and bivariate bicycle codes at $3.9$ to $18.3~μ\\mathrm{s}$ per round on one NVIDIA GB200 GPU, faster than all matched GPU baselines. GSMD is less accurate than offline TCBP-JOBS, but decodes 2.8x to 90.2x faster. On the surface code, GSMD lowers the logical error rate by up to 68\\% relative to uncorrelated minimum-weight perfect matching and outperforms correlated matching through~$d=7$. On the superdense color code, its mean logical error rate is 67\\% to 85\\% lower than that of Chromobius at~$d=5$ to~$11$. On the~$[[72,12,6]]$ bivariate bicycle code, it achieves 83 times the throughput of sliding-window Relay-BP at a 37\\% higher logical error rate, and with 64 parallel blocks the compute cost falls to $0.24~μ\\mathrm{s}$ per logical qubit per round. On experimental data from Google's Sycamore and Willow processors, three-model ensembles match or outperform tensor-network decoding at~$d=3$ and~$5$ and come within 1\\% of the Libra decoder at~$d=7$ in the~$X$-basis. These results demonstrate that a single sparse architecture with linear attention can decode fundamentally distinct quantum codes with competitive accuracy in real-time.",
+    "title": "A code-agnostic streaming AI decoder for real-time quantum error correction",
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u9iWguZQMMsC",
+        "score": 0.44705837965011597
+      },
+      {
+        "liked_paper_id": "2506.11222v1",
+        "score": 0.3839656412601471
+      },
+      {
+        "liked_paper_id": "2506.23550v1",
+        "score": 0.3507035970687866
+      }
+    ]
+  },
   "2612.34041v1": {
     "analysis_model": "local",
     "authors": [
@@ -18505,7 +18776,9 @@
     "categories": [
       "cond-mat.str-el"
     ],
-    "discovery_sources": [],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
     "doi": null,
     "id": "2612.34041v1",
     "matching_keywords": [
@@ -18672,6 +18945,47 @@
       }
     ]
   },
+  "2612.34703v1": {
+    "analysis_model": "local",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Yaoyao Zhan"
+      },
+      {
+        "affiliation": [],
+        "name": "Jieyong Zhou"
+      }
+    ],
+    "categories": [
+      "math.NA"
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "doi": null,
+    "id": "2612.34703v1",
+    "matching_keywords": [],
+    "published_date": "2026-12-21",
+    "reasoning": "Closest liked paper — Computing and compressing local vertex functions in imaginary and real frequencies from the multipoint numerical renormalization group using quantics tensor cross interpolation",
+    "score": 0.3727,
+    "summary": "When DGMRES is applied to a high-dimensional singular linear system, storage for the Krylov basis grows rapidly with the dimension. The tensor-train (TT) format can compress the basis vectors, but repeated TT truncations during orthogonalization are costly. We propose a sketched TT-DGMRES method (TT-sDGMRES) for computing the Drazin-inverse solution. It uses incomplete orthogonalization to reduce the number of truncations and predicts the initial sample size for randomized rounding from previously observed TT ranks. We form the sketched least-squares problem directly by contracting the TT cores. We show that even for a nonorthogonal basis, the residual gap depends only on the truncation error incurred when reconstructing the iterate. We derive subspace embedding conditions for a block tensor-train sketch and use them to bound the true transformed residual in terms of both the sketched residual norm and the minimum transformed residual norm in the original space. Given only these two norms and the embedding distortion, the bound before reconstruction is sharp for general sketched least-squares problems. TT truncation can also introduce a component in the generalized nullspace that the transformed residual cannot detect. When all nonzero eigenvalues lie in the open right half-plane, we use a shifted matrix sign function to remove this component approximately and bound the error in the projected solution. In large-scale tests in which the basis vectors retain low TT ranks, TT-sDGMRES requires less storage and less solution time than full-vector DGMRES. At the same target accuracy in the solution, preconditioned TT-sDGMRES is also competitive with the alternating minimal energy method.",
+    "title": "Sketched Tensor-Train DGMRES for Singular Linear Systems",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.13359v1",
+        "score": 0.3726644814014435
+      },
+      {
+        "liked_paper_id": "2506.23550v1",
+        "score": 0.33937251567840576
+      },
+      {
+        "liked_paper_id": "2506.21431v1",
+        "score": 0.2922249138355255
+      }
+    ]
+  },
   "2612.34788v1": {
     "analysis_model": "local",
     "authors": [
@@ -18786,7 +19100,9 @@
     "categories": [
       "cond-mat.str-el"
     ],
-    "discovery_sources": [],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
     "doi": null,
     "id": "2612.34798v1",
     "matching_keywords": [
@@ -18989,6 +19305,104 @@
       }
     ]
   },
+  "2612.35011v1": {
+    "analysis_model": "local",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Simon Plätzer"
+      },
+      {
+        "affiliation": [],
+        "name": "Michael Spannowsky"
+      },
+      {
+        "affiliation": [],
+        "name": "Simon Williams"
+      }
+    ],
+    "categories": [],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "doi": null,
+    "id": "2612.35011v1",
+    "matching_keywords": [
+      "matrix product state",
+      "tensor network"
+    ],
+    "published_date": "2026-12-21",
+    "reasoning": "Closest liked paper — Seeding neural network quantum states with tensor network states",
+    "score": 0.5198,
+    "summary": "Predictions for collider observables dominated by large-angle soft gluon emission require evolution at the amplitude level, which governs density operators in colour space instead of classical probabilities. We show how averaging over shower histories yields a Lindblad equation for the colour density at leading soft accuracy. We represent the colour amplitude along each history by a tensor network that grows as gluons are emitted. We discuss the bond dimensions linking partonic subsystems, how helicity information can be leveraged to simplify correlations, as well as the impact of gluon ordering in the growing tensor network. We generate successive emissions directly from the evolving matrix product state and compare the resulting multiplicity distribution with an independent solution of the colour density equation. We also compare with earlier Langevin and CVolver results, respectively.",
+    "title": "Soft Parton Showers as Open Quantum Systems with a Growing Tensor Network",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.23550v1",
+        "score": 0.5198162794113159
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:pyW8ca7W8N0C",
+        "score": 0.5145928859710693
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u9iWguZQMMsC",
+        "score": 0.5090013742446899
+      }
+    ]
+  },
+  "2612.35113v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Daniel Siciliano"
+      },
+      {
+        "affiliation": [],
+        "name": "Thibaut Lacroix"
+      },
+      {
+        "affiliation": [],
+        "name": "Martin B. Plenio"
+      }
+    ],
+    "categories": [],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "doi": null,
+    "finding": "Combining the time-dependent variational principle with an ancilla representation of Lindblad jumps preserves positive semi-definiteness when simulating open quantum systems with locally purified density operators.",
+    "id": "2612.35113v1",
+    "matching_keywords": [
+      "tensor network"
+    ],
+    "method": "TDVP on locally purified density operators applied to boundary-driven XXZ spin chains.",
+    "published_date": "2026-12-21",
+    "reasoning": "Offers an algorithm for open-system and dissipative dynamics that prevents non-positive density matrices in 1D tensor network simulations.",
+    "score": 0.62,
+    "suggested_keywords": [
+      "TDVP",
+      "locally purified states",
+      "open quantum systems"
+    ],
+    "summary": "Tensor network states are established as powerful ansätze for quantum many-body states. When studying one-dimensional open systems, matrix product operators have been extensively used to represent density matrices, but this ansatz is generally not positive semi-definite, exposing state-of-the-art algorithms to the risk of producing unphysical states. Here, we combine TDVP sweeps with an ancilla representation of Lindblad jumps to evolve locally purified density operators. The factorization preserves positivity under compression. We benchmark boundary-driven XXZ chains and GHZ fidelities against exact results and demonstrate constrained search for a collective-decay dark state.",
+    "title": "Time-Dependent Variational Principle for Locally Purified Density Operators",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.23550v1",
+        "score": 0.5028032064437866
+      },
+      {
+        "liked_paper_id": "2506.21431v1",
+        "score": 0.5001754760742188
+      },
+      {
+        "liked_paper_id": "2506.22574v1",
+        "score": 0.47092166543006897
+      }
+    ]
+  },
   "2612.35323v1": {
     "analysis_model": "local",
     "authors": [
@@ -19074,6 +19488,50 @@
       {
         "liked_paper_id": "yBtX0C4AAAAJ:2P1L_qKh6hAC",
         "score": 0.6875498294830322
+      }
+    ]
+  },
+  "2612.35357v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Jed A. Duersch"
+      }
+    ],
+    "categories": [
+      "math.NA"
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "doi": null,
+    "finding": "The Facet decomposition structures factor matrices using face-splitting products to achieve exponential rank scaling relative to factor storage while generalizing canonical polyadic decomposition.",
+    "id": "2612.35357v1",
+    "matching_keywords": [],
+    "method": "Multilinear algebra and tensor decomposition benchmarks on empirical data tensors.",
+    "published_date": "2026-12-21",
+    "reasoning": "Focuses purely on generic multi-way data compression algorithms without application to quantum many-body physics or physical Hamiltonians.",
+    "score": 0.25,
+    "suggested_keywords": [
+      "tensor decomposition",
+      "canonical polyadic",
+      "Facet decomposition"
+    ],
+    "summary": "The canonical polyadic (CP) decomposition grows its rank linearly with storage, since each rank-one term costs one column in every factor matrix. The Facet decomposition builds each factor matrix as the face-splitting product of $p$ smaller matrices, its facets, and weights every term independently with a $p$-way core. With $s$ stored columns per mode and facets of width $r$, the general form gives $R=r^{s/r}$ terms, an upper bound on the rank, that is largest at $r=3$. The ones-fixed form includes an implicit column of ones in every facet, increasing the count to $R=(r+1)^{s/r}$, now largest at $r=1$. Binary Facet (BF) is this form with $r=1$, which gives $R=2^s$ terms. Every Facet decomposition is a Hadamard polynomial in $s$ rank-one tensors. BF is storage-optimal, independently weights composition over every subset of stored terms, and contains every other width at the same factor storage. Truncating by degree gives a ladder of model families that each contain CP of rank $s$ at equivalent factor storage while controlling core storage. Experiments on ten real data tensors compare BF with CP, Tucker, tensor train, and the Hadamard-Hitchcock decomposition. Results show that BF sets part of the storage-quality frontier on nine of them (tensor train and Tucker lead on the tenth), with test losses up to 48% below the next best family. Further, the free core beats a rank-one core alternative at 170 of 212 matched points.",
+    "title": "The Facet Decomposition: Exponentially Many Terms, Containing CP at Equal Factor Storage",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.23550v1",
+        "score": 0.2963351011276245
+      },
+      {
+        "liked_paper_id": "2507.01856v1",
+        "score": 0.26778358221054077
+      },
+      {
+        "liked_paper_id": "2506.13359v1",
+        "score": 0.26302066445350647
       }
     ]
   },
@@ -19191,6 +19649,1369 @@
       {
         "liked_paper_id": "yBtX0C4AAAAJ:2osOgNQ5qMEC",
         "score": 0.5219197273254395
+      }
+    ]
+  },
+  "2612.35517v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Luochen Kuang"
+      },
+      {
+        "affiliation": [],
+        "name": "Jiyu Chen"
+      }
+    ],
+    "categories": [
+      "cond-mat.mes-hall",
+      "cond-mat.mtrl-sci",
+      "cond-mat.str-el",
+      "physics.comp-ph"
+    ],
+    "discovery_sources": [
+      "dmrg_preprints"
+    ],
+    "doi": null,
+    "finding": "The QuanticsKS framework uses quantics tensor trains and cross interpolation to compress Kohn-Sham orbitals and Hamiltonians, drastically cutting storage and runtime in ground-state and time-dependent DFT calculations.",
+    "id": "2612.35517v1",
+    "matching_keywords": [],
+    "method": "Quantics tensor trains and tensor cross interpolation for real-space DFT/TDDFT.",
+    "published_date": "2026-12-21",
+    "reasoning": "Provides a transferable tensor-network compression scheme that could be adapted for real-time electron dynamics and many-body correlation functions.",
+    "score": 0.65,
+    "suggested_keywords": [
+      "quantics tensor train",
+      "time-dependent DFT",
+      "tensor cross interpolation"
+    ],
+    "summary": "We develop QuanticsKS, an efficient algorithm solving the equilibrium and time-dependent Kohn--Sham equations for self-consistent density functional theory (DFT) calculations. QuanticsKS extends the application of quantics tensor trains and quantics tensor cross interpolation from the compression of correlation functions in lattice models to the adaptive learning of the efficient representation of Kohn--Sham orbitals and Hamiltonians. Our algorithm reduces orbital storage by more than a factor of 500 in a hydrogen chain with 100 atoms on a grid of over four million points and by a factor of $\\sim$15 in monolayer graphene. The total-energy difference of monolayer graphene is below $10^{-5}$~eV per unit cell, and the estimated orbital infidelities relative to Octopus are of order $10^{-9}$. For the hydrogen chain on the finest grid, QuanticsKS reaches self-consistency in about one-third of the time required by the dense-grid solver and uses over 90\\% less peak memory. We also simulate an $\\mathrm{H}_2$ molecule under weak perturbations, obtaining a linear absorption spectrum with an error of order $10^{-6}$ compared to Octopus and reproducing its high-harmonic generation spectrum under strong driving. These results motivate extending QuanticsKS to larger supercells and combining the compressed Kohn--Sham orbitals with correlation functions to treat electron correlation beyond standard DFT in equilibrium and real time.",
+    "title": "QuanticsKS: A quantics tensor train algorithm for equilibrium and time-dependent density functional theory calculations",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.17015v1",
+        "score": 0.5748407244682312
+      },
+      {
+        "liked_paper_id": "2507.01856v1",
+        "score": 0.5268276333808899
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:g5m5HwL7SMYC",
+        "score": 0.5177429914474487
+      }
+    ]
+  },
+  "2612.35599v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Guilherme Botelho"
+      },
+      {
+        "affiliation": [],
+        "name": "Valentin Crépel"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el",
+      "cond-mat.supr-con"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Extending the Hatsugai-Kohmoto model via momentum-mixing clusters captures short-range correlations, producing a d-wave superconducting dome adjacent to an antiferromagnetic Mott insulator at U/t=4 on a square lattice.",
+    "id": "2612.35599v1",
+    "matching_keywords": [
+      "cuprate",
+      "hubbard model"
+    ],
+    "method": "Self-consistent exact diagonalization with mean-field pairing on momentum-mixed Hubbard clusters.",
+    "published_date": "2026-12-21",
+    "reasoning": "Directly targets correlated electron physics relevant to cuprates, presenting a solvable/cluster bridge between Mott insulators and d-wave superconductivity.",
+    "score": 0.88,
+    "suggested_keywords": [
+      "Hatsugai-Kohmoto model",
+      "d-wave superconductivity",
+      "Hubbard clusters"
+    ],
+    "summary": "We investigate the phase diagram of the momentum-mixing Hatsugai-Kohmoto (MMHK) model with an additional pairing term. The MMHK model mixing $n$ momenta is unitarily equivalent to a collection of $n$-site Hubbard clusters with twisted boundary conditions, with each twist promoted to a conserved quantum number. For $n = 1$, it reduces to the original HK model, an exactly solvable Mott insulator in which pairing can be treated analytically. We show that momentum mixing ($n > 1$) reintroduces short-range correlations, bringing this solvable model close to the phenomenology of the Hubbard model in the manner of a cluster approximation.To this end, we introduce a self-consistent exact diagonalization algorithm that treats the kinetic and interaction terms exactly and the pairing at the mean-field level, at finite temperature. On a square lattice with nearest-neighbor hopping $t$ and repulsive interaction $U$, we find that a $2\\times 2$ cluster already yields a divergent antiferromagnetic spin susceptibility at half filling, and suppresses $s$-wave pairing while leaving $d$-wave superconductivity robust for intermediate-to-large $U$. At $U/t = 4$, its phase diagram with $d$-wave pairing exhibits a superconducting dome next to an antiferromagnetically correlated Mott insulator, reminiscent of the cuprates.",
+    "title": "Superconductivity and antiferromagnetism in Hubbard clusters with a twist: Results from the momentum-mixing Hatsugai-Kohmoto Model",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2507.00837v1",
+        "score": 0.6525703072547913
+      },
+      {
+        "liked_paper_id": "2506.16503v1",
+        "score": 0.640312135219574
+      },
+      {
+        "liked_paper_id": "2506.14703v1",
+        "score": 0.6082242131233215
+      }
+    ]
+  },
+  "2612.35601v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Méabh I. L. Allen"
+      },
+      {
+        "affiliation": [],
+        "name": "Jack Kemp"
+      },
+      {
+        "affiliation": [],
+        "name": "Joel E. Moore"
+      },
+      {
+        "affiliation": [],
+        "name": "Benjamin Béri"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Late-time relaxation rates following finite-temperature quenches in single and coupled SYK models are shown analytically and numerically to directly encode infrared conformal scaling dimensions without requiring quasiparticles.",
+    "id": "2612.35601v1",
+    "matching_keywords": [
+      "nonequilibrium"
+    ],
+    "method": "Kadanoff-Baym nonequilibrium dynamics and analytical scaling in Sachdev-Ye-Kitaev models.",
+    "published_date": "2026-12-21",
+    "reasoning": "Useful conceptual bridge for extracting universal many-body data from nonequilibrium dynamics, though focused on SYK and conformal quantum critical models rather than lattice electronic systems.",
+    "score": 0.45,
+    "suggested_keywords": [
+      "quench dynamics",
+      "Sachdev-Ye-Kitaev model",
+      "quantum criticality"
+    ],
+    "summary": "Extracting universal data from the dynamics of strongly correlated quantum critical systems is a key objective for quantum simulation. In (1+1)D conformally invariant systems, finite-temperature quenches can reveal scaling dimensions directly through relaxation rates. However, whether this approach extends to conformal systems without quasiparticles remains unclear. Here we address this question by developing quench protocols for conformal data extraction in single and coupled Sachdev--Ye--Kitaev models---strongly interacting and quantum-chaotic systems with emergent conformal symmetry in time. We demonstrate analytically and numerically that late-time relaxation rates encode the scaling dimensions of the infrared theory, including those of higher bosonic primaries and operators with continuously tunable dimensions. Ratios of relaxation rates yield universal data independent of temperature. Our results suggest that nonequilibrium relaxation offers a probe of conformal quantum criticality in a broad class of systems beyond the constrained (1+1)D setting.",
+    "title": "Quench spectroscopy in conformal systems beyond quasiparticles",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.15516v1",
+        "score": 0.4766601622104645
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:fPk4N6BV_jEC",
+        "score": 0.44424015283584595
+      },
+      {
+        "liked_paper_id": "2506.14703v1",
+        "score": 0.430270791053772
+      }
+    ]
+  },
+  "2612.35604v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Tevž Lotrič"
+      },
+      {
+        "affiliation": [],
+        "name": "S. A. Parameswaran"
+      },
+      {
+        "affiliation": [],
+        "name": "Akshat Pandey"
+      }
+    ],
+    "categories": [
+      "cond-mat.dis-nn",
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Lazy wide neural quantum states optimize toward ground states with power-law convergence in training time under gradient descent.",
+    "id": "2612.35604v1",
+    "matching_keywords": [
+      "neural network",
+      "neural quantum state"
+    ],
+    "method": "Analytical theory and training dynamics of neural quantum states",
+    "published_date": "2026-12-21",
+    "reasoning": "Focuses on abstract training dynamics rather than spectroscopic properties, correlated electron physics, or practical impurity models.",
+    "score": 0.35,
+    "suggested_keywords": [
+      "neural quantum states",
+      "lazy training",
+      "variational Monte Carlo"
+    ],
+    "summary": "Large neural networks have been used as ansätze for ground states of quantum Hamiltonians, by optimising them with gradient descent on the variational energy. However, little is known about the dynamics of how properties of ground states are learned as a function of training time. In the setting of \"lazy\" wide networks, we study problems where the training dynamics can be understood in detail, and demonstrate that the network converges to the ground state as a power law in training time. This solvable reference allows us to build a picture of how neural networks learn quantum ground states for a variety of problems.",
+    "title": "Theory of scaling laws for lazy training dynamics of neural quantum states",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.11222v1",
+        "score": 0.6285924315452576
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u9iWguZQMMsC",
+        "score": 0.5364837050437927
+      },
+      {
+        "liked_paper_id": "2506.23550v1",
+        "score": 0.5308381915092468
+      }
+    ]
+  },
+  "2612.35649v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Janik Kramer"
+      },
+      {
+        "affiliation": [],
+        "name": "Rene Böttcher"
+      },
+      {
+        "affiliation": [],
+        "name": "Nele Burchartz"
+      },
+      {
+        "affiliation": [],
+        "name": "Loïc Dumortier"
+      },
+      {
+        "affiliation": [],
+        "name": "Suzana G. Fries"
+      },
+      {
+        "affiliation": [],
+        "name": "Leon F. Granz"
+      },
+      {
+        "affiliation": [],
+        "name": "Daniel Herr"
+      },
+      {
+        "affiliation": [],
+        "name": "Ria Jobanputra"
+      },
+      {
+        "affiliation": [],
+        "name": "Martin Kiffner"
+      },
+      {
+        "affiliation": [],
+        "name": "Ayse Kotil"
+      },
+      {
+        "affiliation": [],
+        "name": "Andreas Kruckenhauser"
+      },
+      {
+        "affiliation": [],
+        "name": "Marc Landmann"
+      },
+      {
+        "affiliation": [],
+        "name": "Sabine Matysik"
+      },
+      {
+        "affiliation": [],
+        "name": "Lara C. Pereira dos Santos"
+      },
+      {
+        "affiliation": [],
+        "name": "Herzain I. Rivera-Arrieta"
+      },
+      {
+        "affiliation": [],
+        "name": "Simona Scheit"
+      },
+      {
+        "affiliation": [],
+        "name": "Matthias Sperl"
+      },
+      {
+        "affiliation": [],
+        "name": "Silvana Tumminello"
+      },
+      {
+        "affiliation": [],
+        "name": "Anne-Maria Visuri"
+      },
+      {
+        "affiliation": [],
+        "name": "Piero Naldesi"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Real-time Green's functions and spectral functions for a La2CuO4 impurity model can be reconstructed on noisy neutral-atom circuits, limited mostly by time windows and Trotter errors.",
+    "id": "2612.35649v1",
+    "matching_keywords": [
+      "green's function"
+    ],
+    "method": "Noisy circuit simulations and DMFT for single-band La2CuO4",
+    "published_date": "2026-12-21",
+    "reasoning": "Directly investigates real-time Green's function solvers and self-energy extraction in a cuprate benchmark setting.",
+    "score": 0.73,
+    "suggested_keywords": [
+      "DMFT impurity solver",
+      "real-time Green's function",
+      "La2CuO4"
+    ],
+    "summary": "Quantum computers provide direct access to the real-time evolution of strongly correlated impurity models, allowing extraction of the Green's functions required by dynamical mean-field theory. On current quantum platforms, gate errors and finite sampling limit accuracy, raising the question of which Green's function solver is most robust. We compare two quantum impurity solvers: (i) Fourier transformation of the real-time Green's function and (ii) a subspace expansion using only overlaps between time-evolved states. We benchmark both with circuits compiled for a neutral-atom processor under realistic gate-level noise including atom loss and with finite shot statistics. As a material-specific test case, we consider the strongly correlated transition-metal oxide La${_2}$CuO${_4}$, whose nontrivial correlations are captured by a physically motivated single-orbital impurity model with few bath sites allowing exact reference solutions. After particle-number post-selection, sum-rule normalization and correction for noise-induced damping, both protocols reconstruct the insulating model's spectral function with errors below half the bath-discretization error, even above baseline gate-error levels. For the bath sizes and noise levels studied, accuracy is limited mainly by the Trotter step and finite time window rather than gate noise. The self-energy is harder to reconstruct. On the Matsubara axis, its error exceeds the bath-discretization error, and in a metallic test case, damping correction degrades the reconstruction. On the real-frequency axis, its error falls below half the discretization error only when applying the matrix pencil method to the real-time Green's function measured with protocol (i) over a sufficiently long time window. Accuracy is thus governed primarily by the time window and reconstruction method rather than the measurement circuit, calling for their joint optimization.",
+    "title": "Green's function quantum impurity solvers for dynamical mean-field theory on neutral-atom arrays with realistic noise",
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:GnPB-g6toBAC",
+        "score": 0.692359209060669
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:4DMP91E08xMC",
+        "score": 0.6292515397071838
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:r0BpntZqJG4C",
+        "score": 0.6174399256706238
+      }
+    ]
+  },
+  "2612.35673v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Debamalya Dutta"
+      },
+      {
+        "affiliation": [],
+        "name": "Sudeep Kumar Ghosh"
+      },
+      {
+        "affiliation": [],
+        "name": "Abhisek Samanta"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el",
+      "cond-mat.supr-con"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Third-harmonic generation in s-wave altermagnetic superconductors is dominated by charge-density fluctuations and depends strongly on whether altermagnetic exchange aligns with van Hove points.",
+    "id": "2612.35673v1",
+    "matching_keywords": [
+      "altermagnetism"
+    ],
+    "method": "Self-consistent real-time mean-field simulations on a square lattice",
+    "published_date": "2026-12-21",
+    "reasoning": "Relevant for nonlinear terahertz optics and nonequilibrium response in unconventional magnetic superconductors.",
+    "score": 0.62,
+    "suggested_keywords": [
+      "altermagnetism",
+      "third-harmonic generation",
+      "Higgs mode"
+    ],
+    "summary": "Altermagnetism combines momentum-dependent spin splitting with zero net magnetization, providing a unique setting for superconductivity. However, its influence on condensate dynamics and nonlinear optical responses remains poorly understood. We investigate spin-singlet $s$-wave superconductivity in a square-lattice altermagnetic metal with exchange fields of $d_{x^2-y^2}$ and $d_{xy}$ symmetry. Combining self-consistent equilibrium calculations with real-time simulations, we find distinct superconducting phase diagrams and nonlinear terahertz (THz) responses. In the normal state, the separable nearest-neighbor dispersion of the $d_{x^2-y^2}$ model makes the current along a principal lattice axis insensitive to the perpendicular pump component, unlike in the $d_{xy}$ model. In the superconducting state, both models exhibit enhanced third-harmonic generation (THG) when the pump frequency $ω_{\\mathrm p}$ satisfies $2ω_{\\mathrm p}\\simeq 2Δ_0$, where $Δ_0$ is the equilibrium superconducting gap. At finite temperature, increasing the exchange field suppresses $Δ_0$ in the $d_{x^2-y^2}$ model but hardly in the $d_{xy}$ model. For axial polarization, THG follows the same trend. This contrast originates from the van Hove points, which dominate pairing at half-filling and where the $d_{x^2-y^2}$ exchange field is maximal in magnitude whereas the $d_{xy}$ field vanishes. A third-order analytical calculation reveals that charge-density fluctuations (CDF) dominate over the Higgs mode in the resonant THG response of both models. At finite temperature, a stronger exchange field enhances the Higgs contribution and suppresses the CDF contribution in the $d_{x^2-y^2}$ model, while both remain nearly unchanged in the $d_{xy}$ model. Our results link altermagnetic symmetry to nonlinear superconducting dynamics, suggesting THz spectroscopy as a probe of altermagnetic order symmetry.",
+    "title": "Symmetry-dependent nonlinear optical response of altermagnetic superconductors",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.21480v1",
+        "score": 0.5672145485877991
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:2osOgNQ5qMEC",
+        "score": 0.5573613047599792
+      },
+      {
+        "liked_paper_id": "2506.16360v1",
+        "score": 0.5490797162055969
+      }
+    ]
+  },
+  "2612.35699v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Yue Liu"
+      },
+      {
+        "affiliation": [],
+        "name": "Changming Yue"
+      },
+      {
+        "affiliation": [],
+        "name": "Haoyu Hu"
+      }
+    ],
+    "categories": [
+      "cond-mat.supr-con",
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "In the ambient-pressure five-layer nickelate La6Ni5O12, strongly correlated Ni dx2-y2 bands drive intralayer spin-singlet d-wave pairing with nodal gaps.",
+    "id": "2612.35699v1",
+    "matching_keywords": [
+      "hubbard model",
+      "nickelate"
+    ],
+    "method": "DFT+DMFT, functional renormalization group, and slave bosons for La6Ni5O12",
+    "published_date": "2026-12-21",
+    "reasoning": "Directly targets the electronic structure, correlations, and pairing mechanism in newly discovered superconducting layered nickelates.",
+    "score": 0.98,
+    "suggested_keywords": [
+      "La6Ni5O12",
+      "nickelate superconductivity",
+      "DFT+DMFT"
+    ],
+    "summary": "The discovery of bulk superconductivity at ambient pressure in the five-layer nickelate La$_6$Ni$_5$O$_{12}$ opens a new route to studying superconductivity in square-planar nickelates. Using density functional theory and dynamical mean-field theory, we find that the low-energy electronic structure is dominated by Ni $d_{x^2-y^2}$ bands, with a small electron pocket near $(π,π)$ that has predominantly La $d_{xy}$ character and appreciable Ni $d_{z^2}$ weight. Electron-electron interactions renormalize the Ni $d_{x^2-y^2}$ bands across all five NiO$_2$ layers, whereas the Ni $d_{z^2}$ and La $d_{xy}$ orbitals exhibit only weak correlation effects. Functional renormalization group calculations of a multi-orbital extended Hubbard model and a slave-boson mean-field treatment of the effective $t$-$J$ model both favor spin-singlet $d$-wave pairing that is predominantly intralayer. The gap vanishes where the Fermi surface crosses $k_x=\\pm k_y$, yielding a nodal superconducting state. Our study establishes a microscopic basis for understanding electronic correlations and pairing in bulk square-planar nickelates at ambient pressure.",
+    "title": "Electronic Correlations and $d$-Wave Superconductivity in La$_6$Ni$_5$O$_{12}$",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.13399v1",
+        "score": 0.7203371524810791
+      },
+      {
+        "liked_paper_id": "2506.23823v1",
+        "score": 0.7084992527961731
+      },
+      {
+        "liked_paper_id": "2506.20727v1",
+        "score": 0.700925886631012
+      }
+    ]
+  },
+  "2612.36012v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Sonali Joshi"
+      },
+      {
+        "affiliation": [],
+        "name": "Yueqing Chang"
+      },
+      {
+        "affiliation": [],
+        "name": "Lucas K. Wagner"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Spectral regularized density matrix downfolding accurately maps ab initio eigenstates onto one-band Hubbard models by penalizing unphysical low-energy model states.",
+    "id": "2612.36012v1",
+    "matching_keywords": [
+      "hubbard model"
+    ],
+    "method": "Eigenstate mapping optimization applied to ab initio hydrogen chains",
+    "published_date": "2026-12-21",
+    "reasoning": "Offers an alternative many-body downfolding technique to extract reliable effective Hubbard models from ab initio calculations.",
+    "score": 0.68,
+    "suggested_keywords": [
+      "downfolding",
+      "Hubbard model",
+      "CASCI"
+    ],
+    "summary": "A natural way to derive an effective model Hamiltonian from first principles is to fit its spectrum to that of a high-accuracy $\\textit{ab initio}$ calculation. However, matching energies alone is ill-posed: the loss surface is rough, and the optimal model can have the wrong ground state. We present spectral regularized density matrix downfolding (SR-DMD), which separates the problem into a mapping between $\\textit{ab initio}$ and model eigenstates, guided by state descriptors, and a loss function that penalizes spurious low-energy model states. Because the mapping preserves inner products, the model descriptors are renormalized relative to their $\\textit{ab initio}$ counterparts, and this renormalization depends on the model form. For the hydrogen chain, SR-DMD gives one-band Hubbard and extended Hubbard models that reproduce the spin and charge excitations of complete active space configuration interaction calculations much more accurately than models from density matrix downfolding or density functional theory with the constrained random phase approximation. Because SR-DMD finds accurate models of a given form, it separates the error of the model form from the error of the downfolding procedure. For the hydrogen chain, this shows that a one-band model describes the low-energy physics far more accurately than conventional downfolding suggests.",
+    "title": "Spectral regularized density matrix downfolding: one-band model for the hydrogen chain",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.21431v1",
+        "score": 0.5980734825134277
+      },
+      {
+        "liked_paper_id": "2507.01856v1",
+        "score": 0.5977248549461365
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:GnPB-g6toBAC",
+        "score": 0.5933741331100464
+      }
+    ]
+  },
+  "2612.36053v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Katharine Moncrieffe"
+      },
+      {
+        "affiliation": [],
+        "name": "Rishi Bhandia"
+      },
+      {
+        "affiliation": [],
+        "name": "Yuichi Saito"
+      },
+      {
+        "affiliation": [],
+        "name": "Jaxon Xavier Chang"
+      },
+      {
+        "affiliation": [],
+        "name": "Valentin Taufour"
+      },
+      {
+        "affiliation": [],
+        "name": "Kota Katsumi"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Terahertz excitation of kagome Weyl semimetal Co3Sn2S2 reveals a fast demagnetization active at low temperatures and a slow demagnetization exhibiting critical slowing down near the Curie temperature.",
+    "id": "2612.36053v1",
+    "matching_keywords": [
+      "nonequilibrium",
+      "pump-probe"
+    ],
+    "method": "Time-resolved magneto-optical Kerr effect and time-dependent Ginzburg-Landau modeling on Co3Sn2S2.",
+    "published_date": "2026-12-22",
+    "reasoning": "Directly targets nonequilibrium magnetic response and ultrafast dynamics, providing a benchmark for time-resolved spectroscopy and many-body relaxation models.",
+    "score": 0.7,
+    "suggested_keywords": [
+      "nonequilibrium magnetism",
+      "THz pump-probe",
+      "ferromagnetic Weyl semimetal"
+    ],
+    "summary": "Ferromagnetic Weyl semimetals provide a promising platform for controlling topological electronic properties through magnetization. Understanding their nonequilibrium magnetic dynamics is therefore essential for exploring ultrafast control of these materials. Here, we investigate the magnetization dynamics of the kagome Weyl semimetal Co$_3$Sn$_2$S$_2$ using intense terahertz (THz) excitation and time-resolved magneto-optical Kerr spectroscopy. We identify two demagnetization processes with distinct timescales and temperature dependences. The fast demagnetization is most pronounced at low temperatures, indicating that efficient spin relaxation channels remain active near the Fermi level despite the expected suppression of spin-flip scattering due to half-metallicity. In contrast, the slow demagnetization exhibits a pronounced enhancement in amplitude and critical slowing down toward the Curie temperature. Our time-dependent Ginzburg-Landau model successfully reproduces both the enhancement of the demagnetization amplitude and the critical slowing down near the Curie temperature. Our results reveal the distinct spin relaxation and critical dynamics of magnetic order under low-energy electronic excitation, establishing THz pump-probe spectroscopy as a powerful approach to investigate nonequilibrium magnetism in topological materials.",
+    "title": "Terahertz-driven Nonequilibrium Dynamics of Ferromagnetism in the Magnetic Weyl Semimetal Co$_3$Sn$_2$S$_2$",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.13431v1",
+        "score": 0.5770683884620667
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:NMxIlDl6LWMC",
+        "score": 0.5495295524597168
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:Tiz5es2fbqcC",
+        "score": 0.5338477492332458
+      }
+    ]
+  },
+  "2612.36168v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "S. -R. Eric Yang"
+      },
+      {
+        "affiliation": [],
+        "name": "Hyun Cheol Lee"
+      },
+      {
+        "affiliation": [],
+        "name": "Hoang-Anh Le"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el",
+      "cond-mat.mes-hall"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Disordered two-leg ladders and graphene nanoribbons host an emergent Z2 gauge structure whose gauge-invariant loop products identify regions of localized fractional charges.",
+    "id": "2612.36168v1",
+    "matching_keywords": [
+      "quantum spin liquid"
+    ],
+    "method": "Exact diagonalization and DMRG calculations on disordered electron models.",
+    "published_date": "2026-12-22",
+    "reasoning": "Relevant for theorists exploring fractionalization, topological order, and gauge theory formulations in low-dimensional correlated electron systems.",
+    "score": 0.62,
+    "suggested_keywords": [
+      "Z2 gauge structure",
+      "fractional charges",
+      "electron ladders"
+    ],
+    "summary": "Disordered zigzag graphene nanoribbons and two-leg electron ladders exhibit finite topological entanglement entropy and localized semionic fractional charges $\\pm e/2$, providing evidence for intrinsic topological order. Since intrinsic topological order is generally associated with an emergent gauge structure, whether such a gauge structure underlies the topological order in these nanostructures has remained an open question. Here we numerically uncover an emergent $\\mathbb Z_2$ gauge structure in the bond correlations, suggesting a deeper connection between these nanostructures and quantum spin liquids that exhibit the same $\\mathbb Z_2$ gauge structure. Bond signs transform as $\\mathbb Z_2$ link variables: individual signs are gauge dependent, whereas products around closed paths are gauge invariant. In two-leg ladders, a composite gauge-invariant figure-eight product distinguishes regions hosting localized fractional charges from their surroundings, revealing a spatial correlation between fractionalization and the emergent $\\mathbb Z_2$ bond structure. Triangular bond products provide complementary local gauge-invariant diagnostics, with analogous behavior observed in disordered zigzag graphene nanoribbons. Finally, we propose a phenomenological gauge-invariant dynamical extension in which the $\\mathbb Z_2$ link variables acquire quantum fluctuations.",
+    "title": "Emergent $\\mathbb{Z}_2$ Gauge Structure in Disordered Electron Ladders and Graphene Nanoribbons",
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:RGFaLdJalmkC",
+        "score": 0.6254922151565552
+      },
+      {
+        "liked_paper_id": "2506.13431v1",
+        "score": 0.48936644196510315
+      },
+      {
+        "liked_paper_id": "2508.17292v1",
+        "score": 0.4780992865562439
+      }
+    ]
+  },
+  "2612.36449v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Vaishnavi Sharma"
+      },
+      {
+        "affiliation": [],
+        "name": "K. K. Pandey"
+      },
+      {
+        "affiliation": [],
+        "name": "Rahul Kaiwart"
+      },
+      {
+        "affiliation": [],
+        "name": "H. K. Poswal"
+      },
+      {
+        "affiliation": [],
+        "name": "Valery I. Levitas"
+      }
+    ],
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Plastic shear deformation in a rotational diamond anvil cell reduces the initiation pressure of the Ge-I to Ge-II phase transition threefold due to localized stress concentrators.",
+    "id": "2612.36449v1",
+    "matching_keywords": [
+      "XAS"
+    ],
+    "method": "In situ XRD, Raman, and EXAFS in diamond anvil cells on elemental Ge.",
+    "published_date": "2026-12-22",
+    "reasoning": "Focuses on mechanical metallurgy and high-pressure structural phase transitions in a semiconductor, outside correlated electron spectroscopy and theory interests.",
+    "score": 0.15,
+    "suggested_keywords": [
+      "high-pressure deformation",
+      "phase transition",
+      "EXAFS"
+    ],
+    "summary": "High-pressure large plastic deformation (HP-LPD) may drastically affect phase transition (PT) pressure, sequence, kinetics and pathways. These alterations are often explained in terms of stress concentrator hypothesis, phase field or LAMMPS simulations, though in situ experimental studies are quite rare. Here we present a comparative in situ study on the diamond (Ge-I) to $β-Sn$ (Ge-II) PT in germanium (Ge) under hydrostatic high-pressure (HHP) and HP-LPD conditions using multiple techniques, viz. X-ray diffraction, Raman spectroscopy and extended X-ray absorption fine structure measurements. HP-LPD in Ge was achieved using rotational diamond anvil cell (RDAC) whereas HHP studies were performed using conventional DAC. Our study shows nearly three times reduction in Ge-I to Ge-II PT initiation pressure in case of HP-LPD, though pressure in individual phases at PT initiation is quite different, i. e. $\\sim$ 3.1 GPa in Ge-I and ~ 10.3 GPa in the Ge-II phase. Deviatoric stress and modified Williamson-Hall analysis confirms achievement of SPD in RDAC below PT initiation pressure. Texture and orientation relationship (OR) analysis suggest $\\Sigma3$-twin-accommodated Bain reference OR, defined as a $60^\\circ$ rotation about a parent $\\langle111\\rangle_{\\rm cd}$ axis applied to the primary Bain correspondence. Raman measurements show significant splitting in the triply degenerate $T_{2g}$ mode and suggest a much higher saturated mean deviatoric stresses at grain level. Consistent with Raman studies, XAS studies also exhibit significant increase in $σ^2$ values of Ge-Ge bond distance distribution with major contributions from defects. The PT completion pressure is nearly similar for both the cases. These study provide the first in situ quantitative estimates of stress concentrators and their important role in the plastic strain driven PT in Ge.",
+    "title": "Ge-I to Ge-II phase transition under large plastic deformation at high pressures : an in situ study",
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:K3LRdlH-MEoC",
+        "score": 0.4396909177303314
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u_35RYKgDlwC",
+        "score": 0.38035333156585693
+      },
+      {
+        "liked_paper_id": "2508.03414v1",
+        "score": 0.3771309554576874
+      }
+    ]
+  },
+  "2612.36519v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "A. Martinelli"
+      },
+      {
+        "affiliation": [],
+        "name": "D. Peddis"
+      },
+      {
+        "affiliation": [],
+        "name": "S. Slimani"
+      }
+    ],
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Synchrotron powder diffraction and pair distribution function measurements confirm a trigonal structure for hematite, ruling out monoclinic distortion while establishing that both magnetic phases fulfill altermagnetic symmetry requirements.",
+    "id": "2612.36519v1",
+    "matching_keywords": [
+      "altermagnetism"
+    ],
+    "method": "Synchrotron XRD, pair distribution function, and magnetic symmetry analysis on synthetic hematite.",
+    "published_date": "2026-12-22",
+    "reasoning": "Useful for understanding magnetic space group symmetries and altermagnetism in transition metal oxides, though hematite is peripheral to nickelate or cuprate physics.",
+    "score": 0.58,
+    "suggested_keywords": [
+      "altermagnetism",
+      "hematite",
+      "magnetic space groups"
+    ],
+    "summary": "Previous studies have claimed the existence of a monoclinic structural distortion in alfa-Fe2O3 (hematite) at ambient conditions, based on microstructural analyses of high-resolution synchrotron X-ray powder diffraction data. In the present work, high-purity synthetic alfa-Fe2O3 was analysed at room temperature using high-resolution synchrotron X-ray powder diffraction and pair distribution function analysis. Both methods consistently confirm that alfa-Fe2O3 adopts a trigonal crystal structure, providing no experimental evidence for the previously proposed monoclinic distortion. Based on these findings and previously reported neutron diffraction results, the magnetic structures above and below the Morin transition are reassessed using symmetry analysis. The antiferromagnetic and weakly ferromagnetic structures are described by distinct magnetic irreducible representations and magnetic space groups. Furthermore, both magnetic structures belong to symmetry classes compatible with altermagnetism.",
+    "title": "Revisiting the Proposed Monoclinic Symmetry of alfa-Fe2O3 (hematite): Assessment of Its Magnetic Structures and Implications for Altermagnetism",
+    "vector_matches": [
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:ldfaerwXgEUC",
+        "score": 0.5013884902000427
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:Tiz5es2fbqcC",
+        "score": 0.49803364276885986
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:2P1L_qKh6hAC",
+        "score": 0.49393773078918457
+      }
+    ]
+  },
+  "2612.36616v1": {
+    "analysis_model": "gemini-3.8-flash",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Dongheng Qian"
+      },
+      {
+        "affiliation": [],
+        "name": "Jing Wang"
+      }
+    ],
+    "categories": [
+      "cond-mat.dis-nn",
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Autoregressive neural quantum state performance is governed separately by memory capacity bounds set by amplitude and phase information and by an empirical learning horizon that limits optimization over long computational graph distances.",
+    "id": "2612.36616v1",
+    "matching_keywords": [
+      "neural quantum state"
+    ],
+    "method": "Theoretical bounds and recurrent neural network simulations on 2D cluster and parity-constrained states.",
+    "published_date": "2026-12-22",
+    "reasoning": "Offers actionable architectural guidance for designing neural quantum states to represent strongly correlated lattice wavefunctions without optimization bottlenecks.",
+    "score": 0.72,
+    "suggested_keywords": [
+      "neural quantum states",
+      "autoregressive models",
+      "learning horizon"
+    ],
+    "summary": "When neural quantum states fail, it is usually unclear whether the network is too small to represent the target state or whether training cannot find a representation that exists. Here, we address both questions for autoregressive neural quantum states and show that they are governed by different mechanisms. We first show that the size of a network is bounded from below by the information it must store at a cut, which is the sum of two contributions from the amplitudes and the phases, so that a state with uniform probabilities can still require a large memory because of its phases. Explicit recurrent networks for the two-dimensional cluster state and a family of parity-constrained states show that this bound is tight. On the other hand, we show that learnability is set by how far this information must be carried through the network. A recurrent network has an empirical learning horizon, a distance in its computational graph beyond which correlations are not learned even by much wider networks, equally for phases and probabilities. On two-dimensional lattices, local correlations exceed the horizon as the lattice grows, so that plain recurrent networks fail even at widths far above the required memory. We further demonstrate that skip connections restore learnability, and a memory that scales as the lower bound then suffices to learn both examples. Our results thus distinguish failures of neural quantum states that call for a larger memory from those that call for shorter paths through the network, thereby providing guidance for the design of more efficient architectures.",
+    "title": "Memory requirements and learning horizons in autoregressive neural quantum states",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.11222v1",
+        "score": 0.6138731241226196
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:u9iWguZQMMsC",
+        "score": 0.5022661089897156
+      },
+      {
+        "liked_paper_id": "2506.11227v1",
+        "score": 0.4612736105918884
+      }
+    ]
+  },
+  "2612.36677v1": {
+    "analysis_model": "gemini-4-hydrogen",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Jia-Lin Chen"
+      },
+      {
+        "affiliation": [],
+        "name": "Jiahang Hu"
+      },
+      {
+        "affiliation": [],
+        "name": "Jiajun Yu"
+      },
+      {
+        "affiliation": [],
+        "name": "Tao Xiang"
+      },
+      {
+        "affiliation": [],
+        "name": "Yantao Wu"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el",
+      "cond-mat.stat-mech"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "GPU-optimized Python and AI-assisted CUDA C++ implementations speed up tensor-network variational Monte Carlo updates by over 8x on Hubbard, fractional Chern insulator, and J1-J2 Heisenberg benchmarks.",
+    "id": "2612.36677v1",
+    "matching_keywords": [
+      "hubbard model",
+      "tensor network",
+      "variational monte carlo"
+    ],
+    "method": "GPU-accelerated variational Monte Carlo for tensor network states",
+    "published_date": "2026-12-22",
+    "reasoning": "Directly transferable GPU workflow for scaling tensor-network VMC to 2D Hubbard, frustrated Heisenberg, and real-time nonequilibrium lattice models.",
+    "score": 0.8,
+    "suggested_keywords": [
+      "tensor network states",
+      "variational Monte Carlo",
+      "GPU acceleration"
+    ],
+    "summary": "We develop a set of Python-level programming practices that substantially improve the GPU efficiency of variational Monte Carlo (VMC) calculations for tensor network states (TNS). We further show how AI agents can assist in translating and optimizing these implementations in CUDA C++. Compared with previously reported calculations, the resulting implementations reduce the wall time per update by factors of 8.8 and 8.1 for the ground-state optimization of an $8\\times8$ Hofstadter Hubbard model and the real-time dynamics of a $12\\times12$ bosonic fractional Chern insulator, respectively. As a further benchmark, we apply the workflow to the spin-$\\frac{1}{2}$ $J_1$-$J_2$ Heisenberg model with $J_2/J_1=0.5$ and open boundaries on $8\\times8$ and $16\\times16$ lattices. Our work extends the practical applicability of tensor-network VMC to strongly correlated lattice systems.",
+    "title": "GPU Infrastructure for Variational Monte Carlo of Tensor Network States",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2507.01856v1",
+        "score": 0.678424060344696
+      },
+      {
+        "liked_paper_id": "2506.20106v1",
+        "score": 0.613673985004425
+      },
+      {
+        "liked_paper_id": "2506.14703v1",
+        "score": 0.5410571694374084
+      }
+    ]
+  },
+  "2612.36694v1": {
+    "analysis_model": "gemini-4-hydrogen",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Xingkai Cheng"
+      },
+      {
+        "affiliation": [],
+        "name": "Junwei Liu"
+      }
+    ],
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Dual-space STM measurements on the intercalated V2Se2O family establish two-dimensional altermagnetism via crystal-symmetry-paired spin-momentum locking and its interplay with density-wave and interlayer magnetic orders.",
+    "id": "2612.36694v1",
+    "matching_keywords": [
+      "altermagnetism"
+    ],
+    "method": "Review of STM studies on layered V2Se2O altermagnets",
+    "published_date": "2026-12-22",
+    "reasoning": "Relevant for comparing real- and momentum-space signatures of altermagnetism and intertwined density-wave orders in layered correlated magnets.",
+    "score": 0.7,
+    "suggested_keywords": [
+      "altermagnetism",
+      "spin-momentum locking",
+      "intertwined orders"
+    ],
+    "summary": "Identified as the momentum-space characteristic of altermagnets, crystal-symmetry-paired spin-momentum locking (CSML) provides a unified framework to understand novel responses in this unconventional spin-splitting antiferromagnets by revealing the corresponding microscopic mechanisms. Simultaneously, the CSML-governed features serve as the experimental fingerprint identifying altermagnetism. Recently, a series of scanning tunneling microscopy (STM) studies of the intercalated V2Se2O family has unified these concepts within a single microscopic framework by simultaneously resolving CSML signatures in both real and momentum space. Here we discuss how these developments provide a systematic approach to identifying altermagnetism through complementary dual-space measurements, combining real-space imaging of the C-paired sublattices with momentum-space scattering signatures governed by CSML. Together, these observations establish two-dimensional altermagnetism in the V2Se2O family. We further explore how the interplay of CSML with interlayer magnetic order, quasi-one-dimensional electronic structures and density-wave orders gives rise to novel phenomena in the V2Se2O family.",
+    "title": "Two-Dimensional Altermagnetism and Intertwined Orders in the Layered V2Se2O Family",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2507.00837v1",
+        "score": 0.5181076526641846
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:M3NEmzRMIkIC",
+        "score": 0.5171393156051636
+      },
+      {
+        "liked_paper_id": "2506.13431v1",
+        "score": 0.5088827013969421
+      }
+    ]
+  },
+  "2612.36777v1": {
+    "analysis_model": "gemini-4-hydrogen",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Mengyu Gao"
+      },
+      {
+        "affiliation": [],
+        "name": "Yunong Wang"
+      },
+      {
+        "affiliation": [],
+        "name": "Zhenzhong Shi"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "This review synthesizes charge-density-wave elasticity, plastic relaxation via phase slips and dislocations, and domain organization in layered materials including 1T-TaS2 and striped cuprates.",
+    "id": "2612.36777v1",
+    "matching_keywords": [
+      "cuprate"
+    ],
+    "method": "Theoretical and experimental review of charge-order superstructures",
+    "published_date": "2026-12-22",
+    "reasoning": "Provides a unified framework for how charge-order domains, commensurability, and plasticity intertwine with spin and superconducting orders in cuprates.",
+    "score": 0.75,
+    "suggested_keywords": [
+      "charge order",
+      "striped cuprates",
+      "phase slips"
+    ],
+    "summary": "Understanding charge order physics requires considering not only the origin of the charge modulation but also how it deforms, relaxes, and organizes in space. This review examines charge order as an emergent superstructure through its elasticity, plasticity, and spatial organization. We start with the classical framework of phase rigidity and collective pinning, which provides a basis for understanding charge density wave (CDW) deformation and sliding. Extending this framework to layered materials, however, raises new questions, as experiments reveal significant differences from the behavior established in quasi-one-dimensional conductors. Another limitation of the purely elastic picture arises when phase slips and dislocations provide additional pathways for plastic relaxation. These processes are often investigated through electrical transport measurements and complementary techniques sensitive to the spatial and temporal correlations of the CDW. As spatial phase correlations weaken, the organization of charge order into domains and other patterns becomes increasingly important. The competition between phase rigidity and lattice commensurability gives rise to solitons, discommensurations, and domain patterns, while interlayer interactions influence the three-dimensional arrangement of charge modulations. We use 1$T$-TaS$_2$ and related layered compounds as examples to illustrate how in-plane organization, CDW stacking, and interlayer charge transfer influence electronic states even when the local modulation remains largely intact. Moreover, charge order may compete with superconductivity or become intertwined with spin and superconducting orders, as illustrated in striped cuprates. We aim to connect classical collective CDW physics with modern studies of charge order in quantum materials, providing a unified perspective across materials with different microscopic origins.",
+    "title": "Elasticity, plasticity, and spatial organization of charge order superstructures",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.16068v1",
+        "score": 0.5098709464073181
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:qjMakFHDy7sC",
+        "score": 0.5084033012390137
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:l7t_Zn2s7bgC",
+        "score": 0.4880271852016449
+      }
+    ]
+  },
+  "2612.36854v1": {
+    "analysis_model": "gemini-4-hydrogen",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "M. D. Towler"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el",
+      "physics.chem-ph",
+      "physics.comp-ph"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Coupling spin populations in a single determinant with electron-position-dependent orbitals and pair promotions reduces fixed-node diffusion Monte Carlo energy errors below 1 millihartree using around 1000 parameters.",
+    "id": "2612.36854v1",
+    "matching_keywords": [
+      "neural network"
+    ],
+    "method": "Fixed-node diffusion Monte Carlo on first-row atoms and dimers",
+    "published_date": "2026-12-22",
+    "reasoning": "The compact, spin-coupled nodal parameterization is directly relevant to improving fermion sign/nodal surfaces in correlated-electron many-body wavefunctions.",
+    "score": 0.72,
+    "suggested_keywords": [
+      "diffusion Monte Carlo",
+      "fermion nodes",
+      "backflow wavefunctions"
+    ],
+    "summary": "Fixed-node diffusion Monte Carlo solves the stationary many-electron Schrödinger equation to within the error set by the nodal surface on which a trial wave function changes sign. With a single determinant that error is ten to seventeen millihartree per atom across the first row, an order of magnitude worse than chemical accuracy, and removing it across the row has hitherto required either large multideterminant expansions or deep neural networks carrying hundreds of thousands of opaque weights. Here I show that of order a thousand physically transparent parameters suffice to bring fixed-node energy errors below one millihartree across every atom from beryllium to neon and in prototype covalent and weakly bound multireference dimers, running on ordinary desktop and workstation processors. Coupling the two spin populations in a single $N\\times N$ determinant, with orbital values that respond to the positions of other electrons, breaks the artificial spin factorisation of Hartree-Fock theory, fuses spurious nodal pockets and removes up to ninety-five per cent of the nodal error. Adding configurations in which valence electrons are promoted in pairs removes much of the remainder at little additional computational cost. These results show that accurate fermion nodes can be built from simple correlations between pairs of electrons, despite the high dimensionality of the many-electron wave function.",
+    "title": "Accurate fermion nodes in diffusion Monte Carlo from a thousand parameters",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2507.01856v1",
+        "score": 0.6270347833633423
+      },
+      {
+        "liked_paper_id": "2506.17015v1",
+        "score": 0.5786747336387634
+      },
+      {
+        "liked_paper_id": "2506.20106v1",
+        "score": 0.5451762080192566
+      }
+    ]
+  },
+  "2612.37193v1": {
+    "analysis_model": "gemini-4-hydrogen",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Felipe D. Picoli"
+      },
+      {
+        "affiliation": [],
+        "name": "Rinaldo W. Montalvão"
+      },
+      {
+        "affiliation": [],
+        "name": "Valter L. Libero"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el",
+      "cond-mat.stat-mech"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "An analytical spin-density functional based on a local-spin approximation reproduces DMRG ground-state energies within 1% for alternating 1D Heisenberg chains (spin 1/2, 1, 3/2) and estimates energies of inhomogeneous chains.",
+    "id": "2612.37193v1",
+    "matching_keywords": [
+      "density matrix renormalization group"
+    ],
+    "method": "DMRG and spin-density functional theory on 1D alternating Heisenberg chains",
+    "published_date": "2026-12-22",
+    "reasoning": "Useful for comparing approximate spin-DFT functionals against exact DMRG benchmarks in inhomogeneous 1D magnetic systems.",
+    "score": 0.68,
+    "suggested_keywords": [
+      "spin-density functional",
+      "Heisenberg spin chains",
+      "DMRG"
+    ],
+    "summary": "Using the Density Matrix Renormalization Group (DMRG) procedure for the one-dimensional Heisenberg model, we obtain the ground-state energies for antiferromagnetic open chains with spins 1/2, 1, and 3/2 with alternating bond interactions. We propose an approximate analytical expression for the ground-state energy as a function of the dimerization parameter, which reproduces the DMRG data within the accuracy $1\\%$ for chains in the thermodynamic limit. Furthermore, by incorporating this function into Density Functional Theory (DFT) via a local-spin approximation (LSA) for the correlation energy, we derive a compact and analytical expression that yields good estimates for the ground-state energy of finite inhomogeneous chains. We also applied the functional to estimate the ground-state energy of an island of spin-1 surround by chains of spin-1/2. Our DMRG results for this highly inhomogeneous system support the functional approach.",
+    "title": "Spin-density functional for alternating Heisenberg spin-chains",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.13431v1",
+        "score": 0.6020057201385498
+      },
+      {
+        "liked_paper_id": "2508.17292v1",
+        "score": 0.577845573425293
+      },
+      {
+        "liked_paper_id": "2507.00386v1",
+        "score": 0.5640341639518738
+      }
+    ]
+  },
+  "2612.37277v1": {
+    "analysis_model": "gemini-4-hydrogen",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Lander Burgelman"
+      },
+      {
+        "affiliation": [],
+        "name": "Luke Hodgkiss"
+      },
+      {
+        "affiliation": [],
+        "name": "Michael P. Zaletel"
+      },
+      {
+        "affiliation": [],
+        "name": "Jutho Haegeman"
+      },
+      {
+        "affiliation": [],
+        "name": "Frank Verstraete"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el",
+      "physics.comp-ph"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "A preconditioned Newton solver for boundary MPS fixed-point equations contracts 2D tensor networks with quadratic convergence, reaching machine precision for energies and observables.",
+    "id": "2612.37277v1",
+    "matching_keywords": [
+      "tensor network"
+    ],
+    "method": "Preconditioned Newton-based boundary MPS for 2D tensor networks",
+    "published_date": "2026-12-22",
+    "reasoning": "A transferable many-body method to consider for accelerating 2D tensor network contractions in correlated-electron ground-state calculations.",
+    "score": 0.72,
+    "suggested_keywords": [
+      "2D tensor networks",
+      "boundary MPS",
+      "Newton optimization"
+    ],
+    "summary": "We construct a quadratically convergent algorithm for contracting two-dimensional tensor networks. At the heart of our method lies a natural fixed-point condition that characterizes the optimal boundary MPS approximation to the leading eigenvector of the transfer matrix, which we solve directly with Newton's method rather than a variational optimization. Its quadratic convergence leads to a fundamental speed-up when starting from a partially converged starting point compared to other algorithms such as iDMRG, VUMPS, CTMRG and Riemannian optimization. Our variant converges the full variational wavefunction to machine precision, yielding the same precision for energies as for all other observables. The main technical tool is the construction of a preconditioner that resolves two natural scales which set the convergence of the optimization problem: the inverse correlation length, and the gap between the smallest kept Schmidt coefficient and the largest discarded one.",
+    "title": "Newton standing on the shoulders of DMRG: quadratically convergent tensor network algorithms",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.23550v1",
+        "score": 0.5139905214309692
+      },
+      {
+        "liked_paper_id": "2506.13359v1",
+        "score": 0.48558518290519714
+      },
+      {
+        "liked_paper_id": "2506.20106v1",
+        "score": 0.48430532217025757
+      }
+    ]
+  },
+  "2612.37303v1": {
+    "analysis_model": "gemini-4-hydrogen",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Janusch Fiedler"
+      },
+      {
+        "affiliation": [],
+        "name": "Frank Lechermann"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Model-Hamiltonian DMFT for La3Ni2O6 yields an orbital-selective d_{x^2-y^2} Mott state, whereas cluster DMFT reveals a complete Mott state with d_{z^2} electrons localized in the interlayer antibonding state.",
+    "id": "2612.37303v1",
+    "matching_keywords": [
+      "nickelate"
+    ],
+    "method": "DFT+DMFT and cluster DMFT on Ni-e_g and dp models",
+    "published_date": "2026-12-22",
+    "reasoning": "Directly relevant to your nickelate work; compare the single-site orbital-selective Mott picture against the interlayer-antibonding CDMFT Mott state.",
+    "score": 0.95,
+    "suggested_keywords": [
+      "La3Ni2O6",
+      "bilayer nickelates",
+      "orbital-selective Mott"
+    ],
+    "summary": "The reduced bilayer nickelate La$_3$Ni$_2$O$_6$ is experimentally characterized as a small-gap insulator with sizeable local moments but no evidence of long-range magnetic order down to the lowest temperatures, rendering a conventional Mott scenario unlikely. Its low-energy physics is here investigated on a model-Hamiltonian level based on realistic dispersions from density functional theory. Different model settings are studied by dynamical mean-field theory (DMFT) and its cluster extension (CDMFT). Oxygen degrees of freedom are either treated in a fully-downfolded way within an effective Ni-$e_g$ model or by retaining O$(2p)$ in a $dp$-modeling scheme. Moreover, the effect of nonlocal Coulomb interactions is additionally explored in the CDMFT solutions. We find an orbital-selective $d_{x^2-y^2}$ Mott regime with strong non-Fermi-liquid character of the remaining $d_{z^2}$ carriers in single-site DMFT. On the other hand, a complete but sophisticated Mott scenario with on-site localized $d_{x^2-y^2}$ and $d_{z^2}$ electrons localized in the interlayer antibonding state is revealed on the CDMFT level. The complex solution landscape on the model-Hamiltonian level is discussed in conjunction with results from experiment and previous realistic-DMFT studies.",
+    "title": "Intriguing multiorbital physics in reduced bilayer La$_3$Ni$_2$O$_6$",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.16360v1",
+        "score": 0.6933386325836182
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:3s1wT3WcHBgC",
+        "score": 0.6597087979316711
+      },
+      {
+        "liked_paper_id": "2506.23823v1",
+        "score": 0.6560792326927185
+      }
+    ]
+  },
+  "2612.37406v1": {
+    "analysis_model": "gemini-4-hydrogen",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "M. O. Malcolms"
+      },
+      {
+        "affiliation": [],
+        "name": "Dominik Kiese"
+      },
+      {
+        "affiliation": [],
+        "name": "Henri Menke"
+      },
+      {
+        "affiliation": [],
+        "name": "Nils Wentzell"
+      },
+      {
+        "affiliation": [],
+        "name": "Julian Stobbe"
+      },
+      {
+        "affiliation": [],
+        "name": "Maria Daghofer"
+      },
+      {
+        "affiliation": [],
+        "name": "Olivier Parcollet"
+      },
+      {
+        "affiliation": [],
+        "name": "Georg Rohringer"
+      },
+      {
+        "affiliation": [],
+        "name": "Michel Ferrero"
+      },
+      {
+        "affiliation": [],
+        "name": "Antoine Georges"
+      },
+      {
+        "affiliation": [],
+        "name": "Thomas Schäfer"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el",
+      "cond-mat.quant-gas"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Multi-method simulations of the doped triangular-lattice Hubbard model reveal doping-induced nearest-neighbor ferromagnetic correlations and show that zero-frequency magnetic responses differ substantially from equal-time correlations.",
+    "id": "2612.37406v1",
+    "matching_keywords": [
+      "hubbard model"
+    ],
+    "method": "DMFT, CDMFT, dynamical vertex approximation, and diagrammatic Monte Carlo",
+    "published_date": "2026-12-22",
+    "reasoning": "Reuse the distinction between zero-frequency and equal-time magnetic correlations when interpreting spectroscopic vs. real-space magnetic probes.",
+    "score": 0.84,
+    "suggested_keywords": [
+      "triangular Hubbard model",
+      "itinerant ferromagnetism",
+      "diagrammatic Monte Carlo"
+    ],
+    "summary": "Ultracold atoms in optical lattices offer a controlled platform to simulate quantum many-body systems. Recent experiments have investigated the interplay of geometric frustration and itinerant magnetism in triangular Fermi-Hubbard models, uncovering ferromagnetic correlations driven by particle doping, even under conditions deviating from the Nagaoka limit. In this work, we study the doped triangular lattice Hubbard model using a suite of advanced numerical methods, including (cluster) dynamical mean-field theory, the dynamical vertex approximation, and numerically exact diagrammatic Monte Carlo simulations. We compute the evolution of real-space spin correlations upon particle doping, demonstrating the onset of nearest-neighbor ferromagnetic correlations and showing quantitative agreement with the experiment. Further, we point out that the physics revealed by the actual zero-frequency response can differ substantially from an analysis based on equal-time correlations. This motivates further experiments on ultracold atoms with two-photon spin-sensitive Bragg spectroscopy to determine the nature of magnetic ordering tendencies.",
+    "title": "Only Time Can Tell: Zero-Frequency vs. Equal-Time Magnetic Correlations in the Triangular Lattice Fermi-Hubbard model and Cold Atoms Simulators",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2507.00837v1",
+        "score": 0.6921123266220093
+      },
+      {
+        "liked_paper_id": "2506.11227v1",
+        "score": 0.678581953048706
+      },
+      {
+        "liked_paper_id": "2506.14703v1",
+        "score": 0.6375017762184143
+      }
+    ]
+  },
+  "2612.37465v1": {
+    "analysis_model": "gemini-4-hydrogen",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "S. Morys"
+      },
+      {
+        "affiliation": [],
+        "name": "J. Herbrych"
+      },
+      {
+        "affiliation": [],
+        "name": "M. Mierzejewski"
+      },
+      {
+        "affiliation": [],
+        "name": "P. Prelovšek"
+      }
+    ],
+    "categories": [
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Numerical simulations of perturbed folded XXZ and t-J_z chains find exponential, non-Gaussian density profiles compatible with subdiffusive dynamical spin conductivity.",
+    "id": "2612.37465v1",
+    "matching_keywords": [
+      "hubbard model"
+    ],
+    "method": "Numerical time evolution of 1D folded XXZ and t-J_z models",
+    "published_date": "2026-12-22",
+    "reasoning": "Relevant as an adjacent benchmark for nonequilibrium spin transport and integrability-breaking subdiffusion in 1D correlated chains.",
+    "score": 0.5,
+    "suggested_keywords": [
+      "subdiffusion",
+      "t-J_z model",
+      "folded XXZ"
+    ],
+    "summary": "Integrable models, such as the one-dimensional XXZ spin model and the $t$-model representing the fermionic Hubbard model in the $U \\to \\infty$ limit, in general exhibit anomalous (mostly ballistic) transport even at high temperatures. In a generic scenario, it is expected that the transport will be reduced from ballistic to diffusive when a finite integrability-breaking perturbation (IBP) is introduced. However, in some cases, the IBP can lead to a nonstandard diffusion. E.g., adding perturbation which retains the impenetrability of electrons in the $t$-model or preserves the number of the domain walls in the XXZ model in the easy-axis $Δ> 1$ regime turns the transport into a subdiffusive one. We numerically investigate such a scenario within the folded ($Δ\\to \\infty$) XXZ and $t$-$J_z$ models, calculating the evolution of the corresponding density profiles. We show that they reveal strong deviations from Gaussian profiles, expected for normal diffusion. In particular, in the perturbed folded model, the profile appears exponential which can be made compatible with subdiffusive dynamical spin conductivity.",
+    "title": "Subdiffusion and density profiles in folded XXZ and $t$-$J_z$ models on a chain",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.16503v1",
+        "score": 0.5470451712608337
+      },
+      {
+        "liked_paper_id": "2507.00837v1",
+        "score": 0.5451984405517578
+      },
+      {
+        "liked_paper_id": "2507.01280v1",
+        "score": 0.528400719165802
+      }
+    ]
+  },
+  "2612.37652v1": {
+    "analysis_model": "gemini-4-hydrogen",
+    "authors": [
+      {
+        "affiliation": [],
+        "name": "Dai-Wei Qu"
+      },
+      {
+        "affiliation": [],
+        "name": "Liyang Qiu"
+      },
+      {
+        "affiliation": [],
+        "name": "Luca Muscarella"
+      },
+      {
+        "affiliation": [],
+        "name": "Sayantan Roy"
+      },
+      {
+        "affiliation": [],
+        "name": "Robin Groth"
+      },
+      {
+        "affiliation": [],
+        "name": "Andreas von Haaren"
+      },
+      {
+        "affiliation": [],
+        "name": "Titus Franz"
+      },
+      {
+        "affiliation": [],
+        "name": "Philipp M. Preiss"
+      },
+      {
+        "affiliation": [],
+        "name": "Immanuel Bloch"
+      },
+      {
+        "affiliation": [],
+        "name": "Jan von Delft"
+      }
+    ],
+    "categories": [
+      "cond-mat.quant-gas",
+      "cond-mat.str-el"
+    ],
+    "discovery_sources": [],
+    "doi": null,
+    "finding": "Thermal tensor network calculations and lithium quantum gas microscope experiments show that isentropic doping cools the Fermi-Hubbard model to T/t ≈ 0.1 near 1/8 doping, where stripe correlations emerge.",
+    "id": "2612.37652v1",
+    "matching_keywords": [
+      "hubbard model",
+      "tensor network"
+    ],
+    "method": "Thermal tensor networks and lithium quantum gas microscope on doped Fermi-Hubbard model",
+    "published_date": "2026-12-22",
+    "reasoning": "Compare the entropy-driven cooling landscape near 1/8 doping with your Hubbard model and cuprate stripe-order studies.",
+    "score": 0.82,
+    "suggested_keywords": [
+      "Fermi-Hubbard model",
+      "isentropic doping",
+      "stripe correlations"
+    ],
+    "summary": "Ultracold fermions in optical lattices realise the Hubbard model with microscopic control, yet accessing temperatures relevant to stripes and superconductivity remains a challenge. Because these systems are isolated, adiabatic manipulation conserves entropy rather than temperature. Here we show that isentropic doping itself provides a powerful cooling resource for Fermi-Hubbard quantum simulators. Using thermal tensor networks, we compute the entropy landscape of the doped Hubbard model, establishing a quantitative framework for predicting and optimising state preparation. At fixed temperature, entropy rises steeply upon doping. At fixed entropy, temperature therefore drops rapidly, reaching a minimum near $1/8$ doping. Stripe correlations there emerge at roughly the same entropy scale as strong antiferromagnetic correlations at half filling, which is already accessible experimentally. This doping-induced cooling persists across a broad range of interactions and next-nearest-neighbour hopping. We validate the isentropic picture experimentally using a lithium quantum gas microscope. The measured spin correlations across doping are described by a common entropy per particle, but not by a common temperature. Guided by this landscape, we implement a system--reservoir protocol that conserves particle number and entropy, which cools the system to $T/t\\approx0.1$ around $1/8$ doping, advancing access to the regime where stripe order and superconductivity may compete.",
+    "title": "Isentropic doping as a cooling resource for Fermi-Hubbard quantum simulators",
+    "vector_matches": [
+      {
+        "liked_paper_id": "2506.15770v1",
+        "score": 0.6632382869720459
+      },
+      {
+        "liked_paper_id": "2506.11227v1",
+        "score": 0.642497181892395
+      },
+      {
+        "liked_paper_id": "yBtX0C4AAAAJ:iH-uZ7U-co4C",
+        "score": 0.5966368317604065
       }
     ]
   }
